@@ -1,0 +1,90 @@
+{
+  "target": 13,
+  "by_order": [
+    {
+      "q": 6,
+      "cones": 9,
+      "missing": 9,
+      "one": 53,
+      "edge": 936,
+      "triple": 2972,
+      "seeds": 3970,
+      "value_prunes": 2635,
+      "visited": 67726,
+      "max_at_visited": 10
+    },
+    {
+      "q": 7,
+      "cones": 365,
+      "missing": 221,
+      "one": 18846,
+      "edge": 39836,
+      "triple": 1624,
+      "seeds": 60671,
+      "value_prunes": 26269,
+      "visited": 2528742,
+      "max_at_visited": 12
+    },
+    {
+      "q": 8,
+      "cones": 8344,
+      "missing": 243,
+      "one": 33678,
+      "edge": 17405,
+      "triple": 878,
+      "seeds": 60305,
+      "value_prunes": 24898,
+      "visited": 2083959,
+      "max_at_visited": 12
+    },
+    {
+      "q": 9,
+      "cones": 26517,
+      "missing": 43,
+      "one": 6202,
+      "edge": 2982,
+      "triple": 126,
+      "seeds": 35827,
+      "value_prunes": 12934,
+      "visited": 453086,
+      "max_at_visited": 12
+    },
+    {
+      "q": 10,
+      "cones": 9104,
+      "missing": 8,
+      "one": 1424,
+      "edge": 413,
+      "triple": 16,
+      "seeds": 10957,
+      "value_prunes": 5284,
+      "visited": 44541,
+      "max_at_visited": 11
+    },
+    {
+      "q": 11,
+      "cones": 1455,
+      "missing": 0,
+      "one": 0,
+      "edge": 0,
+      "triple": 0,
+      "seeds": 1455,
+      "value_prunes": 992,
+      "visited": 1764,
+      "max_at_visited": 10
+    },
+    {
+      "q": 12,
+      "cones": 127,
+      "missing": 0,
+      "one": 0,
+      "edge": 0,
+      "triple": 0,
+      "seeds": 127,
+      "value_prunes": 127,
+      "visited": 0,
+      "max_at_visited": 0
+    }
+  ],
+  "unresolved": 0
+}

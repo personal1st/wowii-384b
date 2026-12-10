@@ -1,0 +1,22 @@
+{
+  "17": {
+    "pairs": 106928,
+    "capacity_exclusions": 65682,
+    "differing_pairs": 0,
+    "matching_comparisons": {
+      "five": 188,
+      "residual": 24,
+      "four": 1360
+    }
+  },
+  "18": {
+    "pairs": 64730,
+    "capacity_exclusions": 46775,
+    "differing_pairs": 0,
+    "matching_comparisons": {
+      "five": 50,
+      "four": 917,
+      "residual": 3
+    }
+  }
+}

@@ -1,0 +1,1752 @@
+{
+  "neighbourhoods": 249,
+  "exterior_classes": 1044,
+  "checked_pairs": 31942,
+  "search_nodes": 19349401,
+  "surviving_pairs": 0,
+  "rows": {
+    "G@\\|~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 9007,
+      "candidates": {},
+      "pair_output_sha256": "f9f5e25fdf573b436005556b61b557c25122e9922f3709fe12c5c1330a6c9ee9"
+    },
+    "G@\\|~s": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 9121,
+      "candidates": {},
+      "pair_output_sha256": "68eccdeb8449033e4f7fab82e95ab59d7eb5e9c0640f6d555049289feaa9ac74"
+    },
+    "G@\\|~[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 1350,
+      "candidates": {},
+      "pair_output_sha256": "069dd8fbbb1bd0e21bc09b014684c54d59d306d7ecf71d167577aae83fd3a74f"
+    },
+    "G~{WVk": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 11117,
+      "candidates": {},
+      "pair_output_sha256": "2451ceded4df603e008e8455fe66a59dbf0e665f66d6b927ca3d249e7e894a5c"
+    },
+    "G}~ID{": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 15263,
+      "candidates": {},
+      "pair_output_sha256": "2e5d04adb529ed23d4ef6a7b3e2bfd4c407cb4bc54799962dca8199b467cf90a"
+    },
+    "Gtilj{": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 39781,
+      "candidates": {},
+      "pair_output_sha256": "6cda86a71b5e45dff24790c2bedee1dd81e538e817fec102c3d3c9cb53a716a0"
+    },
+    "G@\\}~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 25751,
+      "candidates": {},
+      "pair_output_sha256": "19f5f69d2306738f43d53a83b45d81efb696dcf67ae8d6f03d0dade4628e15c7"
+    },
+    "G@\\}~s": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 29755,
+      "candidates": {},
+      "pair_output_sha256": "92196a0e72894e276fc350ebf386bbfece4a217bc4e61abeeccae591e499888c"
+    },
+    "G@\\}~[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 9102,
+      "candidates": {},
+      "pair_output_sha256": "0fae3323e82b51f53eef4cf5188fa63e5e354d12c2f28131b9af4a0d24ac0e84"
+    },
+    "GC\\z~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 22579,
+      "candidates": {},
+      "pair_output_sha256": "b562a6a3d688b7128e221040014f41b65d6c1b6abcbc74e244d6d5da42911c33"
+    },
+    "Gse|r{": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 230709,
+      "candidates": {},
+      "pair_output_sha256": "5e0c16c09260a877b5c8dba06743fbbf33f8744153514c0f60f6c4d7a609675d"
+    },
+    "G@\\~nw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 59710,
+      "candidates": {},
+      "pair_output_sha256": "0e84e7c76bac64ed227ab28e1ef2d73139e695c861b6205a095d2740a2222dbc"
+    },
+    "G@\\~ns": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 68584,
+      "candidates": {},
+      "pair_output_sha256": "395241bdeec111f64a14b06cb158a0b84f3c6e356176b8e0804fe6ba8d1e3a46"
+    },
+    "G@\\~nk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 31533,
+      "candidates": {},
+      "pair_output_sha256": "4d2e0153cb7fad5afbd34121248db381f4b96cb201e3808964ec66cf000b9fef"
+    },
+    "GBX|~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 47708,
+      "candidates": {},
+      "pair_output_sha256": "f05a9ddffd26dc8360d217f5744410cbabad63f28defc241c3d49e076d9dc2c3"
+    },
+    "GBX|~s": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 55366,
+      "candidates": {},
+      "pair_output_sha256": "33ded62d1a336bd599f341f0bfea0bf6f84fe5367f8c56c1056f83f9c158c6bc"
+    },
+    "GBX|~k": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 23636,
+      "candidates": {},
+      "pair_output_sha256": "79dbe5a2a15e14a46403948b1e272623c510fdcec2e15fd66542bfb5b90ace00"
+    },
+    "GBX|}{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 23370,
+      "candidates": {},
+      "pair_output_sha256": "0cbad90a7da5b2df13905e473280c886a6e8a931d7d1b3034367fc6f85b3d55b"
+    },
+    "GBX||{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 10281,
+      "candidates": {},
+      "pair_output_sha256": "0e1035ac3913c1265f8be31c543f79e97826f66e2c794d5e8cc56e514b4b7f1c"
+    },
+    "Gp~yFs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 18905,
+      "candidates": {},
+      "pair_output_sha256": "f3259045fca0f1165b1a47c1740fcdd43c985bd212f278af8716a1158754aac1"
+    },
+    "Gp~yF[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 2037,
+      "candidates": {},
+      "pair_output_sha256": "9ff44380313a03cad8c0cb67370f90d711d72eb5e8d4de581f3310d9c0a0817e"
+    },
+    "Gp~yE{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 7503,
+      "candidates": {},
+      "pair_output_sha256": "7aa7d8c1a04ae0126aac821bb884e9829446c5c4d74158a954e6cde021d7ca73"
+    },
+    "Gp~yD{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 7155,
+      "candidates": {},
+      "pair_output_sha256": "c9338cf1e4fb61c3de56cb1d16ef53ca47f9df0017cb9900a9f75734b5e6b0a6"
+    },
+    "Gp~yB{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 7332,
+      "candidates": {},
+      "pair_output_sha256": "ad1de765f358ae9e96940ccd7b2e63d895386fdaad48ca8b3be45deba5430fb4"
+    },
+    "G~{WNk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 2722,
+      "candidates": {},
+      "pair_output_sha256": "7d1994a0010caaaf6e48a5961c5451b8b957e34e848c3007b140f1b616c6db34"
+    },
+    "G~{WM{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 384,
+      "candidates": {},
+      "pair_output_sha256": "e21da1de530229b450d38a4045a924a44afafca82ea0ac90cc4cdb65732c23d1"
+    },
+    "GB^b~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 45525,
+      "candidates": {},
+      "pair_output_sha256": "83825f1b370a9540cad6e67022560605ee4c8146e732743595603f1be411748b"
+    },
+    "GB^b~s": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 19888,
+      "candidates": {},
+      "pair_output_sha256": "b9046a63fa0aaaccd1d3f6d419ee228a5ea179e0bf8c769a6570c105c8a7ad48"
+    },
+    "GB^b~k": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 21166,
+      "candidates": {},
+      "pair_output_sha256": "cabefb60f2622668ffa9aba9fdb7957b3e460e9dc8c656dc4c93501af126a60c"
+    },
+    "GB^b}{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 20969,
+      "candidates": {},
+      "pair_output_sha256": "00328eba800e5d0036da28483246df14c99d6600bf07e28dfb9323fce21ab939"
+    },
+    "GBX~vw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 95852,
+      "candidates": {},
+      "pair_output_sha256": "3f97535e0f3404de6183d2204c444b0d33e9c4c6c99aa88e1371726bcb3b55e5"
+    },
+    "GBX~vs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 60624,
+      "candidates": {},
+      "pair_output_sha256": "7517a7f144f8c3eee504b806936454297be2073b1ae390600198250ca651174b"
+    },
+    "G~zDB{": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 27678,
+      "candidates": {},
+      "pair_output_sha256": "1024e304948769e5b64e4d64c0d42f73fcc2f3ce13ff19579f0a41f8d20bf625"
+    },
+    "Gn{[f[": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 141300,
+      "candidates": {},
+      "pair_output_sha256": "bb0770cf7c98c278c22f7494dd27e20d71fbdc0c0c4d4801918a2970b39ebb58"
+    },
+    "Gn}Sf[": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 29358,
+      "candidates": {},
+      "pair_output_sha256": "c06117c96dbf943cdfe7125517db3262de62ffb90e4d2a5b811a4df32aadba6a"
+    },
+    "Gn}SVk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 56510,
+      "candidates": {},
+      "pair_output_sha256": "2c65d30c3dd405087c2377b2847763fad75128078017f013d9661a5737144299"
+    },
+    "Gn}ST{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 29622,
+      "candidates": {},
+      "pair_output_sha256": "dd0610319c7b41c1bdd84543d8c17cf27578176f4039d9d0e8ea0d4384bb9ed8"
+    },
+    "Gn}SR{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 59419,
+      "candidates": {},
+      "pair_output_sha256": "04729f5940497ab155d824cf70aebf2b036c6d86fbab1426e0880f66997b0f82"
+    },
+    "GA]|~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 58122,
+      "candidates": {},
+      "pair_output_sha256": "563e3faefafe46a3f013ccb379d4aa6ca05f23ead77eb2d6346d3bc8bf9a029f"
+    },
+    "GA]|~k": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 55716,
+      "candidates": {},
+      "pair_output_sha256": "ae6c77f683d39dbce39b7619b03028d10291f51c9abdfd89f0a0e41ea1675593"
+    },
+    "GA]|~[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 28334,
+      "candidates": {},
+      "pair_output_sha256": "c4041126eb66ae934d8946bff000e23b7184c907903b6c276e3691451a857afd"
+    },
+    "G~ySR{": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 152428,
+      "candidates": {},
+      "pair_output_sha256": "0f740f7ab50a01c0e2a1df1f08534ece315e85a3a5283debae900dcf01772a51"
+    },
+    "G~|AL{": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 1588,
+      "candidates": {},
+      "pair_output_sha256": "34b501428eef3992e194e3b515b1c5dc81add9188b5282052964fde39c6421b9"
+    },
+    "GBh|~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 38523,
+      "candidates": {},
+      "pair_output_sha256": "c1074b82acae2bc111b425dc7a4c0d1d2995bea339ad0aabdce53a65e51a13b4"
+    },
+    "GBh|~k": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 19595,
+      "candidates": {},
+      "pair_output_sha256": "2b009450c5db0ad408e845dd9c297c88f6f75c62b11174003a5cfbd44413738c"
+    },
+    "GBh|}{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 20518,
+      "candidates": {},
+      "pair_output_sha256": "b4cd6b025a879d814b5f641f28c76b946ae8833bec99a9824aa5a3591177949c"
+    },
+    "G@]~nw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 216214,
+      "candidates": {},
+      "pair_output_sha256": "f5202972e9fe2e82c4cd720f68e91e9641301031025c282b94d07bf8bfe5941c"
+    },
+    "G@]~ns": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 196234,
+      "candidates": {},
+      "pair_output_sha256": "f9fb1393f5d68d98b9bc0fb16eb5f73f13b279b3bbb3bafacc37d4225603737d"
+    },
+    "G@]~nk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 62619,
+      "candidates": {},
+      "pair_output_sha256": "af01a3898781580296bf9ad73cce963c44d2e8c929892460e27503d15ab04125"
+    },
+    "GBY|~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 59529,
+      "candidates": {},
+      "pair_output_sha256": "96af131fe1e9bd3face877e0ec28b32392d64debc1c97c53961ad9a756b173ad"
+    },
+    "GBY|~k": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 50719,
+      "candidates": {},
+      "pair_output_sha256": "c79c8e64bdf37e0fd52941e15d87fb8dae80979530b25638372cce6ff2c86895"
+    },
+    "GBY|}{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 40447,
+      "candidates": {},
+      "pair_output_sha256": "6188448b70f27dff41b64807e5d6e8bf3b2c122cdffec9a79f8d5c76f9db495c"
+    },
+    "G~{O^k": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 9399,
+      "candidates": {},
+      "pair_output_sha256": "e44db9c6dd6c4e2e7b724b425a81cf93e710db2ab5f96b2b95edab8288a77c7e"
+    },
+    "G~{O]{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 2991,
+      "candidates": {},
+      "pair_output_sha256": "9228ba4fae34a90640f849606a354d2d9539d4af163c3fe8e907c18ab46616f6"
+    },
+    "G@N~vw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 205557,
+      "candidates": {},
+      "pair_output_sha256": "387a7241307d93fc2cc8de739ced4d34dd886983cf8edcc0148bd98cf4766ea8"
+    },
+    "Gl}Kvk": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 188940,
+      "candidates": {},
+      "pair_output_sha256": "d0bf03ee9646f3f51563b2df23c724c6335bffde3af71b299ddc04022256976b"
+    },
+    "GyVzD{": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 88644,
+      "candidates": {},
+      "pair_output_sha256": "4cdca786fa97441879c05c8f1cf5d5f7409b33f6a8b1156d609394f25c3d43dc"
+    },
+    "G~zCJ{": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 18777,
+      "candidates": {},
+      "pair_output_sha256": "a2a91cb8842fa54d823ce53c5c0b60e2db771f609f209d04e99f78a24e90ff87"
+    },
+    "GnZfD{": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 56750,
+      "candidates": {},
+      "pair_output_sha256": "64eb45531fb19fd9693d01e1bc6e04e0aa02e60fbb63bba76a785acffb0120a0"
+    },
+    "GN{hnk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 143057,
+      "candidates": {},
+      "pair_output_sha256": "0f37c3ae7e92e54cb0e1e5ee1aabcf06616258c8563fd9cada421201916bd3af"
+    },
+    "GN{hm{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 149186,
+      "candidates": {},
+      "pair_output_sha256": "550df360848222accb6c6226225b0d3db08bcab4e32e3d0411508910376996e4"
+    },
+    "GC\\~^w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 57278,
+      "candidates": {},
+      "pair_output_sha256": "c1d5f4b021faf4bf05310c0e2278c65a623b3a2adbc17681f41f1cecb6faa6d1"
+    },
+    "GC\\~^s": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 54429,
+      "candidates": {},
+      "pair_output_sha256": "5b000caf94a72e917a3bc1bb2fffd33d264f564b27bce40907169957134ff83a"
+    },
+    "GNxYvk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 137181,
+      "candidates": {},
+      "pair_output_sha256": "ea67c56cae4c4a64d352d3f7e319facebe611bb74dea2ad1ddb821d89d668989"
+    },
+    "G}ysb{": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 209218,
+      "candidates": {},
+      "pair_output_sha256": "fbc2b14c49ab7b3576a25efb5bb9f8305f3d72fdaa60b1f2c9468d6872b99972"
+    },
+    "G~ySJ{": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 16946,
+      "candidates": {},
+      "pair_output_sha256": "ca67a356b7bcd45c789ec13ea7c3b55afef533bbceddea10517d2d6a2e1df569"
+    },
+    "G~qkb{": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 23689,
+      "candidates": {},
+      "pair_output_sha256": "35660d1915120f934d9b62896173d41365dbbaa4ca65b29d3f0ce3a4bcb98d6e"
+    },
+    "G}muB{": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 132401,
+      "candidates": {},
+      "pair_output_sha256": "3d49a0980bf0f2fe36133122bd484fe9ab1920e2500d90152d7124fba95ab7db"
+    },
+    "GPT}~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 48650,
+      "candidates": {},
+      "pair_output_sha256": "59a97eea72cec416f212da9aada37ae3d000cf293edf0c4c8a1e46370a661c8d"
+    },
+    "GPT}~s": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 42713,
+      "candidates": {},
+      "pair_output_sha256": "5b9ea5035f398bd28d5a57f12648cd4f8f53fc4a4c5c2e0644479311bc10339f"
+    },
+    "GPT}~k": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 34717,
+      "candidates": {},
+      "pair_output_sha256": "bf4b9b0e6e49f7b255486727b70ecf8d01c9f51b23bf8f176bfe0b9c4ba1f28d"
+    },
+    "GPT}~[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 34059,
+      "candidates": {},
+      "pair_output_sha256": "510b3622ad21b1144e03510014b2f92bf8cb8b293b567b190879af012c7e2ed5"
+    },
+    "GPT}}{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 17091,
+      "candidates": {},
+      "pair_output_sha256": "41b7e346fce34718b4b036d6f95526051e8285650fb93327848377fe78b845bf"
+    },
+    "GNljfs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 20316,
+      "candidates": {},
+      "pair_output_sha256": "c77dba4bd01ac778503d246c96fe25dee912d986ceff87adc20fae2d8d9c2ef2"
+    },
+    "GNljf[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 38205,
+      "candidates": {},
+      "pair_output_sha256": "c9517d77cf1b5238a70fbccc5508c79f56febf815ffabb7ff4b739ae8cb1a67a"
+    },
+    "GNlje{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 40673,
+      "candidates": {},
+      "pair_output_sha256": "d38ba063135dbb72c56afa3da65698d5b503af1fc44c447cedacfd86d3dbf097"
+    },
+    "GNljd{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 37996,
+      "candidates": {},
+      "pair_output_sha256": "886b6bc0a04b501f710d6a7e6d9be7e67aa41b106b8ec26421925718e01de1a0"
+    },
+    "G@t~nw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 266215,
+      "candidates": {},
+      "pair_output_sha256": "c06cfc3c59cad74f246c36fda5f9d7b49bd30b54fb4b99635aaa4c5ef870d68c"
+    },
+    "G@t~ns": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 245162,
+      "candidates": {},
+      "pair_output_sha256": "b9db436a68390f27b16b1404ec1815c340715c677b30075a39802c6c46088fa5"
+    },
+    "G@t~nk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 188005,
+      "candidates": {},
+      "pair_output_sha256": "55bc32999c097864ef5128261a451d6de07a003d0be9139d6be163660b32ff8a"
+    },
+    "GyuyVs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 153711,
+      "candidates": {},
+      "pair_output_sha256": "4cb34609c39729550f073b7a898cfaa97f013190e5589bfcefb3dc6c9f9cb465"
+    },
+    "GyuyT{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 266981,
+      "candidates": {},
+      "pair_output_sha256": "903d3c2ec6f7e2986b6b2b7f32bc641bf6f03e392c7cb91752fedd5d53a3eb14"
+    },
+    "GtviNs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 47021,
+      "candidates": {},
+      "pair_output_sha256": "d444940884c123635f4618ca5b5b65b02ecbb8d8ec90c58a7c5cb78e64526bca"
+    },
+    "GtviN[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 20245,
+      "candidates": {},
+      "pair_output_sha256": "ea501afd53e1f1c776ecf147d7a98c1938402a55ace14d04bb1eff165339a3bf"
+    },
+    "GtviJ{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 41783,
+      "candidates": {},
+      "pair_output_sha256": "fc5c5db41a5f26aa84cdd262aed48326b32dc81185492acacd8b72c8f9366cda"
+    },
+    "G~eqV[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 41134,
+      "candidates": {},
+      "pair_output_sha256": "a30133f3fe6e04e2d8b511b6fbf30be8c543d0b0a41dd688c545fa6a56cb89a3"
+    },
+    "G~eqU{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 28487,
+      "candidates": {},
+      "pair_output_sha256": "9678c5fefa01f796007220a4e4957b6094b42fc4d290ed297c6790ee57e47782"
+    },
+    "G~eqT{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 32992,
+      "candidates": {},
+      "pair_output_sha256": "96ecb100285698deef0b01ca0869e585c896261f057668b781a36dfea85cecf8"
+    },
+    "G|VhNs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 58654,
+      "candidates": {},
+      "pair_output_sha256": "7c6dda7503dfc76df7440086158c5fa37c0c490c1f20ba92c3eda7feb0ef2faa"
+    },
+    "G|VhL{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 52626,
+      "candidates": {},
+      "pair_output_sha256": "e464b6ebe46fa29ff213cc8c85641796031010afaf362cf1a12926c2784432aa"
+    },
+    "GFvH~s": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 56674,
+      "candidates": {},
+      "pair_output_sha256": "18d06c7676cb557df5535e60abe96b195e9deed91e9a54ecb1928d53f4711ec8"
+    },
+    "GFvH~k": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 51197,
+      "candidates": {},
+      "pair_output_sha256": "ba7270e389fcd1d36c58e19dac52b4cc4f00b2514009ef1f9db078c801b8690c"
+    },
+    "GFvH~[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 55650,
+      "candidates": {},
+      "pair_output_sha256": "41980bccc0710b06bbcdb3b350c79d0a318ef4da90d6c1f49fe3f2bcc13a3224"
+    },
+    "GQT|~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 25027,
+      "candidates": {},
+      "pair_output_sha256": "77ca7317940f38f63afa57568c9f394bce24cf6307847db04e2dc6a0f5a4278b"
+    },
+    "GQT|~s": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 26481,
+      "candidates": {},
+      "pair_output_sha256": "dba19e2ccc14af1fbac4946fc85d593457abfbc3bcbb6067452fcaf6ac746963"
+    },
+    "GQT|~k": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 9658,
+      "candidates": {},
+      "pair_output_sha256": "d52f45724553446b902b48e689f11d29d9eca8df57cda429ea2a970b9c1ea858"
+    },
+    "GQT||{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 3264,
+      "candidates": {},
+      "pair_output_sha256": "5698003b417e175c38e3e447f141291c072aff627f7bc2cf5dc310be5c6dcf0b"
+    },
+    "Gp~o^s": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 651533,
+      "candidates": {},
+      "pair_output_sha256": "2feaba8340ab1f71e13868e11d9d9bcdfc1e7ae34ffcce50c32f171cbef659d7"
+    },
+    "Gyu{Vk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 49515,
+      "candidates": {},
+      "pair_output_sha256": "242628ac165cd00beca462ec20fafcfdcd6e9eb2ce0c75922a4ae4d2ef0d9d93"
+    },
+    "GfzMfk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 37578,
+      "candidates": {},
+      "pair_output_sha256": "d293466d553fb0584eafa0e2803ac171094a38a4ee8afa269de7302d835e8d12"
+    },
+    "GfzMd{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 43275,
+      "candidates": {},
+      "pair_output_sha256": "fa6f9c547a1d1e584d1c5eaf68dcd19850059ec9fdd81106d75638dbfb34a91f"
+    },
+    "GHN]~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 249807,
+      "candidates": {},
+      "pair_output_sha256": "3bb0050626a8704cdc8915a85fad005617849fa3ab6fc6f3ad9741965bc7eb77"
+    },
+    "GHN]}{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 56510,
+      "candidates": {},
+      "pair_output_sha256": "a4cca403068d43ad6a387abffdcd37700a53fb46766902b4237b25a90b515e8c"
+    },
+    "GyVwvs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 25695,
+      "candidates": {},
+      "pair_output_sha256": "02520e9a577fdcf33a7f4b752472238b7e048b4e2773b91e12bcebaf0f371dd9"
+    },
+    "GyVwvk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 9453,
+      "candidates": {},
+      "pair_output_sha256": "1ec0d44a7472204d55c6d9ba050271d909a4ffa04ddff87392c82b00aac7b899"
+    },
+    "G}thfw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 19351,
+      "candidates": {},
+      "pair_output_sha256": "fc05e2641e5797c7dcb10a17fedfcafee3dd571000b39531e7103e056cb77a2a"
+    },
+    "G}thfs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 40562,
+      "candidates": {},
+      "pair_output_sha256": "88cdce584d00798192bffed4a0e3cbaf5ab5a26217714297ff47686c5630d4b1"
+    },
+    "G}thfk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 50319,
+      "candidates": {},
+      "pair_output_sha256": "ecf9184a55660bc261f45649f5355b1b2a6258578f90659c61cd327974107b7a"
+    },
+    "G}thf[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 54009,
+      "candidates": {},
+      "pair_output_sha256": "a8496f6fd89adfc246a30ae9e8fa7d4b5d1ac041aaf06b42e0b7b10b81c02e6f"
+    },
+    "G}the{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 58603,
+      "candidates": {},
+      "pair_output_sha256": "cea44cd47d629960816649201429ae2429f459f56e2a0bbf9fd4368dd4c06d0a"
+    },
+    "G}thd{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 49282,
+      "candidates": {},
+      "pair_output_sha256": "5854f649b29aba34daabe872f381e81311393f8a10e5636a5482f1b00a82da81"
+    },
+    "G}thb{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 44505,
+      "candidates": {},
+      "pair_output_sha256": "36c431096a6e76eb111c2121c2cb8253c7c5d3dd1866b38b7476bb39fdda704d"
+    },
+    "G|bJ^w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 47608,
+      "candidates": {},
+      "pair_output_sha256": "0ecfd6aa9a26de34280793121cc9e793df44d72c631f7fce96ebb890fc555766"
+    },
+    "G|bJZ{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 46922,
+      "candidates": {},
+      "pair_output_sha256": "ea8d43e405615dbde8f719a528b568e9dd9f8c27ba0267fbdddc8193f8ada3d1"
+    },
+    "G@^vvw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 745055,
+      "candidates": {},
+      "pair_output_sha256": "9c5f4f5816b7a19b2418df495dbc5142f4748b90727fe0603029b837d0e15d47"
+    },
+    "G@^vvs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 393468,
+      "candidates": {},
+      "pair_output_sha256": "3fffde41ec3d515dcbaea8266f0119eb8e5d59294b4132042842908e0ae7152d"
+    },
+    "GBY~vw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 182872,
+      "candidates": {},
+      "pair_output_sha256": "ba3ce8eac6cbecef1155e7ba0e2901d1a0fd56a62ee0c0dd23a4e8b028ee3feb"
+    },
+    "GBY~vs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 66773,
+      "candidates": {},
+      "pair_output_sha256": "74af68d4fb2aa4d238fdfcddb8db703698aa33ce2b1f83b67af217c71c01e946"
+    },
+    "G~yO^w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 2663,
+      "candidates": {},
+      "pair_output_sha256": "1700aac60a70e3997f53a892c92d752beb651258e1b68b76967e88d524ee3e02"
+    },
+    "G~yO^s": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 8934,
+      "candidates": {},
+      "pair_output_sha256": "2c5c019af630918d0029932ea4db186788900160deef34b8116509741c610838"
+    },
+    "G~yO^k": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 26013,
+      "candidates": {},
+      "pair_output_sha256": "b8d2e3aba909e2a03133e4187f43242b41f06849f2e799714a50af69a42f0a31"
+    },
+    "G~yO^[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 25130,
+      "candidates": {},
+      "pair_output_sha256": "2c766544474a8b8f2cb9b5416fc01cc4142077f7a0b1319802af1ee1c55f80f6"
+    },
+    "G~yO]{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 24377,
+      "candidates": {},
+      "pair_output_sha256": "4c704499f6c0d03bf8daac9464181d36e1f237aebf823698c6f32d18860b2f34"
+    },
+    "G~yOZ{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 33383,
+      "candidates": {},
+      "pair_output_sha256": "3ba36289d47cbb28aead8765dbd880e86d5e96ee0550e0039331d7b47843a304"
+    },
+    "GI]t~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 53262,
+      "candidates": {},
+      "pair_output_sha256": "8b225fd49de986e212c864c9c653c5f5997a7c0ea92f492fbdcc8d9fcde50558"
+    },
+    "GI]t~s": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 52872,
+      "candidates": {},
+      "pair_output_sha256": "85ca963143d0331b152b598fb488ff8ab21ce5c39b411bb3f9c11f2888ecc34d"
+    },
+    "GI]t~k": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 50588,
+      "candidates": {},
+      "pair_output_sha256": "d6b8e0d27d67957061cb92d2a7dd2746a98b29cd45df5dbd3191d40507dbd452"
+    },
+    "GI]t~[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 53455,
+      "candidates": {},
+      "pair_output_sha256": "2dad238f89afab6941409dfaafcdc76fdff654526d9c0b81dc7e516a38067178"
+    },
+    "GI]t|{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 45824,
+      "candidates": {},
+      "pair_output_sha256": "ea1f1fa42ad3b239de2dbc9b09724c6ade4bce37837547fe29dd81ac474b8afc"
+    },
+    "G^nKNs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 69185,
+      "candidates": {},
+      "pair_output_sha256": "43b25f0420f5303eeaa868a3ea5b0d7ab39a608459773a17b64f7e33fe16e4cf"
+    },
+    "G^nKNk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 52572,
+      "candidates": {},
+      "pair_output_sha256": "e69efd096db2eb0056804c6a214c07b878f550a65e4f6a18ac83afde6c173a38"
+    },
+    "G^nKL{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 48075,
+      "candidates": {},
+      "pair_output_sha256": "355e75203896337d5348647138ee1813087357c0807f14a2d33175a53a028999"
+    },
+    "G^nKJ{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 60336,
+      "candidates": {},
+      "pair_output_sha256": "dcd523cbbddbec194888fa109d44856e458809db30853f36c84d2607b4fa5e16"
+    },
+    "Gtvhfw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 3034,
+      "candidates": {},
+      "pair_output_sha256": "9b849e7213292c9edcbf746b9bc860f4c5fe4feb99707e95eb33b6dba88f5c03"
+    },
+    "Gtvhfs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 27119,
+      "candidates": {},
+      "pair_output_sha256": "583608e4017b4740c70c4959a773f35f999d301f41a07b4d0d1f77e1001e79ba"
+    },
+    "Gtvhf[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 26560,
+      "candidates": {},
+      "pair_output_sha256": "58a95956773939940e95cc443d1174c88eeb8ad5e501d1f6205fe92e0e799733"
+    },
+    "Gtvhd{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 10527,
+      "candidates": {},
+      "pair_output_sha256": "69d6d95da6253b83c48824ad14b010144d06ca9ad817e9ae5a000c08e7795c3a"
+    },
+    "Gtvhb{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 34228,
+      "candidates": {},
+      "pair_output_sha256": "aa03833b01cb4f931e4f3bab946ce2df42c8f149e2e020eaee6d98583cbf7a93"
+    },
+    "Gljwvw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 41511,
+      "candidates": {},
+      "pair_output_sha256": "c884b09c08d2119fbbc7c36bdade3667aa9aadbe8614e919798609b6c5042576"
+    },
+    "Gljwvs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 145514,
+      "candidates": {},
+      "pair_output_sha256": "c6be59a09696e087ebd75a6cb736fb35a0908254419313313cf6e96a709d19d0"
+    },
+    "Gljwvk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 80429,
+      "candidates": {},
+      "pair_output_sha256": "6a7f8bf7b8ea1a52ecca6fad51316a7c3791684eb8ab70fa877427c8a96f3d33"
+    },
+    "Gljwu{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 67678,
+      "candidates": {},
+      "pair_output_sha256": "a8f7478722f1da75ac38e86afc125a48d26c2ff19f75bdf85c75e2d9b7f80d09"
+    },
+    "Gljwt{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 74350,
+      "candidates": {},
+      "pair_output_sha256": "f8066fe4023b1acacf99c328ba45740997672d90d7ea4c94e7f74b4ac7d6f487"
+    },
+    "G`\\t~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 80468,
+      "candidates": {},
+      "pair_output_sha256": "7e56ab8c51cabf559d81b66d53c0dab737c9982cef9ebda1a25a1bbdac580b41"
+    },
+    "G`\\t|{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 44784,
+      "candidates": {},
+      "pair_output_sha256": "34af681e2e2cb03bb5766306f02ee99f64d5874cc785b04aa4422531c2b12969"
+    },
+    "G`L~vw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 35176,
+      "candidates": {},
+      "pair_output_sha256": "ffdbb32e93b0f0f405d09165d5979358eb0c1a11d7711107a9a44037cbdfd677"
+    },
+    "G`L~vs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 29328,
+      "candidates": {},
+      "pair_output_sha256": "1e72dee04439890ad7d5f907b638427f66dcf8456af018dddd47b2b724a6d24e"
+    },
+    "Ghe|vw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 53167,
+      "candidates": {},
+      "pair_output_sha256": "4f4f78b275dd24a6889c5be26f8ea2f68f4e4aa711becd6bf6ef91ce3e4826cc"
+    },
+    "Ghe|vk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 49487,
+      "candidates": {},
+      "pair_output_sha256": "94140945f09f73654757c527c486bf8396d81e81e5184086dbd4c95067c5492b"
+    },
+    "Ghe|u{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 62493,
+      "candidates": {},
+      "pair_output_sha256": "ce1737f081edc9a79a4fc7f92ade1bc78b4617bf174b99f4bc88129cd4613144"
+    },
+    "Ghe|t{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 38404,
+      "candidates": {},
+      "pair_output_sha256": "126488a19b33c607dcd800d8cba7b688ebaf772149cb5ce90bb5a7d9e564a1ea"
+    },
+    "Gxc{~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 35572,
+      "candidates": {},
+      "pair_output_sha256": "117702a8196c79a67c409593a097fa5cb7101b2a185126e376feb5e62d3cf9da"
+    },
+    "Gxc{}{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 34703,
+      "candidates": {},
+      "pair_output_sha256": "a94150d20ea764ec97abb8bd092bdcfc8fee14d458c111cfc0143b7181632d7a"
+    },
+    "Gxc{|{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 8337,
+      "candidates": {},
+      "pair_output_sha256": "27be3276175594b676eb3c8c887197150dc5c5041548b8521ea9e681b64be367"
+    },
+    "Gnkpn[": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 16013,
+      "candidates": {},
+      "pair_output_sha256": "1e91ea84be38ed92d2fbc4e2fc020e35d30f47dcc45a4156bbe7cbf348937a3c"
+    },
+    "Ghfw~s": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 13055,
+      "candidates": {},
+      "pair_output_sha256": "2d68dfc438cda61670936da31520e8ec6007881b6b541f39c16c3bc754a28333"
+    },
+    "GnTNL{": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 60246,
+      "candidates": {},
+      "pair_output_sha256": "6da402e5f2ab79841b06c078b7a107a73aaa20201f3d585fd00656e14fd9f7d1"
+    },
+    "G}qtR{": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 32173,
+      "candidates": {},
+      "pair_output_sha256": "fe5e104565c5f1e8b905dd648035d090718f9aab49c6fc4eda1b06ed2f20931a"
+    },
+    "GN^Sn[": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 9605,
+      "candidates": {},
+      "pair_output_sha256": "9befa593a532db0619eb0df21f1185bb20e3a1ffe267a7e50bec130a36c04154"
+    },
+    "Gls{vk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 45673,
+      "candidates": {},
+      "pair_output_sha256": "34f09d20b6c058c92a4d4be02634b258fe2002fd8a88be378550de046170124f"
+    },
+    "Gls{v[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 40189,
+      "candidates": {},
+      "pair_output_sha256": "8a86db9036785d790317bc867f619dd66e4ebcf681715e52f7fb128bd14099f6"
+    },
+    "Gls{r{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 39400,
+      "candidates": {},
+      "pair_output_sha256": "4cb9cccfb065dfbf84931fd81ed3af787fc131a69e1cb52d2243e30b823ef2a3"
+    },
+    "Gh`}~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 37152,
+      "candidates": {},
+      "pair_output_sha256": "c81de4ed910d995c1244358da9c699ad6018d2fd02bd49523330f03f372c19a5"
+    },
+    "G@vnnw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 93392,
+      "candidates": {},
+      "pair_output_sha256": "828c246e031f2e456a706967e30bac390b91be707168e526c2adbb1516d0ad2c"
+    },
+    "G@vnns": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 79689,
+      "candidates": {},
+      "pair_output_sha256": "93d0d21f7c84059a0cdb0cbc4109d1f13dcc4ae4f88ff908ce689b8a7588b091"
+    },
+    "G@vnnk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 60560,
+      "candidates": {},
+      "pair_output_sha256": "ef380a27b4f571f14c7fc5b0b891f39dea5972440d0aab4cd46d4767acd0a3d9"
+    },
+    "GBfn^w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 96565,
+      "candidates": {},
+      "pair_output_sha256": "01356cad01e3a67b925da95d0524477f9b57df7d916a595a2b3eb7eb3f11ac9f"
+    },
+    "GBfn^[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 50848,
+      "candidates": {},
+      "pair_output_sha256": "89bbf4e8b576693f656e836dc3a8747132e12512f39455315c14a7f218caa756"
+    },
+    "GxNg~s": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 31066,
+      "candidates": {},
+      "pair_output_sha256": "82b3257faffe3c59228aba33d0303d1ec57966d4d1258d1beb4110fa915ed813"
+    },
+    "GxNg~k": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 24487,
+      "candidates": {},
+      "pair_output_sha256": "2c613716e39e4bc4306b2204b67377fac0d7bc0e330ab1473c2bc19d2561959e"
+    },
+    "GgF~vw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 67629,
+      "candidates": {},
+      "pair_output_sha256": "5cf8a54747b61f33f51ebde760e29c49a52d9a69ecc02111d76f3a87e11d6b98"
+    },
+    "GreV^w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 61656,
+      "candidates": {},
+      "pair_output_sha256": "8c101cd4f7cb88ce3528fdf5d08897a3906973911a9b5ca90fd871d582178204"
+    },
+    "GreV^[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 112846,
+      "candidates": {},
+      "pair_output_sha256": "46d9db091d24ce1b740ba0d966811d5d4edc196aefac80e6d55b1c3265537eef"
+    },
+    "GHf^vw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 64644,
+      "candidates": {},
+      "pair_output_sha256": "c533b07cca584b820d51d3a95fce677f9d07b70591581607f8d00e6b3ba3f2f8"
+    },
+    "GHf^vs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 53566,
+      "candidates": {},
+      "pair_output_sha256": "6f51b62f82ef63990c656afcd5ff944408db7a4dab098818bcad9c175992e022"
+    },
+    "G^TmVk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 48988,
+      "candidates": {},
+      "pair_output_sha256": "7659b00c26dd92658790c13a911f8c2c869e75ceadd228742df2b213e5aebc46"
+    },
+    "G^TmV[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 46203,
+      "candidates": {},
+      "pair_output_sha256": "54d867b0c454b73bca69bbed7ce052bce82b0bb9a930204285801e45f1bf3504"
+    },
+    "G^TmU{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 45541,
+      "candidates": {},
+      "pair_output_sha256": "70dd2e564781371b99e856d78215cb794df93a1d0224f5f287bda0b73cf2d115"
+    },
+    "G^TmT{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 67054,
+      "candidates": {},
+      "pair_output_sha256": "74e271442b5a02de2d94dc1df574dba63568512dd72a7aa82cf2288c3cb3a123"
+    },
+    "G^TmR{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 44664,
+      "candidates": {},
+      "pair_output_sha256": "b6a390fc1d18b39a3f65caf01efaed4e5e5bec7225d8105c2f0609274bcd1ffd"
+    },
+    "GltjNs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 33806,
+      "candidates": {},
+      "pair_output_sha256": "149e6e6e3404a67a7a0fe3d964b21c273b07a75f8c24e3f69a3619b933bd4d57"
+    },
+    "GltjNk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 34016,
+      "candidates": {},
+      "pair_output_sha256": "d65d01bdf6d064a6a7ab7287b73c647a4a2643ba38e8472128ff6c88092fb735"
+    },
+    "GltjN[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 28081,
+      "candidates": {},
+      "pair_output_sha256": "1c3e67ec1429780ad4affdf5e72dbe4f7ff92ccf9ed2b2587ca54e9d8c7ad49f"
+    },
+    "GltjM{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 38000,
+      "candidates": {},
+      "pair_output_sha256": "0a5c6e5a75bcfa85b81e20143b89da7fe50921f637796ade65ffaac2d01d7329"
+    },
+    "GltjL{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 38618,
+      "candidates": {},
+      "pair_output_sha256": "95adc4428e55dca91f9b826c9926b8ab18bdd31fb3609a37047f558e01666a35"
+    },
+    "G@vvvw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 113605,
+      "candidates": {},
+      "pair_output_sha256": "ba528e47aa4ffbd3866f379a3bb2840af5ef189ef94d2a7cb59832523c27084f"
+    },
+    "G@vvvs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 166426,
+      "candidates": {},
+      "pair_output_sha256": "880231477974ef82eb55c4a854ee00faf4ca1ca7ceb19556cb5e3aeb7ffc0390"
+    },
+    "GFh}vk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 43825,
+      "candidates": {},
+      "pair_output_sha256": "caee6d4036e58af9020ec36d09e6365675652e28c6ba8433624c32762c5fe1d4"
+    },
+    "GFh}v[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 56060,
+      "candidates": {},
+      "pair_output_sha256": "16f3f487a0825617c430adcbabf2f655fb79c598702a090a3f5e16cb52dfbef4"
+    },
+    "GHvT~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 103620,
+      "candidates": {},
+      "pair_output_sha256": "00533122f25bf596242aa0cf956b1331b4c7402d497aa68ac5c396474ec13fe8"
+    },
+    "GHvT~s": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 174545,
+      "candidates": {},
+      "pair_output_sha256": "d7b21ca7f12d1e5c556c42828256ff579e3bf607f1bf578aa01e088cdff5d51c"
+    },
+    "GHvT~[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 113959,
+      "candidates": {},
+      "pair_output_sha256": "ae023ef4f5a186eb5d1c0af1803090e624a477d5a6aa63a2b7a440fee30f6234"
+    },
+    "GHvT|{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 78658,
+      "candidates": {},
+      "pair_output_sha256": "724be4dc8dc59c91827954a46a0b7e6552def7a65cfe34d878d94e448fa8a437"
+    },
+    "GBne~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 55237,
+      "candidates": {},
+      "pair_output_sha256": "82cf85bd372370fcbdef703c035a1bf0101d782ee8cba95023dee62c207fe3c7"
+    },
+    "GBne~s": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 58772,
+      "candidates": {},
+      "pair_output_sha256": "2d8f8d623b15a1611a830039ba0b10c564cf349d90f22da7b503c92180fb4123"
+    },
+    "GBne}{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 49686,
+      "candidates": {},
+      "pair_output_sha256": "9b640aecc4c6bc7b64d76d81ed2b79a069d73606a5d8222504a31e991ab5367e"
+    },
+    "GXU]~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 97737,
+      "candidates": {},
+      "pair_output_sha256": "0358d829f5162818a52d971a33ff61b4da822a67e604077e0a58718d4069eaab"
+    },
+    "GXU]}{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 54699,
+      "candidates": {},
+      "pair_output_sha256": "28a7b30f7324ce318a8dfe193a3fb30a9d1d7190d85df5dd7c0b475f4c086e6f"
+    },
+    "GhNvVw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 32658,
+      "candidates": {},
+      "pair_output_sha256": "cab06099f362450e4bda3446a7a44e1e0e5f3490b4636b2ba76e9023e8d5c7a0"
+    },
+    "GhNvU{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 32786,
+      "candidates": {},
+      "pair_output_sha256": "28746f16e2e9c867014f9204901c1cf0591292d59f869a628548f4a9b04cf183"
+    },
+    "GhNvT{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 31450,
+      "candidates": {},
+      "pair_output_sha256": "a6c8ec80ec593369d7d1c4dabebfce032f3292d63e51fc917694a009081f3aea"
+    },
+    "GhNvR{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 24964,
+      "candidates": {},
+      "pair_output_sha256": "a26ff2fbf880d55e272bdf04b9a49c57a4125b1d363d856f2b720b3d1e46bd15"
+    },
+    "GYU\\~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 36139,
+      "candidates": {},
+      "pair_output_sha256": "394651e5fc8b6a52a89ab0bae77051a1fb639a5dab6dc085b9141ccd0929fd06"
+    },
+    "GYU\\~s": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 33452,
+      "candidates": {},
+      "pair_output_sha256": "d682ea6e4dc464c8068b2783cbba3348be0e37357488c659be76c4aaf84672c3"
+    },
+    "GYU\\|{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 25875,
+      "candidates": {},
+      "pair_output_sha256": "e10f668aaefa6ea47ff07d647693fd44889b0a01b7a66ee5c7df4b148e743d77"
+    },
+    "Gfw}fk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 36632,
+      "candidates": {},
+      "pair_output_sha256": "981caf664b13faeb1619976f3fcc9e46cfd6ba9e2aba5e3691f2027286f1325e"
+    },
+    "Gfw}f[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 40935,
+      "candidates": {},
+      "pair_output_sha256": "e6500676567ec4022fc5cd444a4898dc4a1b572324fb4eb43ff2c55b0b5e7579"
+    },
+    "G\\VMvw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 79678,
+      "candidates": {},
+      "pair_output_sha256": "03e1ce442fdd18ef8d622b132eb81a88c65e48844fbc5f7566cc3ebabd3e8508"
+    },
+    "G\\VMvs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 60587,
+      "candidates": {},
+      "pair_output_sha256": "0c48abeb87901b931535127000fb0aca606acb0e5e30285a95fefbaeffd02583"
+    },
+    "G\\VMvk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 80205,
+      "candidates": {},
+      "pair_output_sha256": "b5997b25be2ee5316e1880ee78e70dd42da61971ddb910cb3e8fda15f9ccdf05"
+    },
+    "G\\VMt{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 127951,
+      "candidates": {},
+      "pair_output_sha256": "2048f0eb813f2be71f51cfb06d7f318edb10d53d7808501210ec9203e85daa8c"
+    },
+    "GJe~Vw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 37926,
+      "candidates": {},
+      "pair_output_sha256": "a4348802482283c049a08a66287ec35f772cf35b4ae498ca4d2dd6827fed80d8"
+    },
+    "GJe~Vs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 36778,
+      "candidates": {},
+      "pair_output_sha256": "4a349ec0cfae8c4f2d30d7b0d2e4d76363820826fb65d6e8c580c4d47f3183f8"
+    },
+    "GJe~Vk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 36553,
+      "candidates": {},
+      "pair_output_sha256": "75e993a9eccac4ea80c8bc37a3177e78206e02c4ca1ce1e69955d5fab44d095d"
+    },
+    "GJe~T{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 34306,
+      "candidates": {},
+      "pair_output_sha256": "77e282d5563dfd1be03c039fb60cae1ec822bb800d855dce0736715e75079c06"
+    },
+    "GIm~fw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 98524,
+      "candidates": {},
+      "pair_output_sha256": "6e54af373bbab20decc7be2812893fa9363f8f3a438fcb5087f1b5b01cc8c596"
+    },
+    "GIm~fs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 87259,
+      "candidates": {},
+      "pair_output_sha256": "6ff2cfaeb23192c2378ecb317156c2f662a7f992a8d28bc27456564b617f476f"
+    },
+    "GIm~f[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 78376,
+      "candidates": {},
+      "pair_output_sha256": "23265ecb7ced926c2027fdd39d862ec50b9d713665c12f7659e53a2d71c6a01e"
+    },
+    "GIm~d{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 45999,
+      "candidates": {},
+      "pair_output_sha256": "7de934186cda88f0fa837d35e0aae5ab96425c74b2d84c095f7cdf2022de7713"
+    },
+    "GIm~b{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 55374,
+      "candidates": {},
+      "pair_output_sha256": "f7dc7c1e2019d187333bbdea1e70f380b12339363f200d8daf4c939680025779"
+    },
+    "Glox~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 39933,
+      "candidates": {},
+      "pair_output_sha256": "a619ab81d567075bf5aa35a4757e13503d0089f693c1af6549fa928eb7526d24"
+    },
+    "Glox~k": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 42197,
+      "candidates": {},
+      "pair_output_sha256": "cee4d0aa734c87ad24f9e718696f92f8b991ef2cdc771994e061ba1ce0a8db27"
+    },
+    "Glox~[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 46078,
+      "candidates": {},
+      "pair_output_sha256": "49d24a6c31c3d857322c727d585fb69b525645e7b959e8ef3623fc5043118dc0"
+    },
+    "Glox|{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 41778,
+      "candidates": {},
+      "pair_output_sha256": "20751663d0aa6fe7f08579a0edac73a2e8df647766c6491e2b19cea698b066a2"
+    },
+    "Gb]lnw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 37348,
+      "candidates": {},
+      "pair_output_sha256": "12affbbcdf794e6339276b4d62f2084ca7f24fbe0be0ae4b3eefdec5209940df"
+    },
+    "Gb]lm{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 35341,
+      "candidates": {},
+      "pair_output_sha256": "a3385de60b50b7f4b24fb1829d99e8321e2b4b17c3b269413bfd4209788df6e4"
+    },
+    "Gb]ll{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 36762,
+      "candidates": {},
+      "pair_output_sha256": "56ae24ec5f34f9c2e1b9fc0505cb5519827f9a50aeaf74014ad1a46ababfbd60"
+    },
+    "GbY|vw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 259149,
+      "candidates": {},
+      "pair_output_sha256": "c6fd92b03f184de6f725022db1674fc549ef0ac18d979e6ceddb611f3cdd96b6"
+    },
+    "GbY|u{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 156719,
+      "candidates": {},
+      "pair_output_sha256": "f6f10f09c19deaf39b44bd2c4dfded0d0b6bd281799fef72377997d21e9c25f8"
+    },
+    "GbY|t{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 408947,
+      "candidates": {},
+      "pair_output_sha256": "10f924caf8383d23a3a965442a05e5587961b9383ecdd2e382861e3a6467ec48"
+    },
+    "GzeR^w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 444433,
+      "candidates": {},
+      "pair_output_sha256": "e538019ba152cbd048ddd6850f6116e6707f7ec525ea1cc83542b5bf1d64eb4f"
+    },
+    "GzeR^s": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 1305114,
+      "candidates": {},
+      "pair_output_sha256": "73e47904bf490aa31afed159ee1bf62c4228df291ce2b68d31e097197e236f31"
+    },
+    "GzeR]{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 294047,
+      "candidates": {},
+      "pair_output_sha256": "b2160608119b9808ff0773861e74bee0c5c478c4e936317f476c89ff57942826"
+    },
+    "GJd~^o": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 38297,
+      "candidates": {},
+      "pair_output_sha256": "389d6bf50ca38bbcbc84dd882d9b240ffe9c5c598dd8e051281994d67f93764a"
+    },
+    "GBx~no": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 158434,
+      "candidates": {},
+      "pair_output_sha256": "5e999cda0af00ac0298dfaa3fba88dc45b023209b0ee2988ad998c3c9b6edffa"
+    },
+    "G^vm@{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 680337,
+      "candidates": {},
+      "pair_output_sha256": "b81e217caa9af9e5191288d9d624eb3274bda1f6fda30116f34ee352c4c8e2cd"
+    },
+    "GFy}nS": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 95147,
+      "candidates": {},
+      "pair_output_sha256": "3fd29d56ac96326983eba0ed86672ac2a1412e4ae72a926a729cc7cdcdbdd7fa"
+    },
+    "Gfk}^K": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 56775,
+      "candidates": {},
+      "pair_output_sha256": "a6dc2a683d71ef23b07fd151bf05fcf291118a490ab8a61bdfb46da5951a9de4"
+    },
+    "GLp|~o": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 33449,
+      "candidates": {},
+      "pair_output_sha256": "d65c50c236402b4e79b8628c4d7e6a2f863bce5dc4c8e6ecd18d96e9099a751b"
+    },
+    "GIm~no": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 80196,
+      "candidates": {},
+      "pair_output_sha256": "469f16fdbfbba27f8fdfdf33d34a1d3bccd2d7f24bc7bf0e4ad93dddcb303e3d"
+    },
+    "G`]~no": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 55749,
+      "candidates": {},
+      "pair_output_sha256": "caf909ef8d669e987615bbf016c4be758d537e99317da47cce5647ec3751d1e2"
+    },
+    "Gbh|~o": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 39516,
+      "candidates": {},
+      "pair_output_sha256": "a7e21e399c041b8484db042bcbec3bf68265eacb1f326c166ef78bae4663a2d9"
+    },
+    "GFy}vK": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 118979,
+      "candidates": {},
+      "pair_output_sha256": "29a058c7f332f2634e4d609498af77b821e6417995b9062a963bc79a05cdd123"
+    },
+    "GbY|~o": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 95508,
+      "candidates": {},
+      "pair_output_sha256": "ae86fdce05b88badf109860ca4623ea4ee0a16a629e9088f78c45b6d9bd00155"
+    },
+    "GJq|~o": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 49928,
+      "candidates": {},
+      "pair_output_sha256": "0b7d58b13ac1797b63b28a0c520e56482d1bcf68f75d553deddde5598dbfb8c5"
+    },
+    "G@~vno": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 95647,
+      "candidates": {},
+      "pair_output_sha256": "1eb68cf9b01f34ccb65efa7ca14eb838094b78df3ca5b37b4d1930f6f32559ee"
+    },
+    "Gfw}vK": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 117955,
+      "candidates": {},
+      "pair_output_sha256": "10cfc438ba1709ae688a62a6330bfa07c42e39bf125308cc6a0179329b623718"
+    },
+    "GBzvvo": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 230316,
+      "candidates": {},
+      "pair_output_sha256": "65f6d7d97c69c9e178968acddef03e0057f1b48afb14f9157b6912f8a88ee886"
+    },
+    "GLvb~o": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 48340,
+      "candidates": {},
+      "pair_output_sha256": "dab9d9384d86dc083981d205e4f7b6cb7e15e47922fec2c6f92207177498a273"
+    }
+  }
+}

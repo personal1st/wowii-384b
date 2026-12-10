@@ -1,0 +1,272 @@
+{
+  "exterior_classes": 156,
+  "neighbourhoods": {
+    "H]~~~~o": {
+      "sorted_cone_counts": [
+        8,
+        23,
+        23,
+        23,
+        23,
+        26,
+        26,
+        26,
+        26
+      ],
+      "cone_maximum_deletions": 8,
+      "budget": 21,
+      "excluded_initial_labels": true
+    },
+    "H]~~~ru": {
+      "sorted_cone_counts": [
+        13,
+        19,
+        23,
+        23,
+        23,
+        23,
+        24,
+        25,
+        25
+      ],
+      "cone_maximum_deletions": 8,
+      "budget": 27,
+      "residual": {
+        "E???": {
+          "matching_edges": 0,
+          "minimum_budget": 42
+        },
+        "E??G": {
+          "matching_edges": 1,
+          "minimum_budget": 39
+        },
+        "EC?G": {
+          "matching_edges": 2,
+          "minimum_budget": null
+        },
+        "EK?G": {
+          "matching_edges": 3,
+          "minimum_budget": null
+        }
+      }
+    },
+    "H]~vvzv": {
+      "sorted_cone_counts": [
+        18,
+        18,
+        19,
+        23,
+        23,
+        23,
+        23,
+        24,
+        24
+      ],
+      "cone_maximum_deletions": 8,
+      "budget": 30,
+      "residual": {
+        "E???": {
+          "matching_edges": 0,
+          "minimum_budget": 42
+        },
+        "E??G": {
+          "matching_edges": 1,
+          "minimum_budget": 39
+        },
+        "EC?G": {
+          "matching_edges": 2,
+          "minimum_budget": null
+        },
+        "EK?G": {
+          "matching_edges": 3,
+          "minimum_budget": null
+        }
+      }
+    },
+    "H]v~~~w": {
+      "sorted_cone_counts": [
+        12,
+        17,
+        23,
+        23,
+        24,
+        24,
+        25,
+        25,
+        25
+      ],
+      "cone_maximum_deletions": 8,
+      "budget": 27,
+      "residual": {
+        "E???": {
+          "matching_edges": 0,
+          "minimum_budget": 42
+        },
+        "E??G": {
+          "matching_edges": 1,
+          "minimum_budget": 39
+        },
+        "EC?G": {
+          "matching_edges": 2,
+          "minimum_budget": 36
+        },
+        "EK?G": {
+          "matching_edges": 3,
+          "minimum_budget": null
+        }
+      }
+    },
+    "H]v~vzz": {
+      "sorted_cone_counts": [
+        17,
+        18,
+        18,
+        23,
+        23,
+        24,
+        24,
+        24,
+        24
+      ],
+      "cone_maximum_deletions": 8,
+      "budget": 30,
+      "residual": {
+        "E???": {
+          "matching_edges": 0,
+          "minimum_budget": 42
+        },
+        "E??G": {
+          "matching_edges": 1,
+          "minimum_budget": 39
+        },
+        "EC?G": {
+          "matching_edges": 2,
+          "minimum_budget": null
+        },
+        "EK?G": {
+          "matching_edges": 3,
+          "minimum_budget": null
+        }
+      }
+    },
+    "HNzn~z|": {
+      "sorted_cone_counts": [
+        17,
+        17,
+        17,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24
+      ],
+      "cone_maximum_deletions": 7,
+      "budget": 30,
+      "residual": {
+        "E???": {
+          "matching_edges": 0,
+          "minimum_budget": 42
+        },
+        "E??G": {
+          "matching_edges": 1,
+          "minimum_budget": 39
+        },
+        "EC?G": {
+          "matching_edges": 2,
+          "minimum_budget": null
+        },
+        "EI??": {
+          "impossible_exterior_vertex": 0
+        },
+        "EJ??": {
+          "impossible_exterior_vertex": 0
+        },
+        "ECa?": {
+          "impossible_exterior_vertex": 1
+        },
+        "E?EG": {
+          "impossible_exterior_vertex": 0
+        },
+        "E?D_": {
+          "impossible_exterior_vertex": 0
+        },
+        "EK?G": {
+          "matching_edges": 3,
+          "minimum_budget": null
+        },
+        "ECaG": {
+          "impossible_exterior_vertex": 1
+        },
+        "E?Bo": {
+          "impossible_exterior_vertex": 0
+        },
+        "EBc?": {
+          "impossible_exterior_vertex": 0
+        },
+        "EJA?": {
+          "impossible_exterior_vertex": 0
+        },
+        "EKa?": {
+          "impossible_exterior_vertex": 1
+        },
+        "EGEG": {
+          "impossible_exterior_vertex": 0
+        },
+        "EBCW": {
+          "impossible_exterior_vertex": 0
+        },
+        "E?Bw": {
+          "impossible_exterior_vertex": 0
+        },
+        "EhP?": {
+          "impossible_exterior_vertex": 0
+        },
+        "Ej?G": {
+          "impossible_exterior_vertex": 0
+        },
+        "E?Fw": {
+          "impossible_exterior_vertex": 0
+        }
+      }
+    },
+    "H]~v~z{": {
+      "sorted_cone_counts": [
+        18,
+        18,
+        18,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23
+      ],
+      "cone_maximum_deletions": 8,
+      "budget": 33,
+      "residual": {
+        "E???": {
+          "matching_edges": 0,
+          "minimum_budget": 48
+        },
+        "E??G": {
+          "matching_edges": 1,
+          "minimum_budget": null
+        },
+        "EC?G": {
+          "matching_edges": 2,
+          "minimum_budget": null
+        },
+        "EK?G": {
+          "matching_edges": 3,
+          "minimum_budget": null
+        }
+      }
+    }
+  },
+  "stages": {
+    "matching": 24,
+    "disjoint_witness": 896,
+    "single_row": 16
+  }
+}

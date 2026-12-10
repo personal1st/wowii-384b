@@ -1,0 +1,18 @@
+{
+  "q": 9,
+  "graph6_sha256": "23ecf0637c1c488260d90f2256412aeb32a3b873caf90ce8a37767c8bf4e08f3",
+  "totals": {
+    "inputs": 232106,
+    "rank5": 5,
+    "rank6": 18351,
+    "rank7": 213547,
+    "promoted": 9844004,
+    "finishes": 10075907,
+    "high_prunes": 800438,
+    "bound": 5866739,
+    "visits": 935391852,
+    "exact": 0,
+    "leaf_tests": 0,
+    "counterexamples": 0
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "order": 12,
+  "size": 29,
+  "graph6": "K??g`RBJy~A~",
+  "triangles_per_vertex": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+  ],
+  "subsets_checked": 4096,
+  "removable_subset_counts_by_size": [
+    1,
+    11,
+    53,
+    142,
+    220,
+    182,
+    61,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "maximum_removable_set": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ]
+}

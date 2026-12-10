@@ -1,0 +1,58 @@
+{
+  "by_order": {
+    "6": {
+      "cones": 9,
+      "edge": 936,
+      "matching_prunes": 3840,
+      "max_at_visited": 10,
+      "missing": 9,
+      "one": 53,
+      "seeds": 3970,
+      "triple": 2972,
+      "visited": 28995
+    },
+    "7": {
+      "cones": 5,
+      "edge": 1292,
+      "matching_prunes": 1587,
+      "max_at_visited": 10,
+      "missing": 4,
+      "one": 175,
+      "seeds": 1699,
+      "triple": 227,
+      "visited": 12876
+    },
+    "8": {
+      "cones": 4,
+      "edge": 698,
+      "matching_prunes": 974,
+      "max_at_visited": 11,
+      "missing": 3,
+      "one": 264,
+      "seeds": 1058,
+      "triple": 92,
+      "visited": 7386
+    }
+  },
+  "graph6": [
+    "EF~w",
+    "EU~w",
+    "ET~w",
+    "EV~w",
+    "E]zw",
+    "E]~o",
+    "E]~w",
+    "E^~w",
+    "E~~w",
+    "F?b~w",
+    "F?zvo",
+    "F?zmw",
+    "F?z\\w",
+    "FCrnW",
+    "G?AFvw",
+    "G?BffS",
+    "G?Bem[",
+    "G?bFUs"
+  ],
+  "unresolved": 0
+}

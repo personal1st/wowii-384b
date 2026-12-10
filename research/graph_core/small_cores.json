@@ -1,0 +1,61 @@
+{
+  "odd_t": [
+    3,
+    5,
+    7,
+    9
+  ],
+  "base_csv_sha256": "57b833be5ab1f535fa6e43f656381601b7803af8364c9c1feee0cd25a26c1b92",
+  "python_networkx_version": "3.6.1",
+  "direct_edge_generator_crosschecks": 26,
+  "by_high_vertex_count": {
+    "1": {
+      "edge_placements": 1,
+      "input_cores": 1
+    },
+    "2": {
+      "cores_pruned_by_triangle_values": 1,
+      "input_cores": 1
+    },
+    "3": {
+      "cores_pruned_by_triangle_values": 2,
+      "input_cores": 2
+    },
+    "4": {
+      "cores_pruned_by_triangle_values": 6,
+      "input_cores": 6
+    },
+    "5": {
+      "cores_pruned_by_triangle_values": 18,
+      "decorations_with_target_t_and_valid_degrees": 60,
+      "edge_placements": 170,
+      "input_cores": 21,
+      "passing_witnesses": 60
+    },
+    "6": {
+      "cores_pruned_by_existing_witness": 6,
+      "cores_pruned_by_triangle_values": 101,
+      "decorations_with_target_t_and_valid_degrees": 200,
+      "edge_placements": 182,
+      "input_cores": 112,
+      "passing_witnesses": 200
+    },
+    "7": {
+      "cores_pruned_by_existing_witness": 41,
+      "cores_pruned_by_triangle_values": 661,
+      "decorations_with_target_t_and_valid_degrees": 5866,
+      "edge_placements": 34867,
+      "input_cores": 853,
+      "passing_witnesses": 5866
+    },
+    "8": {
+      "cores_pruned_by_existing_witness": 2212,
+      "cores_pruned_by_triangle_values": 8606,
+      "decorations_with_target_t_and_valid_degrees": 1559,
+      "edge_placements": 16014,
+      "input_cores": 11117,
+      "passing_witnesses": 1559
+    }
+  },
+  "counterexamples": 0
+}

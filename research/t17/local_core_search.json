@@ -1,0 +1,56 @@
+{
+  "base": "P??G@?WB?hgIGb?xgZxF^fN{",
+  "radius": 5,
+  "columns": [
+    "distance",
+    "labelled_cores",
+    "17_value_supports",
+    "positive_parts_without_nine",
+    "leaf_attachments_without_nine"
+  ],
+  "rows": [
+    [
+      0,
+      1,
+      14,
+      0,
+      0
+    ],
+    [
+      1,
+      105,
+      404,
+      0,
+      0
+    ],
+    [
+      2,
+      5460,
+      7424,
+      0,
+      0
+    ],
+    [
+      3,
+      187460,
+      121727,
+      0,
+      0
+    ],
+    [
+      4,
+      4780230,
+      1924731,
+      0,
+      0
+    ],
+    [
+      5,
+      96560646,
+      28682254,
+      0,
+      0
+    ]
+  ],
+  "independent_control_radius": 1
+}

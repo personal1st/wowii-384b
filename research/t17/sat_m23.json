@@ -1,0 +1,64 @@
+{
+  "Gd~v~w": {
+    "exterior_graphs": 28,
+    "relaxed_assignments": 0,
+    "shared_neighbours_of_6_7": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      8
+    ],
+    "initial_triangle_counts": [
+      18,
+      13,
+      13,
+      18,
+      17,
+      17,
+      17,
+      17,
+      23
+    ],
+    "max_size_by_induced_edge_count_0_to_3": [
+      2,
+      3,
+      3,
+      4
+    ],
+    "seed_increment_budget": 18
+  },
+  "Gfzn~w": {
+    "exterior_graphs": 28,
+    "relaxed_assignments": 0,
+    "shared_neighbours_of_6_7": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      8
+    ],
+    "initial_triangle_counts": [
+      18,
+      18,
+      12,
+      12,
+      18,
+      18,
+      17,
+      17,
+      23
+    ],
+    "max_size_by_induced_edge_count_0_to_3": [
+      2,
+      3,
+      3,
+      3
+    ],
+    "seed_increment_budget": 18
+  }
+}

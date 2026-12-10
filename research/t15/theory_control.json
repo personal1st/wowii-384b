@@ -1,0 +1,11 @@
+{
+  "production_source_sha256_at_test": "a4a0c28a373c752a763fdf4fbe8c9127132df816ddacb641d58f44875409ab0d",
+  "repeated_with_witness_tables_and_height_matching_sha256": "4e134bbc42aec428744f2f4be1361f17a651d0a63da2cc41c128eeab93ac3ee8",
+  "control_target_diversity": 14,
+  "control_deletion_goal": 8,
+  "neighbourhood_graph6": "GANp]{",
+  "centre_triangle_count": 16,
+  "returned_graph6": "MANp]~~A`SqGG_G??",
+  "triangles_per_vertex": [4, 6, 8, 9, 11, 12, 13, 15, 16, 3, 5, 2, 1, 0],
+  "removable_histogram": [1, 13, 76, 259, 554, 740, 567, 190, 0, 0, 0, 0, 0, 0, 0]
+}

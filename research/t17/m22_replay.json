@@ -1,0 +1,74 @@
+{
+  "catalogue": {
+    "exterior_classes": 1044,
+    "labelled_exteriors": 2097152,
+    "neighbourhood_classes": 56,
+    "labelled_neighbourhoods": 376740,
+    "initial_seed_count": 12,
+    "remaining_seed_count": 10,
+    "remaining_pairs": 720
+  },
+  "independently_replayed_pairs": 776,
+  "by_seed": {
+    "Gtm}z{": {
+      "pairs": 28,
+      "prefixes": 28,
+      "surviving_pairs": 0
+    },
+    "Gtn]z{": {
+      "pairs": 28,
+      "prefixes": 28,
+      "surviving_pairs": 0
+    },
+    "Ge]~~w": {
+      "pairs": 28,
+      "prefixes": 28,
+      "surviving_pairs": 0
+    },
+    "Gum~Z{": {
+      "pairs": 28,
+      "prefixes": 169,
+      "surviving_pairs": 0
+    },
+    "GE~v~w": {
+      "pairs": 28,
+      "prefixes": 724,
+      "surviving_pairs": 0
+    },
+    "Gfy}~k": {
+      "pairs": 138,
+      "prefixes": 138,
+      "surviving_pairs": 0
+    },
+    "Gf~e~k": {
+      "pairs": 138,
+      "prefixes": 138,
+      "surviving_pairs": 0
+    },
+    "Gtvnj{": {
+      "pairs": 28,
+      "prefixes": 736,
+      "surviving_pairs": 0
+    },
+    "Gs~vj{": {
+      "pairs": 28,
+      "prefixes": 5572,
+      "surviving_pairs": 0
+    },
+    "G`~v~w": {
+      "pairs": 28,
+      "prefixes": 370,
+      "surviving_pairs": 0
+    },
+    "Gfx|~k": {
+      "pairs": 138,
+      "prefixes": 480,
+      "surviving_pairs": 0
+    },
+    "Gf~d~k": {
+      "pairs": 138,
+      "prefixes": 486,
+      "surviving_pairs": 0
+    }
+  }
+}

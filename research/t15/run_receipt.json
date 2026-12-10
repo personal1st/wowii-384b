@@ -1,0 +1,31 @@
+{
+  "target_distinct_triangle_counts": 15,
+  "target_removable_size": 8,
+  "source_sha256": {
+    "research/t15/extensions.cpp": "4e134bbc42aec428744f2f4be1361f17a651d0a63da2cc41c128eeab93ac3ee8",
+    "research/t15/fast_witness.hpp": "09dc2c92bbf7ec45e7a686e0f5806363fbabb33d5487aacae93e0bcdfdecd74f",
+    "research/graphs/triangle_search.hpp": "514b42df2d8b092870a818ff4cb7a18824f0a574df01208578bb36011cdcfae2"
+  },
+  "uncompressed_catalogue_sha256": "f7b473b59ea3f69c2a0974ba34860ef7c03e992b3541cecc5f0ede3fb17db33d",
+  "binary_sha256": {
+    "gcc_linux": "705c06e41ea99a9a8e8a4945d4fc0eba286c3d461137a2009e30c5be8fd90fd7",
+    "msvc_windows": "bfc1bdea0a81a94895044a6cd7ba07f295a02884c6305a321514486a6323cdd3"
+  },
+  "identical_shard_results": 514,
+  "identical_order_results": 9,
+  "totals": {
+    "inputs": 2698295,
+    "rank5": 71,
+    "rank6": 29948,
+    "rank7": 2667607,
+    "promoted": 26573917,
+    "finishes": 29271543,
+    "high_prunes": 14089407,
+    "bound": 18808592,
+    "visits": 2261693372,
+    "exact": 0,
+    "leaf_tests": 0,
+    "counterexamples": 0
+  },
+  "sorted_shard_results_sha256": "317ae8566ea721362c28b0b827a0137cb37d2116679103be79bac95182f934ed"
+}

@@ -1,0 +1,249 @@
+{
+  "neighbourhoods": 40,
+  "exterior_classes": 1044,
+  "checked_pairs": 3980,
+  "search_nodes": 2708418,
+  "surviving_pairs": 0,
+  "rows": {
+    "Gsn]z{": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 1019,
+      "candidates": {}
+    },
+    "Gdn]~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 352,
+      "candidates": {}
+    },
+    "Gdn]~k": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 350,
+      "candidates": {}
+    },
+    "Gl~yNs": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 6599,
+      "candidates": {}
+    },
+    "GeN^~w": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 572,
+      "candidates": {}
+    },
+    "Gbn]~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 6618,
+      "candidates": {}
+    },
+    "Gbn]~k": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 6203,
+      "candidates": {}
+    },
+    "GR\\}~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 7065,
+      "candidates": {}
+    },
+    "GFz]~k": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 42782,
+      "candidates": {}
+    },
+    "G~nRf[": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 6114,
+      "candidates": {}
+    },
+    "Glkn~w": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 10856,
+      "candidates": {}
+    },
+    "Gek~~w": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 2719,
+      "candidates": {}
+    },
+    "GEzn~w": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 10454,
+      "candidates": {}
+    },
+    "G~EN~w": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 2609,
+      "candidates": {}
+    },
+    "GC~v~w": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 49394,
+      "candidates": {}
+    },
+    "GJm}~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 19894,
+      "candidates": {}
+    },
+    "GJm}~s": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 19449,
+      "candidates": {}
+    },
+    "GJm}~[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 19798,
+      "candidates": {}
+    },
+    "GFy}~k": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 107965,
+      "candidates": {}
+    },
+    "Gf}e~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 21383,
+      "candidates": {}
+    },
+    "Gsnvr{": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 46808,
+      "candidates": {}
+    },
+    "Gew~~w": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 6934,
+      "candidates": {}
+    },
+    "Ge]v~w": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 6351,
+      "candidates": {}
+    },
+    "Gf]m~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 39356,
+      "candidates": {}
+    },
+    "Gf]m~k": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 40560,
+      "candidates": {}
+    },
+    "Gf]m~[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 44323,
+      "candidates": {}
+    },
+    "GU\\~^w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 48475,
+      "candidates": {}
+    },
+    "GU\\~^[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 23246,
+      "candidates": {}
+    },
+    "GBz~vw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 244926,
+      "candidates": {}
+    },
+    "GF~e~s": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 131021,
+      "candidates": {}
+    },
+    "GF~e~k": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 342661,
+      "candidates": {}
+    },
+    "Gfw}~k": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 79597,
+      "candidates": {}
+    },
+    "Gs\\z~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 228479,
+      "candidates": {}
+    },
+    "GtTn~w": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 10404,
+      "candidates": {}
+    },
+    "Gs\\v~w": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 123429,
+      "candidates": {}
+    },
+    "GLvnnw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 127980,
+      "candidates": {}
+    },
+    "GF~nfk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 428087,
+      "candidates": {}
+    },
+    "Gf~`~s": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 95326,
+      "candidates": {}
+    },
+    "Gf~`~k": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 176974,
+      "candidates": {}
+    },
+    "Ghf~vw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 121286,
+      "candidates": {}
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "catalogue_url": "https://users.cecs.anu.edu.au/~bdm/data/graphs.html",
+  "nauty_source": "https://pallini.di.uniroma1.it/nauty2_9_3.tar.gz",
+  "sha256": {
+    "nauty2_9_3.tar.gz": "9fc4edae04f88a0f5883985be3b39cf7f898fd6cc96e96b9ee25452743cc1b5b",
+    "graph10c.g6.gz": "ddabd151a69913720065bcbc09fcbcddc56f57f95c66a5728338177ec26fd56a",
+    "graph9c.g6": "ad4fda3b6c7157e6711270cdc9cefdc06ac5154d7bd6ce295e1ac41808755c65",
+    "graph10c.g6": "0642748d4518ce8cb30e5b13866ef527357064082729730316f3d57dc41b65f5",
+    "geng9.g6": "fe73f2b8aad1a653b6f3bee799efff369cc486688df5aeade62ce0b3b5889eb5",
+    "geng10.g6": "bf530d381234127541a722997b79a58bfd4ac084362dac5b5c682fc9ecbd0ab5"
+  },
+  "results": [
+    {
+      "h": 9, "target_t": 11, "input_cores": 261080,
+      "cores_pruned_by_triangle_values": 162957, "cores_pruned_by_interval_matching": 43778,
+      "cores_pruned_by_existing_witness": 43469, "edge_placements": 10307878,
+      "decorations_with_target_t_and_valid_degrees": 704610, "passing_witnesses": 704610,
+      "counterexamples": 0
+    },
+    {
+      "h": 10, "target_t": 11, "input_cores": 11716571,
+      "cores_pruned_by_triangle_values": 7159964, "cores_pruned_by_interval_matching": 2082029,
+      "cores_pruned_by_existing_witness": 2471364, "edge_placements": 487967,
+      "decorations_with_target_t_and_valid_degrees": 22057, "passing_witnesses": 22057,
+      "counterexamples": 0
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "exterior_classes": 1044,
+  "labelled_exteriors": 2097152,
+  "neighbourhood_classes": 56,
+  "labelled_neighbourhoods": 376740,
+  "initial_seed_count": 12,
+  "remaining_seed_count": 10,
+  "remaining_pairs": 720
+}

@@ -1,0 +1,153 @@
+{
+  "source_graph6": "P??G@?WB?hgIGn?zgYxE^fMS",
+  "centre": 13,
+  "labelled_variants": 62162100,
+  "addition_only_variants": 20757,
+  "spectrum_matches": 1284,
+  "distribution": [
+    {
+      "positive_degree": 8,
+      "connected": true,
+      "maximum": 10,
+      "graphs": 748
+    },
+    {
+      "positive_degree": 8,
+      "connected": true,
+      "maximum": 11,
+      "graphs": 536
+    }
+  ],
+  "addition_only": [],
+  "cuts": [
+    {
+      "cut_neighbour": 6,
+      "labelled_variants": 6906900,
+      "addition_only_variants": 220,
+      "spectrum_matches": 0,
+      "qualifying_mask_and_maximum_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "distribution": [],
+      "addition_only": [],
+      "examples_at_most_nine": []
+    },
+    {
+      "cut_neighbour": 7,
+      "labelled_variants": 6906900,
+      "addition_only_variants": 220,
+      "spectrum_matches": 0,
+      "qualifying_mask_and_maximum_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "distribution": [],
+      "addition_only": [],
+      "examples_at_most_nine": []
+    },
+    {
+      "cut_neighbour": 8,
+      "labelled_variants": 6906900,
+      "addition_only_variants": 220,
+      "spectrum_matches": 0,
+      "qualifying_mask_and_maximum_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "distribution": [],
+      "addition_only": [],
+      "examples_at_most_nine": []
+    },
+    {
+      "cut_neighbour": 10,
+      "labelled_variants": 6906900,
+      "addition_only_variants": 715,
+      "spectrum_matches": 86,
+      "qualifying_mask_and_maximum_sha256": "1f66322acd09e9f7f89862e0e4e760b7c62f1c5a0bca0ec76798b859a8bf782c",
+      "distribution": [
+        {
+          "positive_degree": 8,
+          "connected": true,
+          "maximum": 10,
+          "graphs": 46
+        },
+        {
+          "positive_degree": 8,
+          "connected": true,
+          "maximum": 11,
+          "graphs": 40
+        }
+      ],
+      "addition_only": [],
+      "examples_at_most_nine": []
+    },
+    {
+      "cut_neighbour": 11,
+      "labelled_variants": 6906900,
+      "addition_only_variants": 715,
+      "spectrum_matches": 72,
+      "qualifying_mask_and_maximum_sha256": "ad854e1b97b561942341c6a4a5b1af0f4eeec30822b5f5a5716be20f3feec31f",
+      "distribution": [
+        {
+          "positive_degree": 8,
+          "connected": true,
+          "maximum": 10,
+          "graphs": 24
+        },
+        {
+          "positive_degree": 8,
+          "connected": true,
+          "maximum": 11,
+          "graphs": 48
+        }
+      ],
+      "addition_only": [],
+      "examples_at_most_nine": []
+    },
+    {
+      "cut_neighbour": 12,
+      "labelled_variants": 6906900,
+      "addition_only_variants": 5005,
+      "spectrum_matches": 0,
+      "qualifying_mask_and_maximum_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "distribution": [],
+      "addition_only": [],
+      "examples_at_most_nine": []
+    },
+    {
+      "cut_neighbour": 14,
+      "labelled_variants": 6906900,
+      "addition_only_variants": 2002,
+      "spectrum_matches": 0,
+      "qualifying_mask_and_maximum_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "distribution": [],
+      "addition_only": [],
+      "examples_at_most_nine": []
+    },
+    {
+      "cut_neighbour": 15,
+      "labelled_variants": 6906900,
+      "addition_only_variants": 11440,
+      "spectrum_matches": 0,
+      "qualifying_mask_and_maximum_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "distribution": [],
+      "addition_only": [],
+      "examples_at_most_nine": []
+    },
+    {
+      "cut_neighbour": 16,
+      "labelled_variants": 6906900,
+      "addition_only_variants": 220,
+      "spectrum_matches": 1126,
+      "qualifying_mask_and_maximum_sha256": "8fd724bcb82b77bcc0fc58f5a1e5036b171eb09213fd95b7fba4247361626bb9",
+      "distribution": [
+        {
+          "positive_degree": 8,
+          "connected": true,
+          "maximum": 10,
+          "graphs": 678
+        },
+        {
+          "positive_degree": 8,
+          "connected": true,
+          "maximum": 11,
+          "graphs": 448
+        }
+      ],
+      "addition_only": [],
+      "examples_at_most_nine": []
+    }
+  ]
+}

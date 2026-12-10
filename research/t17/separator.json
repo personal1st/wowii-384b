@@ -1,0 +1,187 @@
+{
+  "half_census": [
+    {
+      "order": 3,
+      "ear": 0,
+      "connected": 2,
+      "signatures": 0
+    },
+    {
+      "order": 3,
+      "ear": 1,
+      "connected": 2,
+      "signatures": 0
+    },
+    {
+      "order": 3,
+      "ear": 2,
+      "connected": 2,
+      "signatures": 0
+    },
+    {
+      "order": 4,
+      "ear": 0,
+      "connected": 6,
+      "signatures": 0
+    },
+    {
+      "order": 4,
+      "ear": 1,
+      "connected": 6,
+      "signatures": 0
+    },
+    {
+      "order": 4,
+      "ear": 2,
+      "connected": 6,
+      "signatures": 0
+    },
+    {
+      "order": 5,
+      "ear": 0,
+      "connected": 21,
+      "signatures": 0
+    },
+    {
+      "order": 5,
+      "ear": 1,
+      "connected": 21,
+      "signatures": 2
+    },
+    {
+      "order": 5,
+      "ear": 2,
+      "connected": 21,
+      "signatures": 0
+    },
+    {
+      "order": 6,
+      "ear": 0,
+      "connected": 112,
+      "signatures": 0
+    },
+    {
+      "order": 6,
+      "ear": 1,
+      "connected": 112,
+      "signatures": 3
+    },
+    {
+      "order": 6,
+      "ear": 2,
+      "connected": 112,
+      "signatures": 0
+    },
+    {
+      "order": 7,
+      "ear": 0,
+      "connected": 853,
+      "signatures": 12
+    },
+    {
+      "order": 7,
+      "ear": 1,
+      "connected": 853,
+      "signatures": 66
+    },
+    {
+      "order": 7,
+      "ear": 2,
+      "connected": 853,
+      "signatures": 10
+    },
+    {
+      "order": 8,
+      "ear": 0,
+      "connected": 11117,
+      "signatures": 15
+    },
+    {
+      "order": 8,
+      "ear": 1,
+      "connected": 11117,
+      "signatures": 2
+    },
+    {
+      "order": 8,
+      "ear": 2,
+      "connected": 11117,
+      "signatures": 0
+    },
+    {
+      "order": 9,
+      "ear": 0,
+      "connected": 261080,
+      "signatures": 787
+    },
+    {
+      "order": 9,
+      "ear": 1,
+      "connected": 261080,
+      "signatures": 1205
+    },
+    {
+      "order": 9,
+      "ear": 2,
+      "connected": 261080,
+      "signatures": 145
+    }
+  ],
+  "compatible_pairs": {},
+  "small_ordinary_sides": {
+    "4": [
+      [
+        4,
+        1,
+        60,
+        3,
+        3,
+        2,
+        2,
+        2
+      ],
+      [
+        4,
+        1,
+        120,
+        5,
+        3,
+        2,
+        2,
+        2
+      ]
+    ],
+    "5": [
+      [
+        5,
+        1,
+        236,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      [
+        5,
+        1,
+        248,
+        1,
+        3,
+        3,
+        3,
+        3
+      ],
+      [
+        5,
+        1,
+        488,
+        3,
+        3,
+        3,
+        3,
+        3
+      ]
+    ]
+  }
+}

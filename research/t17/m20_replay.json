@@ -1,0 +1,893 @@
+{
+  "summary": {
+    "exterior_classes": 1044,
+    "labelled_exteriors": 2097152,
+    "neighbourhood_classes": 221,
+    "labelled_neighbourhoods": 3108105,
+    "eligible_seeds": 109,
+    "all_pairs": 113796,
+    "initially_witnessed_pairs": 100954,
+    "checked_pairs": 12842,
+    "cone_ranks": {
+      "6": 89,
+      "7": 20
+    },
+    "root_exclusions": 10978,
+    "visited_prefixes": 27344466,
+    "surviving_pairs": 0
+  },
+  "by_seed": {
+    "G~~ID{": {
+      "cone_rank": 7,
+      "outside_cases": 28,
+      "triangle_budget": 21,
+      "root_exclusions": 28,
+      "visited_prefixes": 28,
+      "surviving_exteriors": []
+    },
+    "GB\\|~s": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 18,
+      "root_exclusions": 138,
+      "visited_prefixes": 138,
+      "surviving_exteriors": []
+    },
+    "Gsmtz{": {
+      "cone_rank": 7,
+      "outside_cases": 28,
+      "triangle_budget": 24,
+      "root_exclusions": 16,
+      "visited_prefixes": 2044,
+      "surviving_exteriors": []
+    },
+    "GB\\~^w": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 21,
+      "root_exclusions": 133,
+      "visited_prefixes": 636,
+      "surviving_exteriors": []
+    },
+    "GB\\~^s": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 21,
+      "root_exclusions": 133,
+      "visited_prefixes": 623,
+      "surviving_exteriors": []
+    },
+    "GB\\~^[": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 18,
+      "root_exclusions": 138,
+      "visited_prefixes": 138,
+      "surviving_exteriors": []
+    },
+    "GK\\z~w": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 18,
+      "root_exclusions": 138,
+      "visited_prefixes": 138,
+      "surviving_exteriors": []
+    },
+    "G~~BD{": {
+      "cone_rank": 7,
+      "outside_cases": 28,
+      "triangle_budget": 24,
+      "root_exclusions": 19,
+      "visited_prefixes": 4389,
+      "surviving_exteriors": []
+    },
+    "G~{sVk": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 21,
+      "root_exclusions": 134,
+      "visited_prefixes": 446,
+      "surviving_exteriors": []
+    },
+    "Gse~Z{": {
+      "cone_rank": 7,
+      "outside_cases": 28,
+      "triangle_budget": 27,
+      "root_exclusions": 10,
+      "visited_prefixes": 18438,
+      "surviving_exteriors": []
+    },
+    "Gsq|z{": {
+      "cone_rank": 7,
+      "outside_cases": 28,
+      "triangle_budget": 27,
+      "root_exclusions": 9,
+      "visited_prefixes": 15977,
+      "surviving_exteriors": []
+    },
+    "Gyv{Vs": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 24,
+      "root_exclusions": 128,
+      "visited_prefixes": 2823,
+      "surviving_exteriors": []
+    },
+    "Gyv{Vk": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 24,
+      "root_exclusions": 128,
+      "visited_prefixes": 2810,
+      "surviving_exteriors": []
+    },
+    "GyvzD{": {
+      "cone_rank": 7,
+      "outside_cases": 28,
+      "triangle_budget": 27,
+      "root_exclusions": 10,
+      "visited_prefixes": 17181,
+      "surviving_exteriors": []
+    },
+    "Gse~r{": {
+      "cone_rank": 7,
+      "outside_cases": 28,
+      "triangle_budget": 30,
+      "root_exclusions": 5,
+      "visited_prefixes": 118823,
+      "surviving_exteriors": []
+    },
+    "GFn]v[": {
+      "cone_rank": 7,
+      "outside_cases": 28,
+      "triangle_budget": 30,
+      "root_exclusions": 7,
+      "visited_prefixes": 65536,
+      "surviving_exteriors": []
+    },
+    "G~{W^k": {
+      "cone_rank": 7,
+      "outside_cases": 28,
+      "triangle_budget": 24,
+      "root_exclusions": 18,
+      "visited_prefixes": 2456,
+      "surviving_exteriors": []
+    },
+    "GztxNs": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 27,
+      "root_exclusions": 122,
+      "visited_prefixes": 32928,
+      "surviving_exteriors": []
+    },
+    "GztxNk": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 24,
+      "root_exclusions": 129,
+      "visited_prefixes": 4519,
+      "surviving_exteriors": []
+    },
+    "GztxM{": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 27,
+      "root_exclusions": 119,
+      "visited_prefixes": 30781,
+      "surviving_exteriors": []
+    },
+    "GztxL{": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 27,
+      "root_exclusions": 122,
+      "visited_prefixes": 31675,
+      "surviving_exteriors": []
+    },
+    "GD\\~^w": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 27,
+      "root_exclusions": 120,
+      "visited_prefixes": 25761,
+      "surviving_exteriors": []
+    },
+    "GD\\~^[": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 24,
+      "root_exclusions": 129,
+      "visited_prefixes": 4048,
+      "surviving_exteriors": []
+    },
+    "GK\\|~w": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 24,
+      "root_exclusions": 130,
+      "visited_prefixes": 3413,
+      "surviving_exteriors": []
+    },
+    "GK\\|~s": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 24,
+      "root_exclusions": 130,
+      "visited_prefixes": 3877,
+      "surviving_exteriors": []
+    },
+    "GK\\|~[": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 21,
+      "root_exclusions": 136,
+      "visited_prefixes": 310,
+      "surviving_exteriors": []
+    },
+    "GK\\|}{": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 21,
+      "root_exclusions": 134,
+      "visited_prefixes": 850,
+      "surviving_exteriors": []
+    },
+    "G@^~vw": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 30,
+      "root_exclusions": 104,
+      "visited_prefixes": 193032,
+      "surviving_exteriors": []
+    },
+    "G`\\|~w": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 24,
+      "root_exclusions": 132,
+      "visited_prefixes": 3522,
+      "surviving_exteriors": []
+    },
+    "G`\\|~s": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 24,
+      "root_exclusions": 128,
+      "visited_prefixes": 4877,
+      "surviving_exteriors": []
+    },
+    "GI]|~w": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 27,
+      "root_exclusions": 121,
+      "visited_prefixes": 34699,
+      "surviving_exteriors": []
+    },
+    "GI]|~k": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 27,
+      "root_exclusions": 121,
+      "visited_prefixes": 42415,
+      "surviving_exteriors": []
+    },
+    "G~z_vk": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 24,
+      "root_exclusions": 126,
+      "visited_prefixes": 3042,
+      "surviving_exteriors": []
+    },
+    "G~z_u{": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 27,
+      "root_exclusions": 121,
+      "visited_prefixes": 29817,
+      "surviving_exteriors": []
+    },
+    "GlnyNs": {
+      "cone_rank": 7,
+      "outside_cases": 28,
+      "triangle_budget": 30,
+      "root_exclusions": 7,
+      "visited_prefixes": 89336,
+      "surviving_exteriors": []
+    },
+    "GJd~^w": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 27,
+      "root_exclusions": 123,
+      "visited_prefixes": 34087,
+      "surviving_exteriors": []
+    },
+    "GJd~^s": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 27,
+      "root_exclusions": 124,
+      "visited_prefixes": 27450,
+      "surviving_exteriors": []
+    },
+    "GJd~^[": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 24,
+      "root_exclusions": 131,
+      "visited_prefixes": 5429,
+      "surviving_exteriors": []
+    },
+    "GBx~nw": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 30,
+      "root_exclusions": 113,
+      "visited_prefixes": 156672,
+      "surviving_exteriors": []
+    },
+    "GBx~ns": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 30,
+      "root_exclusions": 117,
+      "visited_prefixes": 188562,
+      "surviving_exteriors": []
+    },
+    "GBx~nk": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 27,
+      "root_exclusions": 121,
+      "visited_prefixes": 23071,
+      "surviving_exteriors": []
+    },
+    "G~v_^s": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 24,
+      "root_exclusions": 134,
+      "visited_prefixes": 3293,
+      "surviving_exteriors": []
+    },
+    "G~v_^[": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 24,
+      "root_exclusions": 132,
+      "visited_prefixes": 4491,
+      "surviving_exteriors": []
+    },
+    "G~v_\\{": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 27,
+      "root_exclusions": 126,
+      "visited_prefixes": 24309,
+      "surviving_exteriors": []
+    },
+    "G^vmD{": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 33,
+      "root_exclusions": 114,
+      "visited_prefixes": 620973,
+      "surviving_exteriors": []
+    },
+    "Gsfnj{": {
+      "cone_rank": 7,
+      "outside_cases": 28,
+      "triangle_budget": 30,
+      "root_exclusions": 6,
+      "visited_prefixes": 63267,
+      "surviving_exteriors": []
+    },
+    "GreV~w": {
+      "cone_rank": 7,
+      "outside_cases": 28,
+      "triangle_budget": 36,
+      "root_exclusions": 11,
+      "visited_prefixes": 225515,
+      "surviving_exteriors": []
+    },
+    "GEyn~w": {
+      "cone_rank": 7,
+      "outside_cases": 28,
+      "triangle_budget": 30,
+      "root_exclusions": 7,
+      "visited_prefixes": 73713,
+      "surviving_exteriors": []
+    },
+    "GnzMd{": {
+      "cone_rank": 7,
+      "outside_cases": 28,
+      "triangle_budget": 30,
+      "root_exclusions": 7,
+      "visited_prefixes": 65249,
+      "surviving_exteriors": []
+    },
+    "GC|v~w": {
+      "cone_rank": 7,
+      "outside_cases": 28,
+      "triangle_budget": 33,
+      "root_exclusions": 4,
+      "visited_prefixes": 324395,
+      "surviving_exteriors": []
+    },
+    "GtrLz{": {
+      "cone_rank": 7,
+      "outside_cases": 28,
+      "triangle_budget": 27,
+      "root_exclusions": 13,
+      "visited_prefixes": 21710,
+      "surviving_exteriors": []
+    },
+    "Gbk}~w": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 27,
+      "root_exclusions": 123,
+      "visited_prefixes": 35754,
+      "surviving_exteriors": []
+    },
+    "Gbk}~s": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 24,
+      "root_exclusions": 131,
+      "visited_prefixes": 5390,
+      "surviving_exteriors": []
+    },
+    "Gbk}~k": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 27,
+      "root_exclusions": 123,
+      "visited_prefixes": 34730,
+      "surviving_exteriors": []
+    },
+    "GBn^^w": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 30,
+      "root_exclusions": 115,
+      "visited_prefixes": 123581,
+      "surviving_exteriors": []
+    },
+    "GBn^^s": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 30,
+      "root_exclusions": 117,
+      "visited_prefixes": 131790,
+      "surviving_exteriors": []
+    },
+    "GBn^^[": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 27,
+      "root_exclusions": 119,
+      "visited_prefixes": 30427,
+      "surviving_exteriors": []
+    },
+    "GHn]~w": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 30,
+      "root_exclusions": 117,
+      "visited_prefixes": 127980,
+      "surviving_exteriors": []
+    },
+    "GHn]~k": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 30,
+      "root_exclusions": 117,
+      "visited_prefixes": 141361,
+      "surviving_exteriors": []
+    },
+    "GFx{~k": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 33,
+      "root_exclusions": 114,
+      "visited_prefixes": 517307,
+      "surviving_exteriors": []
+    },
+    "GEyv~w": {
+      "cone_rank": 7,
+      "outside_cases": 28,
+      "triangle_budget": 33,
+      "root_exclusions": 4,
+      "visited_prefixes": 256726,
+      "surviving_exteriors": []
+    },
+    "Geg~~w": {
+      "cone_rank": 7,
+      "outside_cases": 28,
+      "triangle_budget": 30,
+      "root_exclusions": 8,
+      "visited_prefixes": 84957,
+      "surviving_exteriors": []
+    },
+    "G{e}r{": {
+      "cone_rank": 7,
+      "outside_cases": 28,
+      "triangle_budget": 30,
+      "root_exclusions": 8,
+      "visited_prefixes": 77050,
+      "surviving_exteriors": []
+    },
+    "Gtj]r{": {
+      "cone_rank": 7,
+      "outside_cases": 28,
+      "triangle_budget": 36,
+      "root_exclusions": 3,
+      "visited_prefixes": 714195,
+      "surviving_exteriors": []
+    },
+    "GFy}ns": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 33,
+      "root_exclusions": 114,
+      "visited_prefixes": 509281,
+      "surviving_exteriors": []
+    },
+    "GFy}nk": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 30,
+      "root_exclusions": 113,
+      "visited_prefixes": 110038,
+      "surviving_exteriors": []
+    },
+    "GFy}n[": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 33,
+      "root_exclusions": 110,
+      "visited_prefixes": 465363,
+      "surviving_exteriors": []
+    },
+    "Gfk}^w": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 27,
+      "root_exclusions": 123,
+      "visited_prefixes": 36550,
+      "surviving_exteriors": []
+    },
+    "Gfk}^k": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 30,
+      "root_exclusions": 118,
+      "visited_prefixes": 164421,
+      "surviving_exteriors": []
+    },
+    "Gfk}^[": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 30,
+      "root_exclusions": 118,
+      "visited_prefixes": 165201,
+      "surviving_exteriors": []
+    },
+    "GLp|~w": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 30,
+      "root_exclusions": 121,
+      "visited_prefixes": 122004,
+      "surviving_exteriors": []
+    },
+    "GLp|~k": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 27,
+      "root_exclusions": 127,
+      "visited_prefixes": 25035,
+      "surviving_exteriors": []
+    },
+    "GLp|~[": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 27,
+      "root_exclusions": 127,
+      "visited_prefixes": 25444,
+      "surviving_exteriors": []
+    },
+    "GIm~nw": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 33,
+      "root_exclusions": 114,
+      "visited_prefixes": 493388,
+      "surviving_exteriors": []
+    },
+    "GIm~ns": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 33,
+      "root_exclusions": 114,
+      "visited_prefixes": 467195,
+      "surviving_exteriors": []
+    },
+    "GIm~nk": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 30,
+      "root_exclusions": 117,
+      "visited_prefixes": 124562,
+      "surviving_exteriors": []
+    },
+    "G`]~nw": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 30,
+      "root_exclusions": 118,
+      "visited_prefixes": 169758,
+      "surviving_exteriors": []
+    },
+    "G`]~ns": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 30,
+      "root_exclusions": 118,
+      "visited_prefixes": 169402,
+      "surviving_exteriors": []
+    },
+    "G`]~nk": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 27,
+      "root_exclusions": 123,
+      "visited_prefixes": 33393,
+      "surviving_exteriors": []
+    },
+    "Gbh|~w": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 30,
+      "root_exclusions": 121,
+      "visited_prefixes": 124946,
+      "surviving_exteriors": []
+    },
+    "GFy}vk": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 33,
+      "root_exclusions": 114,
+      "visited_prefixes": 526019,
+      "surviving_exteriors": []
+    },
+    "GbY|~w": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 33,
+      "root_exclusions": 109,
+      "visited_prefixes": 482067,
+      "surviving_exteriors": []
+    },
+    "GbY||{": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 27,
+      "root_exclusions": 126,
+      "visited_prefixes": 12872,
+      "surviving_exteriors": []
+    },
+    "GJq|~w": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 30,
+      "root_exclusions": 118,
+      "visited_prefixes": 156213,
+      "surviving_exteriors": []
+    },
+    "GJq||{": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 24,
+      "root_exclusions": 129,
+      "visited_prefixes": 4768,
+      "surviving_exteriors": []
+    },
+    "G@~vnw": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 36,
+      "root_exclusions": 112,
+      "visited_prefixes": 1469697,
+      "surviving_exteriors": []
+    },
+    "G@~vnk": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 33,
+      "root_exclusions": 114,
+      "visited_prefixes": 342026,
+      "surviving_exteriors": []
+    },
+    "Gfw}vk": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 30,
+      "root_exclusions": 119,
+      "visited_prefixes": 181095,
+      "surviving_exteriors": []
+    },
+    "GBzvvw": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 36,
+      "root_exclusions": 113,
+      "visited_prefixes": 1383892,
+      "surviving_exteriors": []
+    },
+    "GBzvvs": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 33,
+      "root_exclusions": 114,
+      "visited_prefixes": 432603,
+      "surviving_exteriors": []
+    },
+    "GJfnvw": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 33,
+      "root_exclusions": 114,
+      "visited_prefixes": 529462,
+      "surviving_exteriors": []
+    },
+    "GJfnvs": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 30,
+      "root_exclusions": 118,
+      "visited_prefixes": 142874,
+      "surviving_exteriors": []
+    },
+    "GJnV^w": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 33,
+      "root_exclusions": 115,
+      "visited_prefixes": 457819,
+      "surviving_exteriors": []
+    },
+    "GJnV^[": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 30,
+      "root_exclusions": 121,
+      "visited_prefixes": 113357,
+      "surviving_exteriors": []
+    },
+    "GLvb~w": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 33,
+      "root_exclusions": 115,
+      "visited_prefixes": 472117,
+      "surviving_exteriors": []
+    },
+    "GLvb~s": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 30,
+      "root_exclusions": 122,
+      "visited_prefixes": 127617,
+      "surviving_exteriors": []
+    },
+    "GLvb~k": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 30,
+      "root_exclusions": 122,
+      "visited_prefixes": 124540,
+      "surviving_exteriors": []
+    },
+    "GLvb}{": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 30,
+      "root_exclusions": 122,
+      "visited_prefixes": 119831,
+      "surviving_exteriors": []
+    },
+    "GLvbz{": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 27,
+      "root_exclusions": 126,
+      "visited_prefixes": 22081,
+      "surviving_exteriors": []
+    },
+    "GFzb~w": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 39,
+      "root_exclusions": 112,
+      "visited_prefixes": 2682723,
+      "surviving_exteriors": []
+    },
+    "GFzb~s": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 36,
+      "root_exclusions": 114,
+      "visited_prefixes": 942083,
+      "surviving_exteriors": []
+    },
+    "GFzb}{": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 36,
+      "root_exclusions": 110,
+      "visited_prefixes": 898787,
+      "surviving_exteriors": []
+    },
+    "GFzbz{": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 33,
+      "root_exclusions": 116,
+      "visited_prefixes": 270367,
+      "surviving_exteriors": []
+    },
+    "GzM]^w": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 33,
+      "root_exclusions": 116,
+      "visited_prefixes": 430912,
+      "surviving_exteriors": []
+    },
+    "GFznfw": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 36,
+      "root_exclusions": 113,
+      "visited_prefixes": 1063505,
+      "surviving_exteriors": []
+    },
+    "GFzne{": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 36,
+      "root_exclusions": 113,
+      "visited_prefixes": 1007167,
+      "surviving_exteriors": []
+    },
+    "GLvnno": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 36,
+      "root_exclusions": 114,
+      "visited_prefixes": 1192797,
+      "surviving_exteriors": []
+    },
+    "GF~nfK": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 39,
+      "root_exclusions": 112,
+      "visited_prefixes": 2412984,
+      "surviving_exteriors": []
+    },
+    "Gf~`~K": {
+      "cone_rank": 6,
+      "outside_cases": 138,
+      "triangle_budget": 36,
+      "root_exclusions": 114,
+      "visited_prefixes": 1201250,
+      "surviving_exteriors": []
+    }
+  }
+}

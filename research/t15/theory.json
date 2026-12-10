@@ -1,0 +1,47 @@
+{
+  "source_sha256": "0f81274d67ebe5f111d87558df853f314dbf726eaa6a54f2e0bc656ebb4e29c8",
+  "by_order": {
+    "6": {
+      "five_only": 2,
+      "six": 0,
+      "five_only_interval_reject": 2,
+      "six_interval_reject": 0
+    },
+    "7": {
+      "five_only": 51,
+      "six": 93,
+      "five_only_interval_reject": 5,
+      "six_interval_reject": 37
+    },
+    "8": {
+      "five_only": 18,
+      "six": 5749,
+      "five_only_interval_reject": 0,
+      "six_interval_reject": 39
+    },
+    "9": {
+      "five_only": 5,
+      "six": 18357,
+      "five_only_interval_reject": 0,
+      "six_interval_reject": 6
+    },
+    "10": {
+      "five_only": 2,
+      "six": 4940,
+      "five_only_interval_reject": 0,
+      "six_interval_reject": 1
+    },
+    "11": {
+      "five_only": 0,
+      "six": 813,
+      "five_only_interval_reject": 0,
+      "six_interval_reject": 0
+    },
+    "12": {
+      "five_only": 0,
+      "six": 79,
+      "five_only_interval_reject": 0,
+      "six_interval_reject": 0
+    }
+  }
+}

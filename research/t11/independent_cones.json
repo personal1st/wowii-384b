@@ -1,0 +1,68 @@
+{
+  "2": {
+    "isolate_free_neighbourhoods_without_six": 1
+  },
+  "3": {
+    "isolate_free_neighbourhoods_without_six": 2
+  },
+  "4": {
+    "isolate_free_neighbourhoods_without_six": 7
+  },
+  "5": {
+    "cones_requiring_seed_enlargement": 1,
+    "cones_with_at_least_ten_triangles": 1,
+    "extensions_without_six": 33,
+    "isolate_free_neighbourhoods_without_six": 23,
+    "max_diversity_allowing_zero": 3,
+    "multiple_components_pruned_by_six": 18,
+    "seeds_with_five": 21,
+    "single_components_pruned_by_six": 15
+  },
+  "6": {
+    "cones_requiring_seed_enlargement": 7,
+    "cones_with_at_least_ten_triangles": 32,
+    "extensions_without_six": 6253,
+    "isolate_free_neighbourhoods_without_six": 122,
+    "max_diversity_allowing_zero": 10,
+    "multiple_components_pruned_by_six": 74157,
+    "seeds_with_five": 533,
+    "single_components_pruned_by_six": 7101
+  },
+  "7": {
+    "cones_requiring_seed_enlargement": 1,
+    "cones_with_at_least_ten_triangles": 467,
+    "extensions_without_six": 9129,
+    "isolate_free_neighbourhoods_without_six": 709,
+    "max_diversity_allowing_zero": 10,
+    "multiple_components_pruned_by_six": 78805,
+    "seeds_with_five": 541,
+    "single_components_pruned_by_six": 9610
+  },
+  "8": {
+    "cones_requiring_seed_enlargement": 1,
+    "cones_with_at_least_ten_triangles": 706,
+    "extensions_without_six": 2924,
+    "isolate_free_neighbourhoods_without_six": 1011,
+    "max_diversity_allowing_zero": 10,
+    "multiple_components_pruned_by_six": 8332,
+    "seeds_with_five": 799,
+    "single_components_pruned_by_six": 4490
+  },
+  "9": {
+    "cones_with_at_least_ten_triangles": 157,
+    "extensions_without_six": 314,
+    "isolate_free_neighbourhoods_without_six": 271,
+    "max_diversity_allowing_zero": 9,
+    "multiple_components_pruned_by_six": 341,
+    "seeds_with_five": 157,
+    "single_components_pruned_by_six": 765
+  },
+  "10": {
+    "cones_with_at_least_ten_triangles": 21,
+    "extensions_without_six": 21,
+    "isolate_free_neighbourhoods_without_six": 39,
+    "max_diversity_allowing_zero": 7,
+    "seeds_with_five": 21,
+    "single_components_pruned_by_six": 82
+  }
+}

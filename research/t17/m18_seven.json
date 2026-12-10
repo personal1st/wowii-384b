@@ -1,0 +1,3889 @@
+{
+  "neighbourhoods": 485,
+  "exterior_classes": 1044,
+  "checked_pairs": 64730,
+  "search_nodes": 23177035,
+  "surviving_pairs": 0,
+  "rows": {
+    "G~|AD{": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 147,
+      "candidates": {},
+      "pair_output_sha256": "4fc145c95b770483d5c74ca769d2b44b8cfe77878ade71e7aa7a7ce1d4948c70",
+      "search_mode": "capacity-cuts"
+    },
+    "G~{OVk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 562,
+      "candidates": {},
+      "pair_output_sha256": "eb05eb5f27c90f5994ea4b68057dfdfc8f6161852ed15f0c8aef20c754f6b4d0",
+      "search_mode": "capacity-cuts"
+    },
+    "G~XqD{": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 1440,
+      "candidates": {},
+      "pair_output_sha256": "1d5ea7769335b23be59482c7ad513aea7901579c3fc508416518acf54b6bc8d9",
+      "search_mode": "capacity-cuts"
+    },
+    "G~Xof[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 1322,
+      "candidates": {},
+      "pair_output_sha256": "ef9c777a13ebfd577d1f0c0d70cda88b7afccda45ad945d7249983677e9fe259",
+      "search_mode": "capacity-cuts"
+    },
+    "G~Xoe{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 894,
+      "candidates": {},
+      "pair_output_sha256": "a42b30569e5bfb781340e89d90521d20884dba35834d9785c0237e3c45421515",
+      "search_mode": "capacity-cuts"
+    },
+    "Gn}GVk": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 6207,
+      "candidates": {},
+      "pair_output_sha256": "c0b21867e023464cdd3f2d2debdade406d14eee6abaee6619c75fb305b2473df",
+      "search_mode": "capacity-cuts"
+    },
+    "Gn}IFk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 2454,
+      "candidates": {},
+      "pair_output_sha256": "a5c4a734099c0ccbc92743941ce11344eb85c9d0a5ced84f273a5c3846631d44",
+      "search_mode": "capacity-cuts"
+    },
+    "Gn}IF[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 2520,
+      "candidates": {},
+      "pair_output_sha256": "8efb5ae0322e90788ae3bbdf167a8d32be77953b3e0187bec134f166ad700490",
+      "search_mode": "capacity-cuts"
+    },
+    "Gn}IE{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 811,
+      "candidates": {},
+      "pair_output_sha256": "6d01ec215fda675b336ba11a0b7f2909ac806b02e6b63559802180b3b2176fbb",
+      "search_mode": "capacity-cuts"
+    },
+    "Gn}ID{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 1522,
+      "candidates": {},
+      "pair_output_sha256": "74dff69434ef3b813e392ac1fee24de4084bca746696479bd065d85d2aa6974b",
+      "search_mode": "capacity-cuts"
+    },
+    "Gn}IB{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 2441,
+      "candidates": {},
+      "pair_output_sha256": "f9a8a3e60399ce93f7e40e5036e0d1f0771ba228fd436e32c89760d82982e504",
+      "search_mode": "capacity-cuts"
+    },
+    "G~XsFs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 639,
+      "candidates": {},
+      "pair_output_sha256": "c5ae00e4ad6fe952d7b3422849422feb60547839ff156e5dbcb5f0b184b4dbed",
+      "search_mode": "capacity-cuts"
+    },
+    "G~XsF[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 1513,
+      "candidates": {},
+      "pair_output_sha256": "a1b890724589a5fcd11033b4877a0872b1d4f86c388f024dd5309d4a331bd35b",
+      "search_mode": "capacity-cuts"
+    },
+    "G~XsE{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 1567,
+      "candidates": {},
+      "pair_output_sha256": "c3306d24a1c09dba3e438d7838e4d815648742e4e2dcb76ea20f1194630fbc88",
+      "search_mode": "capacity-cuts"
+    },
+    "G~XsB{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 1539,
+      "candidates": {},
+      "pair_output_sha256": "f86c215e4d82c26fb2a7c91895b9afad92a796587103f6386412f68890272714",
+      "search_mode": "capacity-cuts"
+    },
+    "Gn}KFk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 1935,
+      "candidates": {},
+      "pair_output_sha256": "0655a9714f908a254358bc5764a00841c397a3899f1f249854b8fb5099577707",
+      "search_mode": "capacity-cuts"
+    },
+    "Gn}KF[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 2474,
+      "candidates": {},
+      "pair_output_sha256": "68aa9927bdaff870bb27b8529f29cd638d10d1b60ad5425a0d61fc78c15386cf",
+      "search_mode": "capacity-cuts"
+    },
+    "Gn}KE{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 771,
+      "candidates": {},
+      "pair_output_sha256": "fbb0c3e5e2026c406137984d541f5f4dc68d07675b0e7ca20b259d8c797738bd",
+      "search_mode": "capacity-cuts"
+    },
+    "Gn}KB{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 1578,
+      "candidates": {},
+      "pair_output_sha256": "714386acbc8cd4d7e775b9df597e9fbedf8b2b4f89c6535bcd61bf9a27097676",
+      "search_mode": "capacity-cuts"
+    },
+    "Gn}HFs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 285,
+      "candidates": {},
+      "pair_output_sha256": "831d35a078dd4e54373ab2b799e22ce2769a7efb2c352974559ff5b7924707ad",
+      "search_mode": "capacity-cuts"
+    },
+    "Gn}HFk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 2018,
+      "candidates": {},
+      "pair_output_sha256": "ebc3acb8efaafebdaccd7a22a4ee144fcf67a7f73fa9735e79acb4eec70e650b",
+      "search_mode": "capacity-cuts"
+    },
+    "Gn}HF[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 3509,
+      "candidates": {},
+      "pair_output_sha256": "f717f93df0c51bdd0aeae52d065a88e4101443b44bb50fd6464e0de4a8d248f1",
+      "search_mode": "capacity-cuts"
+    },
+    "Gn}HE{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 1608,
+      "candidates": {},
+      "pair_output_sha256": "0b8f91c4d3fc605fecbd0706fa5d29a6501a35c478023e86f0e0586c54390c72",
+      "search_mode": "capacity-cuts"
+    },
+    "Gn}HB{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 824,
+      "candidates": {},
+      "pair_output_sha256": "1a5930cce78ab51ae22b096ae1e7af590edbe019056bca0c4439b2489d096c3c",
+      "search_mode": "capacity-cuts"
+    },
+    "G~wYFw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 187,
+      "candidates": {},
+      "pair_output_sha256": "4fce0ef3a975641ed2f81a2dd04e45c29ad7676f1b74befd8e50e0cd19753aae",
+      "search_mode": "capacity-cuts"
+    },
+    "G~wYFs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 885,
+      "candidates": {},
+      "pair_output_sha256": "75eccf229ef171651594b01cc334c6f713cb4ffbb1bb8f0d9ce57592749c629c",
+      "search_mode": "capacity-cuts"
+    },
+    "G~wYFk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 1605,
+      "candidates": {},
+      "pair_output_sha256": "2fe602115c124e1591dbe9ffa106a2a24b756dc5e29255423b905b538879a743",
+      "search_mode": "capacity-cuts"
+    },
+    "G~wYE{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 3006,
+      "candidates": {},
+      "pair_output_sha256": "fe79f80b70ec7859378e95398403d7c76b72b8226ff4ded51764e45ee61e23dd",
+      "search_mode": "capacity-cuts"
+    },
+    "G~wYD{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 8799,
+      "candidates": {},
+      "pair_output_sha256": "a175607be506f09fa285c1e3758812c7989db5ba95d93074d10b673d324d1db0",
+      "search_mode": "capacity-cuts"
+    },
+    "G~wWVw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 148,
+      "candidates": {},
+      "pair_output_sha256": "af479f52eebb0288823a0b2f8b0e77d444eb70c82801f7049167c7fb5d812a39",
+      "search_mode": "capacity-cuts"
+    },
+    "G~wWVk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 4006,
+      "candidates": {},
+      "pair_output_sha256": "050be9760cbf83c752a50034baa00805f5148f479514815489ffa109827a8d00",
+      "search_mode": "capacity-cuts"
+    },
+    "G~wWV[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 1080,
+      "candidates": {},
+      "pair_output_sha256": "a16eb70fd7e682ee8df6e381346bf1f1e7cdb824c507e0f416f7e468911ba83c",
+      "search_mode": "capacity-cuts"
+    },
+    "G~{AL{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 156,
+      "candidates": {},
+      "pair_output_sha256": "03e7b0a5bfb72ebf437fa0d99d7cc861bddf9cd7aecd71030d0767ea3adb9542",
+      "search_mode": "capacity-cuts"
+    },
+    "GyVyD{": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 1634,
+      "candidates": {},
+      "pair_output_sha256": "328223b7c59dfd7e55d34c4cf0a1f836289100a4ab91e91278d9e39966a83dc5",
+      "search_mode": "capacity-cuts"
+    },
+    "GlNwNs": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 9593,
+      "candidates": {},
+      "pair_output_sha256": "d38add85570ec718da7b6b35f8b12a0978ac3124b811452efcd68776ee9df77e",
+      "search_mode": "capacity-cuts"
+    },
+    "G}RBl{": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 13921,
+      "candidates": {},
+      "pair_output_sha256": "eea27be6b516c90a060178e243b4debad2e8a29155c89bd374de63376de845ec",
+      "search_mode": "capacity-cuts"
+    },
+    "GlNwfs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 6333,
+      "candidates": {},
+      "pair_output_sha256": "8c3f208c113aadfa723a43e4ddd43cab7b3d02c4ef812b0fcaea232ed1fbf2e1",
+      "search_mode": "capacity-cuts"
+    },
+    "GlNwf[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 4544,
+      "candidates": {},
+      "pair_output_sha256": "0f0978200592a2bf1417258b6dea73d46ab238834be5554701f4880f559f1471",
+      "search_mode": "capacity-cuts"
+    },
+    "GlNwe{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 3205,
+      "candidates": {},
+      "pair_output_sha256": "d3059770fbd3e9da5fd85b5638c87b68d21871151df8db9fa795ebc14dd366cc",
+      "search_mode": "capacity-cuts"
+    },
+    "GlNwd{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 2094,
+      "candidates": {},
+      "pair_output_sha256": "140480d9897295b95f84af675ff6b19e54399baba4ce384b377037d38531fb8d",
+      "search_mode": "capacity-cuts"
+    },
+    "G~XoVs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 450,
+      "candidates": {},
+      "pair_output_sha256": "b3befc044093cdcc2a79a37ff258515edccf78cfbef9d4ed8018b23dad99df0f",
+      "search_mode": "capacity-cuts"
+    },
+    "G~XoVk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 213,
+      "candidates": {},
+      "pair_output_sha256": "7f48acb8d48eceb34725f88e6bf406ff732396ce9fe762b556ae3a528a6fcb8f",
+      "search_mode": "capacity-cuts"
+    },
+    "G~XoV[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 797,
+      "candidates": {},
+      "pair_output_sha256": "ff61462899e9c8a8e20f3b58147d5c69c2a6d3fcb060cd599026cf0aa1a3c76d",
+      "search_mode": "capacity-cuts"
+    },
+    "G~XoU{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 1232,
+      "candidates": {},
+      "pair_output_sha256": "72baaa3f1686abe536d2848e972439839227df4bfd8921eccaa4ededa65fd0e6",
+      "search_mode": "capacity-cuts"
+    },
+    "GyVxFs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 824,
+      "candidates": {},
+      "pair_output_sha256": "b85cd47f8a07ecfbfcfe8ab4071d5fcfebeb74c82f57d51277c03548b712fa7f",
+      "search_mode": "capacity-cuts"
+    },
+    "GyVxFk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 627,
+      "candidates": {},
+      "pair_output_sha256": "fd7d96e6bbb3a089938165345f35e975423be54e5b40291da14500ba50cc97b9",
+      "search_mode": "capacity-cuts"
+    },
+    "GyVxE{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 773,
+      "candidates": {},
+      "pair_output_sha256": "342e49b2262fb269f863718f24757a6cdc419b2404ae04e485cd25284f08481b",
+      "search_mode": "capacity-cuts"
+    },
+    "GyVxB{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 551,
+      "candidates": {},
+      "pair_output_sha256": "005cbfb117645d7a63f36999d9b2fb03b503509b228b8ee83cd1aa83227f445a",
+      "search_mode": "capacity-cuts"
+    },
+    "G}bBnw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 1183,
+      "candidates": {},
+      "pair_output_sha256": "229990be7c6ca6c79e964c145d0f79c300be3d3df8788431ef6494cc61b70115",
+      "search_mode": "capacity-cuts"
+    },
+    "G}bBl{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 9069,
+      "candidates": {},
+      "pair_output_sha256": "e87ca7da316b10a74450c7b8727500857c44cb9fd4b9d944994f87d188a24920",
+      "search_mode": "capacity-cuts"
+    },
+    "G}bBj{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 1706,
+      "candidates": {},
+      "pair_output_sha256": "7b6ed66d52aade966bae7be397e33f1a8f32ccbc1c83b82e3589d047e1315a5c",
+      "search_mode": "capacity-cuts"
+    },
+    "GR~gfs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 12151,
+      "candidates": {},
+      "pair_output_sha256": "40aa8282b2e72b6994a41fc6c6ef124d202265223671d8fb55a21c0333437a18",
+      "search_mode": "four-cut"
+    },
+    "GR~gfk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 5470,
+      "candidates": {},
+      "pair_output_sha256": "46fe3c47b1fb4393f08a01c2235b3b2c85210d0858879b5f1069d1af57938605",
+      "search_mode": "capacity-cuts"
+    },
+    "GR~gf[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 9534,
+      "candidates": {},
+      "pair_output_sha256": "dcbce2169b4a839b5b90b0dc10c003e9fefa8ccfbd3a7605d2a541ea0aa9a8a9",
+      "search_mode": "four-cut"
+    },
+    "GR~ge{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 12710,
+      "candidates": {},
+      "pair_output_sha256": "fc491f88e56ac46dd4a8b1f9e74fc1e06d2126d320bd029bf883e9a7bc3334c0",
+      "search_mode": "four-cut"
+    },
+    "GR~gd{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 5955,
+      "candidates": {},
+      "pair_output_sha256": "9a33e6869569d5c2d11ff91042147b6bb9b798edb7642c8f04366775bbc61e41",
+      "search_mode": "four-cut"
+    },
+    "GR~gb{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 7194,
+      "candidates": {},
+      "pair_output_sha256": "2dac1d6526f26a38ba66d0fc3f77b2b9fa793f9cc6dc208d35fd68a455b526b4",
+      "search_mode": "four-cut"
+    },
+    "GR~kFs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 9429,
+      "candidates": {},
+      "pair_output_sha256": "e4c319622dd0e291a67a094d1f6fc33e53e4f3448e5401b25f3d8867885afcbf",
+      "search_mode": "four-cut"
+    },
+    "GR~kFk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 39264,
+      "candidates": {},
+      "pair_output_sha256": "4f6a47c76790d5730714ddb411fe8a8639ebcc19a7a556d8fa07d9d25400cecf",
+      "search_mode": "four-cut"
+    },
+    "GR~kF[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 3085,
+      "candidates": {},
+      "pair_output_sha256": "275128e1d2a521c67129cda5a3ccc60e97d9ccd0b7e4628f4da000db8e7f69a7",
+      "search_mode": "four-cut"
+    },
+    "GR~kB{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 8791,
+      "candidates": {},
+      "pair_output_sha256": "912fc7c8bb54a78e257c12830356ee0a89f27343d347e70f941a5da376082a9e",
+      "search_mode": "four-cut"
+    },
+    "Gn}GNs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 208,
+      "candidates": {},
+      "pair_output_sha256": "1dec8dabcd51da735963ba1b19d9559978d211e04b8325cbf3d17b0dcb0525b8",
+      "search_mode": "four-cut"
+    },
+    "Gn}GNk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 14543,
+      "candidates": {},
+      "pair_output_sha256": "87c5eafc6e21e5239e3b92baab0b36d01f9dddb2f1f22ccdb9d1d898af0935b4",
+      "search_mode": "four-cut"
+    },
+    "Gn}GN[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 3040,
+      "candidates": {},
+      "pair_output_sha256": "46872e9a7a6e478839f08cf29486d77d8667ff091ba766ec21f81fdc7bd42066",
+      "search_mode": "four-cut"
+    },
+    "Gn}GM{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 250,
+      "candidates": {},
+      "pair_output_sha256": "89e8f6634afb2b72ba9ca1cc963dae61799b12d488232f7d2e830a4d947b4a77",
+      "search_mode": "four-cut"
+    },
+    "Gn}GJ{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 2820,
+      "candidates": {},
+      "pair_output_sha256": "89168c81a018b9255d29f921c940c6df2b9ee44582ebb66f0bbf25a40f091032",
+      "search_mode": "four-cut"
+    },
+    "Gl^gNw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 1281,
+      "candidates": {},
+      "pair_output_sha256": "e7f997ffb0b11e3924faffda66ade805dad1f59d8986c0eb4a1b5fcc607fab11",
+      "search_mode": "four-cut"
+    },
+    "Gl^gNs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 60488,
+      "candidates": {},
+      "pair_output_sha256": "5d14ca312bc96bd569afa4468c8add4c7ded65c0f00a7aece3b2625d1cbfc2bb",
+      "search_mode": "four-cut"
+    },
+    "Gl^gNk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 48867,
+      "candidates": {},
+      "pair_output_sha256": "63b2eb61b98407d54a3d5e3397f7614d5cb50a83ec84a8261b4372234235db69",
+      "search_mode": "four-cut"
+    },
+    "Gl^gN[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 13268,
+      "candidates": {},
+      "pair_output_sha256": "da61aeb6ff17bdb0a1ff2d4a30635b48aa042883b4d8d82e76eb986a0697b58e",
+      "search_mode": "four-cut"
+    },
+    "Gl^gL{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 44060,
+      "candidates": {},
+      "pair_output_sha256": "1abec0601966ad300e9a367df7d0c30bb06302ef4583914a0e2065167747dfae",
+      "search_mode": "four-cut"
+    },
+    "Gp~oVw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 441,
+      "candidates": {},
+      "pair_output_sha256": "42983735ba314b6647c4582358832fa1f3aa59de95cd1ea281bbe1cc1f17c591",
+      "search_mode": "four-cut"
+    },
+    "Gp~oVs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 48262,
+      "candidates": {},
+      "pair_output_sha256": "cb7ea1fdb0623a826301ecfec3ccb193f5f5700793f195debd8443d1f4cf5da9",
+      "search_mode": "four-cut"
+    },
+    "Gp~oVk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 54776,
+      "candidates": {},
+      "pair_output_sha256": "40f94f13848b1d7ff93ca426fc4a8ba88a5f86ad6ded47e4bdfdec0570a99476",
+      "search_mode": "four-cut"
+    },
+    "Gp~sFw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 2175,
+      "candidates": {},
+      "pair_output_sha256": "610c6d08b7991f4fbbe02f0f208ed17490e32137720599060de53e08fe807da2",
+      "search_mode": "four-cut"
+    },
+    "Gp~sF[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 25941,
+      "candidates": {},
+      "pair_output_sha256": "6d65903630c842f0fd19f7a628d969822f5fc1a35c645ee33619e52695834e41",
+      "search_mode": "four-cut"
+    },
+    "Gp~sE{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 53935,
+      "candidates": {},
+      "pair_output_sha256": "5d6aeb390ecc2cfefba2dd538406c77ceb62cd60103112f78bd224f767a1b96e",
+      "search_mode": "four-cut"
+    },
+    "Gp~sB{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 67097,
+      "candidates": {},
+      "pair_output_sha256": "26578e150cbd830160bdf787a9cf28ef5d4faa69861b7892be445f4cdbca530e",
+      "search_mode": "four-cut"
+    },
+    "G}BJnw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 17449,
+      "candidates": {},
+      "pair_output_sha256": "5dea57fba2e51030b106654be81520a2d1184c4ccd54195da45569f18075753b",
+      "search_mode": "four-cut"
+    },
+    "G}BJns": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 21933,
+      "candidates": {},
+      "pair_output_sha256": "53b33f776c3d4d1277defd9cf9ea3f9ce7661a3dfdba8ad5ab7b6894cdce07c4",
+      "search_mode": "four-cut"
+    },
+    "G}BJn[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 16516,
+      "candidates": {},
+      "pair_output_sha256": "32af056c95d8bf33bf987f6b01798451690c48b16ac428a45ea7b9a596aee219",
+      "search_mode": "four-cut"
+    },
+    "G}BJl{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 59060,
+      "candidates": {},
+      "pair_output_sha256": "75c55855046f5c48bc11aaf8f413832f48b7c6c68f4f3f4181f38b772a5b16fe",
+      "search_mode": "four-cut"
+    },
+    "Gp~ofw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 374,
+      "candidates": {},
+      "pair_output_sha256": "ed43518944cd64e2b311101c3b5857a4abd38706d884e53ea76bbf1576feb13b",
+      "search_mode": "four-cut"
+    },
+    "Gp~ofs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 42772,
+      "candidates": {},
+      "pair_output_sha256": "2cebc2d313844b1116db95dee302f0b84b812b43f080e915ad82134859554b3c",
+      "search_mode": "four-cut"
+    },
+    "Gp~of[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 38191,
+      "candidates": {},
+      "pair_output_sha256": "290521beeb70580bd1bec4411b5e450a00cfaf501be3cdca8b7fb8c64f22e1db",
+      "search_mode": "four-cut"
+    },
+    "Gp~oe{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 39946,
+      "candidates": {},
+      "pair_output_sha256": "92518faad2d9a35c494fa20eb5a028c2b8e33e8fae657f8e31c81300ff621f75",
+      "search_mode": "four-cut"
+    },
+    "Gp~od{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 20256,
+      "candidates": {},
+      "pair_output_sha256": "2a73375901075736df3739946ab3bc6beb76aaa5b0234d64bcad42a000178cd0",
+      "search_mode": "four-cut"
+    },
+    "Gp~ob{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 47076,
+      "candidates": {},
+      "pair_output_sha256": "08251f289431219b889a681ed1876dbb60e2a1a15331996dbd9809960e31d6b5",
+      "search_mode": "four-cut"
+    },
+    "Gl^kFw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 593,
+      "candidates": {},
+      "pair_output_sha256": "22e7a11f9825fcd7e290f23dc72fcf15b5106076f43afdbdaaa42e0013805107",
+      "search_mode": "four-cut"
+    },
+    "Gl^kFs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 52160,
+      "candidates": {},
+      "pair_output_sha256": "ae823b1fcc1588e22b24b7e6637afb7e237e01bc8987e81257add5845de993e7",
+      "search_mode": "four-cut"
+    },
+    "Gl^kFk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 57049,
+      "candidates": {},
+      "pair_output_sha256": "4e6a7b254ed022af10cbdabbe448f68e37e5021cf17f6f87efede0126b333872",
+      "search_mode": "four-cut"
+    },
+    "Gl^kF[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 18175,
+      "candidates": {},
+      "pair_output_sha256": "011eeafd7ada9356747f13236db5d9640df9a56b0f20b2f41bb86065b3f3d86c",
+      "search_mode": "four-cut"
+    },
+    "Gl^kB{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 34435,
+      "candidates": {},
+      "pair_output_sha256": "cc241c4811676ceff32c02da6b016a5c1318c88d90b1282e04c3bd2bd08c5951",
+      "search_mode": "four-cut"
+    },
+    "G~wWNw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 158,
+      "candidates": {},
+      "pair_output_sha256": "4ced24ea35d300b1a229ee6872a17db768db1ecabcbd8af8008fb72c9904ac9e",
+      "search_mode": "four-cut"
+    },
+    "G~wWNs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 2687,
+      "candidates": {},
+      "pair_output_sha256": "cf06c4839974d5d4d8d1770baa43f6ca68b7c67fdbd54dae49ba80ebd52e892a",
+      "search_mode": "four-cut"
+    },
+    "G~wWNk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 13455,
+      "candidates": {},
+      "pair_output_sha256": "502fef924918c82752fac5bc81b2f17af80a24a561a1ad0bc76294dfa22ad220",
+      "search_mode": "four-cut"
+    },
+    "G~wWM{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 18491,
+      "candidates": {},
+      "pair_output_sha256": "9554eac3ac816fa9dda33f96465ed57d1c2895ceb38ed6e04fed8158c62a06fb",
+      "search_mode": "four-cut"
+    },
+    "Gh|JVk": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 18362,
+      "candidates": {},
+      "pair_output_sha256": "ea9955dc17437a1c0a262a7a617949b4efcfa7f222b668a3e781ab9939e0dfb9",
+      "search_mode": "four-cut"
+    },
+    "GD^W~s": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 14741,
+      "candidates": {},
+      "pair_output_sha256": "a1fa0dfe54b1842940a564e345dfe9e562ac2fc9beec198488f361e5dff643d9",
+      "search_mode": "four-cut"
+    },
+    "G~MQf[": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 42528,
+      "candidates": {},
+      "pair_output_sha256": "924ffc0bd86b012119aaa0f65b5a96527df8f86307b558e173bf017f8dff2592",
+      "search_mode": "four-cut"
+    },
+    "G~ZCf[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 13642,
+      "candidates": {},
+      "pair_output_sha256": "4a4e3aca12e7f9af977dd9d9e9415f8159236027839360a06033495a4661c287",
+      "search_mode": "four-cut"
+    },
+    "G~ZCd{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 29327,
+      "candidates": {},
+      "pair_output_sha256": "c46b22665e10dcee991eb9a5ee90a4427c0263142f3489ab5a575e1076900472",
+      "search_mode": "four-cut"
+    },
+    "GhxxNs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 24778,
+      "candidates": {},
+      "pair_output_sha256": "468905fdafe51f9091473186d8d03a3a9c54745338b75c2a8d361068743654cd",
+      "search_mode": "four-cut"
+    },
+    "GhxxNk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 12387,
+      "candidates": {},
+      "pair_output_sha256": "3a0e1b1f602ff81bb95d70e461d62e2d263e574087ab91026db13c1ddfa6e573",
+      "search_mode": "four-cut"
+    },
+    "Gf{Wn[": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 18260,
+      "candidates": {},
+      "pair_output_sha256": "85dfd90db1807be7c21cf63db5c6f6f1c49817ee0200b0c123baf5b3fc153c1b",
+      "search_mode": "four-cut"
+    },
+    "GnzED{": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 20738,
+      "candidates": {},
+      "pair_output_sha256": "d363d56315e1d8d35c82fbae483dc81b089d9021d5a189010e8259c44289a877",
+      "search_mode": "four-cut"
+    },
+    "G~gjE{": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 30498,
+      "candidates": {},
+      "pair_output_sha256": "8087341bf0330625afb47456d1a4e8974a1e84b778524cb353ae0cf7f1b41684",
+      "search_mode": "four-cut"
+    },
+    "Gl{gvk": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 34201,
+      "candidates": {},
+      "pair_output_sha256": "2681224437d417c5b7723f690a38dff7ff3919b58c1df1c0b5c03c3f648a2fa0",
+      "search_mode": "four-cut"
+    },
+    "GnzBD{": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 30460,
+      "candidates": {},
+      "pair_output_sha256": "ccea273e09303f78d91aaa6d95ceda5d3be35f1ffd3ff55c46cf189244e7e430",
+      "search_mode": "four-cut"
+    },
+    "G~ghU{": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 24056,
+      "candidates": {},
+      "pair_output_sha256": "3fad099433a18d8e73cb2b0d178f71e2af89dae75ca8b6a49e18c19b039886cf",
+      "search_mode": "four-cut"
+    },
+    "G{e[r{": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 21455,
+      "candidates": {},
+      "pair_output_sha256": "6277d1f1a67c5b825a05b61e1024d8b2f8e38f82934f50f188b3e681be40ab5e",
+      "search_mode": "four-cut"
+    },
+    "G~q`Ns": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 5149,
+      "candidates": {},
+      "pair_output_sha256": "be8655419fbb686a477e80ad928f435b897d4bb7b594a2c06529eb63a8b88913",
+      "search_mode": "four-cut"
+    },
+    "G~q`N[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 6054,
+      "candidates": {},
+      "pair_output_sha256": "8cbe4c4fcbb70d701dce4b7117014f3bd589d07ab25f22dfcc2d767ff5464dcf",
+      "search_mode": "four-cut"
+    },
+    "G~q`M{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 22089,
+      "candidates": {},
+      "pair_output_sha256": "d1139b15cb237635558e5c3252e7190732c67ffc1d767822fb8ea472ecfe9e0e",
+      "search_mode": "four-cut"
+    },
+    "G~q`L{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 8894,
+      "candidates": {},
+      "pair_output_sha256": "eeebbf999df103c937d5440de5172c2f719c0be59ddd860e2eb0a6ae545dec1d",
+      "search_mode": "four-cut"
+    },
+    "G~q`J{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 21835,
+      "candidates": {},
+      "pair_output_sha256": "46763d608a1b5fe545018860f810bbde3c7aabfce1d52a0944fd9799d49f8740",
+      "search_mode": "four-cut"
+    },
+    "Gl}SVk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 31094,
+      "candidates": {},
+      "pair_output_sha256": "4739c29d9e60d5980585fe93d0dd3ed19943f1e09cead15a7b496f2c6c6107df",
+      "search_mode": "four-cut"
+    },
+    "Gl}SV[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 21808,
+      "candidates": {},
+      "pair_output_sha256": "b6ba0d838a899be3af0695ad7772f72e0600eeaeddfb209c76f670b8d48a6753",
+      "search_mode": "four-cut"
+    },
+    "Gl}SU{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 10046,
+      "candidates": {},
+      "pair_output_sha256": "a5b7208aa4c38514bf11d9b279ee76056b767b8ace356036a1e7b90b9e22abee",
+      "search_mode": "four-cut"
+    },
+    "Gl}SR{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 25461,
+      "candidates": {},
+      "pair_output_sha256": "26ceb51b2c76cbf0e2cfabea436a3b7bdcfa6b5c6d9cfdc1af0f7e407612d838",
+      "search_mode": "four-cut"
+    },
+    "GlzME{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 9398,
+      "candidates": {},
+      "pair_output_sha256": "b14088d1af537e8ffc3d230e73e0becd6efa310690ec8fd2ac6f816288c2fc82",
+      "search_mode": "four-cut"
+    },
+    "GlzMD{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 35072,
+      "candidates": {},
+      "pair_output_sha256": "2cc01d73774012ca167bd64782c8a5cd1d1be61b54899fa81316192f24a39fe6",
+      "search_mode": "four-cut"
+    },
+    "GlzMB{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 27557,
+      "candidates": {},
+      "pair_output_sha256": "fa88bc1bb05f34643736e1bfd463e1833d5a1d379d882717c08eaf1a3551c0e1",
+      "search_mode": "four-cut"
+    },
+    "GnyeE{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 17652,
+      "candidates": {},
+      "pair_output_sha256": "58171a77575d49ba50c5d0a12d1bc3f3714297f54a045a154cac5d5dc35a7644",
+      "search_mode": "four-cut"
+    },
+    "GnyeD{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 29825,
+      "candidates": {},
+      "pair_output_sha256": "b19f3bb52c32c68a78172c31bae9c2061e9d72e76245fa11572938f08c705d91",
+      "search_mode": "four-cut"
+    },
+    "GnyeB{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 22809,
+      "candidates": {},
+      "pair_output_sha256": "97031a9436f9deb8e79058ed760ae1d289ced5dd6f24e8cab792d47cadb6940b",
+      "search_mode": "four-cut"
+    },
+    "GlkXvk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 27634,
+      "candidates": {},
+      "pair_output_sha256": "59bef69f34c4d3942db77da38b634a4cd305487a5f77fc53cde6828eff720b98",
+      "search_mode": "four-cut"
+    },
+    "GlkXu{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 17093,
+      "candidates": {},
+      "pair_output_sha256": "3367e0a0b798ed483cb1e1c8348e2f57c298b77efec1cbaf1d480114235220aa",
+      "search_mode": "four-cut"
+    },
+    "GD^[ns": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 18709,
+      "candidates": {},
+      "pair_output_sha256": "02b8d99cbe75712259cfa00a9b67af013c2057f9fbc7a144c00371a32b096ced",
+      "search_mode": "four-cut"
+    },
+    "GD^[nk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 8340,
+      "candidates": {},
+      "pair_output_sha256": "667ec55dfd99d8d57da9d88551f47feeb81ffedce81ac96ec7e997a068ff76a6",
+      "search_mode": "four-cut"
+    },
+    "Gl~EFk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 20909,
+      "candidates": {},
+      "pair_output_sha256": "f8c49caf05fe3aa67b5b4448e11e3d66e403a1f2cd17ca2814f821991489719c",
+      "search_mode": "four-cut"
+    },
+    "Gl~ED{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 26567,
+      "candidates": {},
+      "pair_output_sha256": "38e6f092c4fa80116903297bb8bb163c73a87addc401053098d1f940ca0172bd",
+      "search_mode": "four-cut"
+    },
+    "Gn|?^k": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 17991,
+      "candidates": {},
+      "pair_output_sha256": "ff285e4233082829774dcd20293e35bc70317c05492e61b5c6589201ea2e5431",
+      "search_mode": "four-cut"
+    },
+    "Gn|?^[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 8165,
+      "candidates": {},
+      "pair_output_sha256": "1dcd80897085780bd42bce677d071fa9bbd2e84eadfcf8dbe90f92ce72e19a35",
+      "search_mode": "four-cut"
+    },
+    "GnwWvk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 25603,
+      "candidates": {},
+      "pair_output_sha256": "68e5baf40daefb679f46bf400c9e9f5f0a455347dda266501ae42d7291c91def",
+      "search_mode": "four-cut"
+    },
+    "Glu]Fs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 18377,
+      "candidates": {},
+      "pair_output_sha256": "17d7fa697042dc7e4c789a16f120dc79e24042baf5a807cb537ebddbd55ff4fe",
+      "search_mode": "four-cut"
+    },
+    "Glu]Fk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 22735,
+      "candidates": {},
+      "pair_output_sha256": "4b592470b1db4eac5dfc597cb8860f36699ede262ff385b69c1ab3f8684c394d",
+      "search_mode": "four-cut"
+    },
+    "Glu]F[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 26452,
+      "candidates": {},
+      "pair_output_sha256": "eb7e537db5d91804c5b17dd35cfeac5ea3603f8936864c7c6cc3c2d6a71580b0",
+      "search_mode": "four-cut"
+    },
+    "Glu]E{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 4374,
+      "candidates": {},
+      "pair_output_sha256": "edb1859a743e84593a7dd72b0c2852672165a3a7974379647a2a3123a99a6610",
+      "search_mode": "four-cut"
+    },
+    "Glu]D{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 24288,
+      "candidates": {},
+      "pair_output_sha256": "741b4f3e8ccac0f87da9dce8080445a0b248a06cbf3d550ce4f41fe7bb9ac51d",
+      "search_mode": "four-cut"
+    },
+    "Glu]B{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 33615,
+      "candidates": {},
+      "pair_output_sha256": "83c48c82a1b040ec0813e8886ae7818c8ea29032ce5ceca419cb32b436f88162",
+      "search_mode": "four-cut"
+    },
+    "Gnz@Vw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 6096,
+      "candidates": {},
+      "pair_output_sha256": "6d78dadd4f7ec8bdf2c5825953053c4e088c78a8f169de0eacafe555be77a920",
+      "search_mode": "four-cut"
+    },
+    "Gnz@Vk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 28764,
+      "candidates": {},
+      "pair_output_sha256": "55b2d162d4b2ab24a24369992c168c30b6bfbbf69036cee2bad1dd5320419b6a",
+      "search_mode": "four-cut"
+    },
+    "Gnz@U{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 25784,
+      "candidates": {},
+      "pair_output_sha256": "a7126b8b2a8f94842fb046715683a526f931b51c01c4cff0ec0939cea65c3a0b",
+      "search_mode": "four-cut"
+    },
+    "Gnz@T{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 37480,
+      "candidates": {},
+      "pair_output_sha256": "9f9f85ec894542c522838b647e352830c6b855b7eeed79de3125c09ef5c21ede",
+      "search_mode": "four-cut"
+    },
+    "Gnz@R{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 23998,
+      "candidates": {},
+      "pair_output_sha256": "fd0c82380543f65262b4dd848c38e10253991694c4e9c42188d4928657c302ab",
+      "search_mode": "four-cut"
+    },
+    "GlxiNs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 21297,
+      "candidates": {},
+      "pair_output_sha256": "3b1a7618a851830d6d984fe5305a2541d4295716214d7ef4a035d87ec7a644aa",
+      "search_mode": "four-cut"
+    },
+    "GlxiNk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 20887,
+      "candidates": {},
+      "pair_output_sha256": "da530cbb8c282bf4d386029be7cc60a8d667e10398d14acc18b6ce667adfa28f",
+      "search_mode": "four-cut"
+    },
+    "GlxiN[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 1846,
+      "candidates": {},
+      "pair_output_sha256": "6b1452b0d361f163dfc6e6e32a026c9703d183d5fb900eabb2ec518e320fe73e",
+      "search_mode": "four-cut"
+    },
+    "GlxiM{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 21718,
+      "candidates": {},
+      "pair_output_sha256": "69e3e4f29d17e52680b0558a9c97888ca73b2661893e7483fffc5bd86a176d46",
+      "search_mode": "four-cut"
+    },
+    "GlxiL{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 36325,
+      "candidates": {},
+      "pair_output_sha256": "0b16143b03a6f1803f89f5217487f8c81196e252c0746f3468904a295173ebfe",
+      "search_mode": "four-cut"
+    },
+    "GlxiJ{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 8445,
+      "candidates": {},
+      "pair_output_sha256": "b11a0c26a854a979b1ca8af27705cd1b354893a18671c4523be245f779398839",
+      "search_mode": "four-cut"
+    },
+    "G}lQVk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 37922,
+      "candidates": {},
+      "pair_output_sha256": "2d4e958b989add65e50c7275c4cb907a1c073cd565a1148b5232af5a1c6a201f",
+      "search_mode": "four-cut"
+    },
+    "G}lQT{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 42069,
+      "candidates": {},
+      "pair_output_sha256": "20e05145a85d01a4db4f9876dfde433cc823917fc88a6b86c1448945ca3e7c53",
+      "search_mode": "four-cut"
+    },
+    "G|skfs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 8778,
+      "candidates": {},
+      "pair_output_sha256": "5d610c34af805480f3685f3474199ecbe052b8d69929eb79526ab95338bcf479",
+      "search_mode": "four-cut"
+    },
+    "G|skfk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 32127,
+      "candidates": {},
+      "pair_output_sha256": "1add604953fbc31c9603f0f8a75108e6da78f35b22cf443fb8c0e357e2e4fce7",
+      "search_mode": "four-cut"
+    },
+    "G|skf[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 33208,
+      "candidates": {},
+      "pair_output_sha256": "bbf3a063adf3666d51d6cc1feb76147e155d8eda33d83237a5fe9ef5090a9229",
+      "search_mode": "four-cut"
+    },
+    "G|skd{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 26771,
+      "candidates": {},
+      "pair_output_sha256": "f17c21a555d914867409cb4fdcf932da3b91aeed3b2b44b747f9b9131e23f484",
+      "search_mode": "four-cut"
+    },
+    "G|skb{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 43990,
+      "candidates": {},
+      "pair_output_sha256": "8762a9c7173a4ea17cb68333a2071d30ec20d6e7d4e5cd9790ad56f39e8b6a2b",
+      "search_mode": "four-cut"
+    },
+    "Gxr`nw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 2935,
+      "candidates": {},
+      "pair_output_sha256": "f9d51c6fbae6d01ab7ad5e9ce13ebccc35fd69027a46fa51c32924d3c44f2418",
+      "search_mode": "four-cut"
+    },
+    "Gxr`ns": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 11613,
+      "candidates": {},
+      "pair_output_sha256": "1ed4bb18a550400c697f1b6b37660e14ae917a78bcce25ad916c9d80c3458f2f",
+      "search_mode": "four-cut"
+    },
+    "Gxr`nk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 453,
+      "candidates": {},
+      "pair_output_sha256": "53b5ae85511b5aeecd7553bbd8854e07e92efca97c1ab92b127469dccadf8378",
+      "search_mode": "four-cut"
+    },
+    "Gxr`m{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 25316,
+      "candidates": {},
+      "pair_output_sha256": "5b3f3a3d17f23d69936b5d54a55186d7f3b3b06a38f4343247fdbd5c35658e0f",
+      "search_mode": "four-cut"
+    },
+    "Gxr`l{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 11722,
+      "candidates": {},
+      "pair_output_sha256": "03cee6d2dd8c29844f76fcb3584c655df075a84a724a367aff297cb1a0832675",
+      "search_mode": "four-cut"
+    },
+    "GnwpVk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 29312,
+      "candidates": {},
+      "pair_output_sha256": "927318f298b4aaf6765c9e8206f90cd01a97217207229eb5a7bc5832114210ce",
+      "search_mode": "four-cut"
+    },
+    "GnwpU{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 35780,
+      "candidates": {},
+      "pair_output_sha256": "9dfa725f6188c2a098e845a9066708ddda735ab3aed70d5f8445a29f521a08cc",
+      "search_mode": "four-cut"
+    },
+    "GnwpT{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 28763,
+      "candidates": {},
+      "pair_output_sha256": "435edc276405c55e216c633e65b8ac0c1620947fa2a417ef62301999b6d79ff8",
+      "search_mode": "four-cut"
+    },
+    "GnwpR{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 16002,
+      "candidates": {},
+      "pair_output_sha256": "3ae9a5b5d769f53a5a018ede43fd6f3aad3584a4e43ae3603c9b4759b135bfa3",
+      "search_mode": "four-cut"
+    },
+    "Gw\\xf[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 10311,
+      "candidates": {},
+      "pair_output_sha256": "0e925cbe8bbb11ba4568d9889a9311ae9ad9399554330abaf7fc09739c4bf1b8",
+      "search_mode": "four-cut"
+    },
+    "Gw\\xe{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 40035,
+      "candidates": {},
+      "pair_output_sha256": "14dd1d21cf133242f9afd6111e3cf35b28596953d5629a43422986471ffd0e63",
+      "search_mode": "four-cut"
+    },
+    "Gw\\xd{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 30890,
+      "candidates": {},
+      "pair_output_sha256": "edce13233d9149851390da1dedb3998427f84510a56c8a634d420fa973913bb7",
+      "search_mode": "four-cut"
+    },
+    "G}{Gnw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 155,
+      "candidates": {},
+      "pair_output_sha256": "9046df699fc861e01298405aa1d3ebc7a6978f1d50550860d0f464b98a6e0842",
+      "search_mode": "four-cut"
+    },
+    "G}{Gnk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 22002,
+      "candidates": {},
+      "pair_output_sha256": "2a5428515044a204b2880083f4d70c02ce0c6843b53cfbb349897b7a970b1894",
+      "search_mode": "four-cut"
+    },
+    "G}{Gn[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 8388,
+      "candidates": {},
+      "pair_output_sha256": "fc6cbba647416fb2cf1d64d2c091385dec7f02f0328aafb9b820fde558aa3356",
+      "search_mode": "four-cut"
+    },
+    "G}{Gl{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 9721,
+      "candidates": {},
+      "pair_output_sha256": "f250664c64b77054aea4d1986ba4aeb9cab00d03f4292845e90c1e97171facf3",
+      "search_mode": "four-cut"
+    },
+    "G~CR^w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 30342,
+      "candidates": {},
+      "pair_output_sha256": "650e0bc2e192fd8cbee3f26f453151f34ba57d408134c1bc618c826d8754fcc7",
+      "search_mode": "four-cut"
+    },
+    "G~CR^[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 35476,
+      "candidates": {},
+      "pair_output_sha256": "71600175f2ba9132e0ba6bf169a45eaf8e51eecca2933e85d37c37a740702d0d",
+      "search_mode": "four-cut"
+    },
+    "Gn}CNk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 1568,
+      "candidates": {},
+      "pair_output_sha256": "3b5b3569741d107f6f9cf515efec0c6094d4cfb5b40e7d516b0525d3e1fbe2f5",
+      "search_mode": "four-cut"
+    },
+    "Gn}CM{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 150,
+      "candidates": {},
+      "pair_output_sha256": "ce034150342e8257a86b6fe302f49388cd67072f844907979f5973038c4faf47",
+      "search_mode": "four-cut"
+    },
+    "Gn}CJ{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 8155,
+      "candidates": {},
+      "pair_output_sha256": "55c389d80efbfac7e78d40ecfe4d2c6ceda1545998c65814d51887c4eaed193b",
+      "search_mode": "four-cut"
+    },
+    "Gl|cfw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 3182,
+      "candidates": {},
+      "pair_output_sha256": "7caf68935204907830eba38d410456074b743d2228d054be4f5f6ab48bfd73eb",
+      "search_mode": "four-cut"
+    },
+    "Gl|cfk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 22316,
+      "candidates": {},
+      "pair_output_sha256": "bce928c6713d88d1af489427a3a7679cea26875e5b47a6dd7728d5ef65fdb035",
+      "search_mode": "four-cut"
+    },
+    "Gl|cf[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 25423,
+      "candidates": {},
+      "pair_output_sha256": "2179f815376500effec49694965d8ed4fb662bea6d6bbf6b1714204cee5a112a",
+      "search_mode": "four-cut"
+    },
+    "GhdY~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 38899,
+      "candidates": {},
+      "pair_output_sha256": "6057ecfbed4bac2eebe976b198bc012096298f8f6d9fcf07935a6490832b7f99",
+      "search_mode": "four-cut"
+    },
+    "GhdY~k": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 45319,
+      "candidates": {},
+      "pair_output_sha256": "00db27336d4488cd51e6c75b62fa9ee96bef818add890f2d7ecda33790bacb8e",
+      "search_mode": "four-cut"
+    },
+    "GhdY}{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 11691,
+      "candidates": {},
+      "pair_output_sha256": "7f2b31cd7d5b25417995d8347a1be50ea456fbe924232ced246b93152a6c33bf",
+      "search_mode": "four-cut"
+    },
+    "GhdY|{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 41533,
+      "candidates": {},
+      "pair_output_sha256": "a45395aa7dd2b56646543ae8b70bc298df7536e87a6149f79d3cb42e3403e077",
+      "search_mode": "four-cut"
+    },
+    "GBY|vw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 46073,
+      "candidates": {},
+      "pair_output_sha256": "b6d02507dc606a4dbcf6e4acecff280b22366e9e22be6f9133d06642f7c0adcf",
+      "search_mode": "four-cut"
+    },
+    "GBY|u{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 34755,
+      "candidates": {},
+      "pair_output_sha256": "9935ba9ddb9f173443f186e34f671998d75dd641abad296e8f9a83544acbc76a",
+      "search_mode": "four-cut"
+    },
+    "GBY|t{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 23205,
+      "candidates": {},
+      "pair_output_sha256": "37d5639d10f30b1bd7bdc5cd783c1298cc4fdb00509e976807fb83e4eaf3d166",
+      "search_mode": "four-cut"
+    },
+    "GhffNw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 7555,
+      "candidates": {},
+      "pair_output_sha256": "4a35e0452da86288b78e26856cbc365f6c80af20e191f44459cb13b51dbf3c53",
+      "search_mode": "four-cut"
+    },
+    "GhffNk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 150,
+      "candidates": {},
+      "pair_output_sha256": "ed0d9bd6f08e5d94de5a26019f06b10de476f2dee3b0939862647510b79b5b1c",
+      "search_mode": "four-cut"
+    },
+    "GhffM{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 6578,
+      "candidates": {},
+      "pair_output_sha256": "838a757f9da62a3753f4f1f8d44e8281fdcbce8f70589d3fc848d4524d6bf38f",
+      "search_mode": "four-cut"
+    },
+    "G`FN~w": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 19449,
+      "candidates": {},
+      "pair_output_sha256": "19cfa87f8567db98022dfbd2b1090c71dea04b79514eb98cabcf07bc01f4e8b8",
+      "search_mode": "four-cut"
+    },
+    "GhfyNs": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 26422,
+      "candidates": {},
+      "pair_output_sha256": "728aa3a4a1307635cc882564b55fc84ca7e7ed8ceb98352d4fafe5a4bcc3919e",
+      "search_mode": "four-cut"
+    },
+    "Gl|G^k": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 29315,
+      "candidates": {},
+      "pair_output_sha256": "1f156cccae8f594fcd2444e93a0c0f2f6306deb87813c03c91a00f15f55144a1",
+      "search_mode": "four-cut"
+    },
+    "GwVyfs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 22884,
+      "candidates": {},
+      "pair_output_sha256": "cbeb7daa1bcd4253e49b2e71da9393248bd35998d7172213f38b4b2b74ab38a8",
+      "search_mode": "four-cut"
+    },
+    "GwVyf[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 6021,
+      "candidates": {},
+      "pair_output_sha256": "9bec11735035ad3956c434fab47f89fff1a151673f6ea3ab71afb3491c7e10ae",
+      "search_mode": "four-cut"
+    },
+    "GwVyd{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 19154,
+      "candidates": {},
+      "pair_output_sha256": "a2e99d0e49309b289714240cf7e75e48d64925be33a313e1c95d06de27c9536c",
+      "search_mode": "four-cut"
+    },
+    "GB`~^w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 16806,
+      "candidates": {},
+      "pair_output_sha256": "869363717634293052e1c5c7aa1e208df7abcd1c194c5be23be3318e89384a0b",
+      "search_mode": "four-cut"
+    },
+    "GB`~^s": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 22286,
+      "candidates": {},
+      "pair_output_sha256": "617485db947aedec90165432147f122d0b7b740efdc75a92c6243c0ff19efc1b",
+      "search_mode": "four-cut"
+    },
+    "GB`~^[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 5306,
+      "candidates": {},
+      "pair_output_sha256": "9d5ff0792935a18ca38fe56d5df2a114ea2d2be40083109b79acc889b8b577f4",
+      "search_mode": "four-cut"
+    },
+    "G@Vnnw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 26727,
+      "candidates": {},
+      "pair_output_sha256": "9fa408dcd58a7dfc58ab97dcb9901c6f537c6dc2497d0d2656b60b052c7fc895",
+      "search_mode": "four-cut"
+    },
+    "G{XrU{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 18238,
+      "candidates": {},
+      "pair_output_sha256": "31970a1cf5860b522deb34aaf5cb0ba9691bc17baed7b9968142c3a1dcf3ee34",
+      "search_mode": "four-cut"
+    },
+    "GllWvk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 24140,
+      "candidates": {},
+      "pair_output_sha256": "1b3e1955d7fa1438c286e9875ab8983232df0961beef954d0751e2ed239f6b25",
+      "search_mode": "four-cut"
+    },
+    "GllWt{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 9227,
+      "candidates": {},
+      "pair_output_sha256": "81d16143bd28176416ff2789b155aea20f5ce8975f4508df3324d8ee82026c9d",
+      "search_mode": "four-cut"
+    },
+    "GyUyNs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 24351,
+      "candidates": {},
+      "pair_output_sha256": "3786fc1bc1811cafddfe11d6381937f635e5480d5d360bb07808581bf3fd4cdf",
+      "search_mode": "four-cut"
+    },
+    "Gl|ENk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 19587,
+      "candidates": {},
+      "pair_output_sha256": "47ceb06a603a6547cb581f66650dc7b3e02203e3df5d99771ffb3d8b140d52bb",
+      "search_mode": "four-cut"
+    },
+    "Gl|EN[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 9745,
+      "candidates": {},
+      "pair_output_sha256": "d321e4512130e7a1e8970a7d5f70f831000cf38bc8f5291b75c25ee4104be08e",
+      "search_mode": "four-cut"
+    },
+    "Gl|EL{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 24870,
+      "candidates": {},
+      "pair_output_sha256": "7760445d95f25b3f2875667d885c8a24e0c4f5c95e9c5cad28ebea10f93f7aeb",
+      "search_mode": "four-cut"
+    },
+    "Gl|EJ{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 19805,
+      "candidates": {},
+      "pair_output_sha256": "cc92269a023e1c6afb930beb41910af1564a6f7067f87e8dc5d0c723c2519350",
+      "search_mode": "four-cut"
+    },
+    "GfxbU{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 36319,
+      "candidates": {},
+      "pair_output_sha256": "1e30fef4901f98725b2a8bb3b787a1c93af8dc9c430ddd37e4073cf5e1614257",
+      "search_mode": "four-cut"
+    },
+    "GfxbT{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 37007,
+      "candidates": {},
+      "pair_output_sha256": "cc8c9c1ef6c1e42c0fc85d7cf199e9d73cf080ca0d69a5202d756323294fecc7",
+      "search_mode": "four-cut"
+    },
+    "GlZZFs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 26122,
+      "candidates": {},
+      "pair_output_sha256": "f6561b0023d8f4744b8cfd1c7961a5a2195951f38746792e21e58ec0452ab13c",
+      "search_mode": "four-cut"
+    },
+    "GlZZF[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 20950,
+      "candidates": {},
+      "pair_output_sha256": "1ef7388dbdda3c48cb2ea4b4192fe6c95e0b115c34854ea43357a711a57d7031",
+      "search_mode": "four-cut"
+    },
+    "GlZZE{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 28262,
+      "candidates": {},
+      "pair_output_sha256": "a39860baab429c15bc93e8e1f0f6377ae0f9766711d5159e45c6d181d8ff4025",
+      "search_mode": "four-cut"
+    },
+    "GlZZD{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 30384,
+      "candidates": {},
+      "pair_output_sha256": "9fe8886f990a7fa3f258a0420dfc78789759fe07f012b3e9ab17cc4a3ba6b15b",
+      "search_mode": "four-cut"
+    },
+    "GlZYVk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 29489,
+      "candidates": {},
+      "pair_output_sha256": "4f3bc2e63315b06db2e323805eb28f7a4aed6bb9a7892c44dbd70412b77f9023",
+      "search_mode": "four-cut"
+    },
+    "GlZYV[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 21002,
+      "candidates": {},
+      "pair_output_sha256": "a09975183f8ef93ea64cc713ab69f1be82d77e340aae36c3b49d22a345fde028",
+      "search_mode": "four-cut"
+    },
+    "GlZYT{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 32002,
+      "candidates": {},
+      "pair_output_sha256": "c5f8088b6fc82f1c3c5389cae4de342fbde441d744177422a095580eacc08df1",
+      "search_mode": "four-cut"
+    },
+    "GlZ]Fs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 23937,
+      "candidates": {},
+      "pair_output_sha256": "d091d3113e83da038abc7e7119a5f5ee70e5eecdab46b67c40e0c568655993b5",
+      "search_mode": "four-cut"
+    },
+    "GlZ]F[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 16135,
+      "candidates": {},
+      "pair_output_sha256": "5634cd59c3affb162b61166170fea07fae3138b153d0d25232b2d6c8ee442bd8",
+      "search_mode": "four-cut"
+    },
+    "GlZ]D{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 27596,
+      "candidates": {},
+      "pair_output_sha256": "05b9683e1748d8acd26a90a7a47f9f882c01b8c0778bd8a65f2acfa7fe8d49b4",
+      "search_mode": "four-cut"
+    },
+    "GlZ]B{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 25035,
+      "candidates": {},
+      "pair_output_sha256": "6303df5391f878c64a34ff87074f395fe280f2a4377bc7e1633a9e4610f9c0f7",
+      "search_mode": "four-cut"
+    },
+    "GllHvk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 34851,
+      "candidates": {},
+      "pair_output_sha256": "535123b38e568de019bf3efa292038e9107f910f47d64e1612d322da06f87fdf",
+      "search_mode": "four-cut"
+    },
+    "GllHt{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 16919,
+      "candidates": {},
+      "pair_output_sha256": "1404ea3e9bf70ac1a4cb8e40fed615fa8a9a3d6932a81aea9fe668eee3ea6399",
+      "search_mode": "four-cut"
+    },
+    "GBj]nw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 13966,
+      "candidates": {},
+      "pair_output_sha256": "dacbaeb8cb6436f6fca855974b7573a50e21359aeb37c9f433c98fd329f2deb1",
+      "search_mode": "four-cut"
+    },
+    "GBj]ns": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 22140,
+      "candidates": {},
+      "pair_output_sha256": "d79af7b0eed9423cf559f6205117af17b195839538e875e0eed61fc00a78b3e4",
+      "search_mode": "four-cut"
+    },
+    "GBj]nk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 7070,
+      "candidates": {},
+      "pair_output_sha256": "1cecdf67d85b0c0939b0ece0da306958bc75106d4a9e61a3116ec0391dc139af",
+      "search_mode": "four-cut"
+    },
+    "GBj]n[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 14957,
+      "candidates": {},
+      "pair_output_sha256": "882243d5d09a826305fa96ad98e1d66fb900383adde0546757210e691cd4fc49",
+      "search_mode": "four-cut"
+    },
+    "GBj]m{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 1630,
+      "candidates": {},
+      "pair_output_sha256": "c42df916fc4c2c16fcd970c3dac1c837bf8cd4f113a024b612252d5a881641a2",
+      "search_mode": "four-cut"
+    },
+    "GBj]l{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 9284,
+      "candidates": {},
+      "pair_output_sha256": "54dd997b1ccb7d28fa965f18153c884394ae6e6d23f28a502c066864fca10570",
+      "search_mode": "four-cut"
+    },
+    "GBj]j{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 8436,
+      "candidates": {},
+      "pair_output_sha256": "b538f3fac1d481749f84475ffd7ce768b9d390371dcf1ff9b46666b3d687f903",
+      "search_mode": "four-cut"
+    },
+    "GKNJ~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 28728,
+      "candidates": {},
+      "pair_output_sha256": "179f260bfd388c15dad0078d445a95e9428c6111dc9d5eea19c754e46528b3cc",
+      "search_mode": "four-cut"
+    },
+    "GKNJ~s": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 22436,
+      "candidates": {},
+      "pair_output_sha256": "baa49f5c5b7f3e8cc1571aa5a74e3748ad75751c450e65aee36837bb335126d4",
+      "search_mode": "four-cut"
+    },
+    "GKNJ~k": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 20386,
+      "candidates": {},
+      "pair_output_sha256": "40b886f78712fd356c3f116124d91268a78d312c7000a4ba4fdd82120ebdea6a",
+      "search_mode": "four-cut"
+    },
+    "GKNJ~[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 15472,
+      "candidates": {},
+      "pair_output_sha256": "e838ab7f57c08b4f5851067d5dc8197f2227f9209f08cd6ec9a66df32f5041a0",
+      "search_mode": "four-cut"
+    },
+    "GKNJ}{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 15617,
+      "candidates": {},
+      "pair_output_sha256": "2f53a5ed793e8d2a75ebb067c456df4cec9c7d423a1f4460a7d25cf8470c1614",
+      "search_mode": "four-cut"
+    },
+    "GKNJ|{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 15062,
+      "candidates": {},
+      "pair_output_sha256": "62bf6e6b6cd3c0e8a0c633d4c68335c40e85746e4a8a7f86f97f7543c9128428",
+      "search_mode": "four-cut"
+    },
+    "GKNJz{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 3732,
+      "candidates": {},
+      "pair_output_sha256": "05ea6adfecdf59e1e10af1cfacf38a976e6fe09dfe8144f9226de45d5e68b620",
+      "search_mode": "four-cut"
+    },
+    "GDXm~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 22379,
+      "candidates": {},
+      "pair_output_sha256": "6ac2368d836e3758576079a21460a853d9824503d1ffb3a36491cd356ddc482f",
+      "search_mode": "four-cut"
+    },
+    "GDXm}{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 8438,
+      "candidates": {},
+      "pair_output_sha256": "d6e438ad5d4f58a963956783cec2200322aef82c08d76126017234341f92d4fd",
+      "search_mode": "four-cut"
+    },
+    "Ghc^vw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 19636,
+      "candidates": {},
+      "pair_output_sha256": "c1cb6456e15ad6f448b98e321add29aa45bcb747e3db1a06dfdcc990da8734f7",
+      "search_mode": "four-cut"
+    },
+    "Ghc^vs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 1809,
+      "candidates": {},
+      "pair_output_sha256": "ccad3c1050a87115c73b425118c75345c43793f73386a4c81515f66f75e1932d",
+      "search_mode": "four-cut"
+    },
+    "Ghc^vk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 14125,
+      "candidates": {},
+      "pair_output_sha256": "d2e68647f0360fd97a0d10b444c60a5b2a34c1b79ff8c80c3aaf2a94fb29c57d",
+      "search_mode": "four-cut"
+    },
+    "Ghc^t{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 8428,
+      "candidates": {},
+      "pair_output_sha256": "4b607bfdbc00ff4b2d4e1082e2e804fac295da5dcbf43eaa9bfe9cf66c14d499",
+      "search_mode": "four-cut"
+    },
+    "GvXqU{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 24904,
+      "candidates": {},
+      "pair_output_sha256": "417d5ce7212049a5dca7bc14147406e68dd415f3d38502c01e8b7aefaaa3cce2",
+      "search_mode": "four-cut"
+    },
+    "GvXqT{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 26760,
+      "candidates": {},
+      "pair_output_sha256": "5f27f0d9b17ac5417cf294c30d3c7c460ff82bcd1dc64695d899d3cc250e06d1",
+      "search_mode": "four-cut"
+    },
+    "GyUyfs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 23100,
+      "candidates": {},
+      "pair_output_sha256": "5cbc9571da19487ac6e3936f8903d72d263d4249ca854adc687acf09c31278fb",
+      "search_mode": "four-cut"
+    },
+    "GyUyd{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 24526,
+      "candidates": {},
+      "pair_output_sha256": "ca99a051c68255e07141a6101def4e582e1bc4ee147d5c6134e3bc2c475dbba2",
+      "search_mode": "four-cut"
+    },
+    "GL~@vs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 1500,
+      "candidates": {},
+      "pair_output_sha256": "e7f5ced6010b8b878823968e4f36fbaf37915e36d03b0b1d7e7a6335eb0cce5c",
+      "search_mode": "four-cut"
+    },
+    "GL~@vk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 23609,
+      "candidates": {},
+      "pair_output_sha256": "c44a5123e0af047ec8b47c8673f2ae4d0b1b21ec05c6283a288c84369ff0a94b",
+      "search_mode": "four-cut"
+    },
+    "GL~@v[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 14302,
+      "candidates": {},
+      "pair_output_sha256": "8dd638b31583b23f884f8ecd29f67b4a6223292b0344f85918e1a9355733da53",
+      "search_mode": "four-cut"
+    },
+    "GFj]fk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 15677,
+      "candidates": {},
+      "pair_output_sha256": "b6ea574b8f6f69bc4da192066a7757694c551cd5569a1e5025af212c1b481475",
+      "search_mode": "four-cut"
+    },
+    "GFj]f[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 29853,
+      "candidates": {},
+      "pair_output_sha256": "959a047c147556586eb398f0f1210dfabcc71544d73dc5477ab0b35901e092fd",
+      "search_mode": "four-cut"
+    },
+    "GC^b~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 34943,
+      "candidates": {},
+      "pair_output_sha256": "416c39ae3e512837aa150f3a2b90a8c37234defb86915801c6f49e277296c6f6",
+      "search_mode": "four-cut"
+    },
+    "GC^b~s": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 23397,
+      "candidates": {},
+      "pair_output_sha256": "113fa310c96ae016be96bbc7e5cfba2bf9cd9699aa5dc98af576820b93f898f2",
+      "search_mode": "four-cut"
+    },
+    "GC^b~k": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 22314,
+      "candidates": {},
+      "pair_output_sha256": "78679713aeee53249f8dd46a86ca1c81462cd502d2ab6dee615433e77b99464f",
+      "search_mode": "four-cut"
+    },
+    "GC^b~[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 19131,
+      "candidates": {},
+      "pair_output_sha256": "8f99fcf1986d8110f963dcb86047bb7cc889e11d851661e0a7f4ee5c1fee4a46",
+      "search_mode": "four-cut"
+    },
+    "GC^b}{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 17316,
+      "candidates": {},
+      "pair_output_sha256": "ff254d69452417059bf69c6c9e1029bca936b47afbbefdd2dff9bf4a42bcbc31",
+      "search_mode": "four-cut"
+    },
+    "GC^bz{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 5746,
+      "candidates": {},
+      "pair_output_sha256": "23115639c4f88af30389eafe759406399fba81f200ce3b45f854ab704dd48bde",
+      "search_mode": "four-cut"
+    },
+    "GLrFvw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 29374,
+      "candidates": {},
+      "pair_output_sha256": "072e38db7ff993d26594395d5f80028fec10ebc8bde8e4d39d10a2214a42f360",
+      "search_mode": "four-cut"
+    },
+    "GLrFvs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 5248,
+      "candidates": {},
+      "pair_output_sha256": "ab6820474c24e95479bbec287ba30ba7cf76d87428d18684f0672879a7b00240",
+      "search_mode": "four-cut"
+    },
+    "GLrFvk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 17389,
+      "candidates": {},
+      "pair_output_sha256": "a6f6980ebd1fb159360c65830182aad555345f9fa797a8e88c69f893310c85d4",
+      "search_mode": "four-cut"
+    },
+    "GLrFt{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 23861,
+      "candidates": {},
+      "pair_output_sha256": "a025060f90205e38266a47a3697e550ff3e8aa1afb621abf373e5c38d56baf8d",
+      "search_mode": "four-cut"
+    },
+    "GBY^^w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 32917,
+      "candidates": {},
+      "pair_output_sha256": "94f582a6cc2182f39ad76a093bc6c8115b669d91ac4eeb94c44d620d1b09bbc3",
+      "search_mode": "four-cut"
+    },
+    "GBY^^s": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 34100,
+      "candidates": {},
+      "pair_output_sha256": "a4b8c73258bcd08adf8353fe96b71f832e3e628adc2d683eb67a2daa9c081de3",
+      "search_mode": "four-cut"
+    },
+    "GBY^^k": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 29723,
+      "candidates": {},
+      "pair_output_sha256": "e174851ce4688c932796b350f7b153531894a7c32770f8d1804414e5ebd2b01d",
+      "search_mode": "four-cut"
+    },
+    "GBY^^[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 19211,
+      "candidates": {},
+      "pair_output_sha256": "9d4232a00abe7bfca7b04a3a12f1b9f2b3d65735f09ccd789147270c62d4bed0",
+      "search_mode": "four-cut"
+    },
+    "GKYZ~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 16051,
+      "candidates": {},
+      "pair_output_sha256": "1820525ff4a4f46b2373bd8d6374b11ed94035c9deab0b858f2f37394acf9cb4",
+      "search_mode": "four-cut"
+    },
+    "GKYZ~s": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 6962,
+      "candidates": {},
+      "pair_output_sha256": "8a5b5ccbc694215114b4f6c71f481081c7cf42bab40612803ee6ee85e77c3316",
+      "search_mode": "four-cut"
+    },
+    "GKYZ~k": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 7476,
+      "candidates": {},
+      "pair_output_sha256": "5e96fcd230a234043f31aaee29dbbfde966b972066816db91ea77ae0157ec50b",
+      "search_mode": "four-cut"
+    },
+    "GKYZ~[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 918,
+      "candidates": {},
+      "pair_output_sha256": "6121b16e1f94e6b3f1202e576726004fac869404588941eba504b6f18396e785",
+      "search_mode": "four-cut"
+    },
+    "GKYZ}{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 947,
+      "candidates": {},
+      "pair_output_sha256": "fa71f76b3ca11962dd679035bd6d1d449377985bac95365a8065b7bd9abfcf9a",
+      "search_mode": "four-cut"
+    },
+    "GKYZz{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 150,
+      "candidates": {},
+      "pair_output_sha256": "dda9a6fbebc8eebad3b99d90a5491c9d86cbcdf86d8075e7ff9c662b37f4cdc7",
+      "search_mode": "four-cut"
+    },
+    "GC\\v^w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 39919,
+      "candidates": {},
+      "pair_output_sha256": "a50d25c12a6d633394fb59e6cfb393c797b34a95603a091e575cc473c7dbc461",
+      "search_mode": "four-cut"
+    },
+    "GC\\v^[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 23781,
+      "candidates": {},
+      "pair_output_sha256": "2d474c3a844b41d9cd39bda84fc2e4b8b8ece54e58e938a34ca9922e2994a1b7",
+      "search_mode": "four-cut"
+    },
+    "G?^vvw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 27484,
+      "candidates": {},
+      "pair_output_sha256": "299f01f05a253638f577c2310fc553ecd08d6fd783408fe2ccff00d986dd6bdb",
+      "search_mode": "four-cut"
+    },
+    "G?^vvs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 27292,
+      "candidates": {},
+      "pair_output_sha256": "ba02263a8840976ff35e8049830848d140f5ac55c6c938d60e3719a976590266",
+      "search_mode": "four-cut"
+    },
+    "Gl]ZFw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 11603,
+      "candidates": {},
+      "pair_output_sha256": "af67bdd1c32500c80df61481b8e00c04ea24ee678322fbf057d8b1efbc7f00b3",
+      "search_mode": "four-cut"
+    },
+    "Gl]ZFs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 26005,
+      "candidates": {},
+      "pair_output_sha256": "43c61526186c619055443f46f6bf0af23bb7c02246ef5408ce535e7c2a7cd52b",
+      "search_mode": "four-cut"
+    },
+    "Gl]ZFk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 27458,
+      "candidates": {},
+      "pair_output_sha256": "a80f9b05dc45d4e9cf9ee764f2fac48785b328bb82788e51e237fcc54e217c97",
+      "search_mode": "four-cut"
+    },
+    "Gl]ZF[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 29582,
+      "candidates": {},
+      "pair_output_sha256": "35bc4e74d7adff905268dfe5ce8093aa85bcf2d705dc6e1744ff34b4f667736e",
+      "search_mode": "four-cut"
+    },
+    "Gl]ZE{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 27549,
+      "candidates": {},
+      "pair_output_sha256": "6d86e52266fb83fa2b9ff1a8dd616986a47ec5e00658b813ab8e51e27bd8eb03",
+      "search_mode": "four-cut"
+    },
+    "Gl]ZD{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 31834,
+      "candidates": {},
+      "pair_output_sha256": "3d5015f21e124a60bff3b9dda5ac571a1b89d95dcaf9f0b0949aaf5b08fd84f5",
+      "search_mode": "four-cut"
+    },
+    "Gl]ZB{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 25422,
+      "candidates": {},
+      "pair_output_sha256": "885e25bef03858e6f65cf8c0403635f9058e7fa4c495546c4da1d7106d7b695c",
+      "search_mode": "four-cut"
+    },
+    "Gl]YNw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 19506,
+      "candidates": {},
+      "pair_output_sha256": "26872970b85281bf1cd08be2207a8452d5e09c4548ad717e57c382b137c95fdc",
+      "search_mode": "four-cut"
+    },
+    "Gl]YNs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 39320,
+      "candidates": {},
+      "pair_output_sha256": "e9a626ade1e348c8fe48a371e8142e52200d47ee617f920b5262cbe24996ea7f",
+      "search_mode": "four-cut"
+    },
+    "Gl]YNk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 31223,
+      "candidates": {},
+      "pair_output_sha256": "2a86f9ecba45e426bdc573873426213034b25972188baeecc3aaca61e6735bd3",
+      "search_mode": "four-cut"
+    },
+    "Gl]YN[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 33746,
+      "candidates": {},
+      "pair_output_sha256": "dd7730843242a508c58b5688b72700c901531823e07e2973c006bd5a23015b98",
+      "search_mode": "four-cut"
+    },
+    "Gl]YM{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 27993,
+      "candidates": {},
+      "pair_output_sha256": "f13261f276dcd07d3a2cf01013bd1922e8d68c6ec4bed4d5131e667ba919ec6c",
+      "search_mode": "four-cut"
+    },
+    "Gl]YL{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 41450,
+      "candidates": {},
+      "pair_output_sha256": "a46f84bf4284e7f1b4205a8d0064af2bf64fa54f1f8c539af6c28f6149e4fadf",
+      "search_mode": "four-cut"
+    },
+    "Gl]YJ{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 31384,
+      "candidates": {},
+      "pair_output_sha256": "ca94862307502f36ccbdcb604da133aa80e5a717c0eeaa86d1e19726019974a8",
+      "search_mode": "four-cut"
+    },
+    "GPT}vw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 26758,
+      "candidates": {},
+      "pair_output_sha256": "d6e87a7abdc15f1cb442e1658042d861f371c8eac3965088fa32e3be5c9c0b58",
+      "search_mode": "four-cut"
+    },
+    "GPT}vs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 25078,
+      "candidates": {},
+      "pair_output_sha256": "caa7fb2b1768145b685503401f15cc2a17b65d2ef699123aa7302756945a8739",
+      "search_mode": "four-cut"
+    },
+    "GPT}vk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 23146,
+      "candidates": {},
+      "pair_output_sha256": "5f264f1b9dca38ece5d6e6bdf3c43f62fe97f4f74a145592cce81fcac68b87c2",
+      "search_mode": "four-cut"
+    },
+    "GPT}v[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 23269,
+      "candidates": {},
+      "pair_output_sha256": "0debf331dcc57797efe0451179ecbc821a7559a3ee5ad19c526667cd131ac225",
+      "search_mode": "four-cut"
+    },
+    "GPT}u{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 18895,
+      "candidates": {},
+      "pair_output_sha256": "047d2a13e735e6f6c8a8713b3964ccad6bb358ff38960d512bec9f5792198884",
+      "search_mode": "four-cut"
+    },
+    "GPT}t{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 20872,
+      "candidates": {},
+      "pair_output_sha256": "bed8bd89dbc802cf5c5de40aa19ef2e585542ff59d5c2509305fbd78dd6132cf",
+      "search_mode": "four-cut"
+    },
+    "GPT}r{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 7972,
+      "candidates": {},
+      "pair_output_sha256": "99c8d5d98d892c6d8882041d921b26d50165dcac2e38b0e19cd9a5d91bfef7d7",
+      "search_mode": "four-cut"
+    },
+    "GB]mnw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 21821,
+      "candidates": {},
+      "pair_output_sha256": "d34a63e99e6dabf54dc1b01d4a8692fd9eb509b93eff07007999918b6cb7755d",
+      "search_mode": "four-cut"
+    },
+    "GB]mnk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 23831,
+      "candidates": {},
+      "pair_output_sha256": "03fd3b7c9580483b29f962cdd8cb2ef7ca3e69f9c87a7cb2a985b98aea1966ae",
+      "search_mode": "four-cut"
+    },
+    "GB]mm{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 19998,
+      "candidates": {},
+      "pair_output_sha256": "d6104de36a5d6509556151e523449999f67b0158ce3f565d2b2f2f32d06db9ab",
+      "search_mode": "four-cut"
+    },
+    "GB]mj{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 8332,
+      "candidates": {},
+      "pair_output_sha256": "9669ca9445c3f7f0a250f9a3f744a517c54ebaa6f0405f74618ae79a2891fa17",
+      "search_mode": "four-cut"
+    },
+    "Gl]o^w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 18005,
+      "candidates": {},
+      "pair_output_sha256": "8cf3e49d21b4ef245ca310ccd7eb08b9299a9b35ca1cdccd88c9342eac16c22e",
+      "search_mode": "four-cut"
+    },
+    "Gl]o^s": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 35465,
+      "candidates": {},
+      "pair_output_sha256": "277c76fece6f463f23e92bcf429419404b9cb8648a4fdbc419c7649ab9aa882d",
+      "search_mode": "four-cut"
+    },
+    "Gl]o^[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 27719,
+      "candidates": {},
+      "pair_output_sha256": "c74ce131cb0f8efb1d39c9a57db234be64ad19a8db09293e7f791a4753de1423",
+      "search_mode": "four-cut"
+    },
+    "Gl]o\\{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 29723,
+      "candidates": {},
+      "pair_output_sha256": "d38694fdc5adeba5aa71ba33750e17441760dc33955268371b538b574efa3328",
+      "search_mode": "four-cut"
+    },
+    "GXT[~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 33468,
+      "candidates": {},
+      "pair_output_sha256": "d2c86aa6f57f7076ce5f2ab3e1849f8db7c67e39f26e8cdd181712d3b8e7f74f",
+      "search_mode": "four-cut"
+    },
+    "GXT[~s": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 32206,
+      "candidates": {},
+      "pair_output_sha256": "5de0d78d364e36bcb4b9deafc31cb6b85be0e0478b8febfcfddc5f9824de2e4c",
+      "search_mode": "four-cut"
+    },
+    "GXT[~[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 31261,
+      "candidates": {},
+      "pair_output_sha256": "cb4a3af6c7c0b37c5600784b91806e8b27aac72c9f99dd38e814e32a7eb8f0d0",
+      "search_mode": "four-cut"
+    },
+    "GXT[}{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 18796,
+      "candidates": {},
+      "pair_output_sha256": "7b3a85b49485138b49163534d17b84dda8b2e159c5d599f3211316f9d0ea79ed",
+      "search_mode": "four-cut"
+    },
+    "GXT[|{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 22117,
+      "candidates": {},
+      "pair_output_sha256": "0af69e7153ca4fc94963d112a9903c96720143fbed1b7e6520fa9d674055d3a2",
+      "search_mode": "four-cut"
+    },
+    "GXT[z{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 8305,
+      "candidates": {},
+      "pair_output_sha256": "02dbfa52b88041dc7f4f9597c6561cf4b8b8b5fdc714c2d39fb7e013e9e9479b",
+      "search_mode": "four-cut"
+    },
+    "GQ\\s~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 40943,
+      "candidates": {},
+      "pair_output_sha256": "181e9fef9956e4142e95de486efa5504efc61df3129af4855c4f42d1f0ddfecb",
+      "search_mode": "four-cut"
+    },
+    "GQ\\s~s": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 40135,
+      "candidates": {},
+      "pair_output_sha256": "d86ed53d00b780d1243fbf76e80e4e25b7b4493df67b8c045caa368b965cd421",
+      "search_mode": "four-cut"
+    },
+    "GQ\\s~[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 34666,
+      "candidates": {},
+      "pair_output_sha256": "ba9651e01016470aadb67395cdbbcb892bd951412aa2855ee96db8c0edd10149",
+      "search_mode": "four-cut"
+    },
+    "GQ\\s}{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 37963,
+      "candidates": {},
+      "pair_output_sha256": "16fabaebc3beefc48985407d3dcc89845034e8ff376b89bf738277f17100d260",
+      "search_mode": "four-cut"
+    },
+    "GQ\\s|{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 38910,
+      "candidates": {},
+      "pair_output_sha256": "34f64799b52ec208cef52eafd2b1f1bb2ad9f05a5df7e86e27b6bb5275da4ec5",
+      "search_mode": "four-cut"
+    },
+    "GQ\\sz{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 21026,
+      "candidates": {},
+      "pair_output_sha256": "b1d5a06d66665c0da913e63ac8fa71cbe5bb57d2f89408a920cbb27013b3f3bb",
+      "search_mode": "four-cut"
+    },
+    "GQT|vw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 16159,
+      "candidates": {},
+      "pair_output_sha256": "2f7e94855469b376fbfc0a5c5392104f805cb381f116399b4f6bb43f684fd7a1",
+      "search_mode": "four-cut"
+    },
+    "GQT|vs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 18844,
+      "candidates": {},
+      "pair_output_sha256": "33e6ae516317c1ac6631f8318b331cf6f5d09f8aa8a9cc540f1b4005b8a4adb1",
+      "search_mode": "four-cut"
+    },
+    "GQT|vk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 17402,
+      "candidates": {},
+      "pair_output_sha256": "6bfffb784489271799d5b842b83c7ad9dc28b7003d35f9e6db88bf08715469b8",
+      "search_mode": "four-cut"
+    },
+    "GQT|u{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 8828,
+      "candidates": {},
+      "pair_output_sha256": "d36c3246f976424f1c578fc09c38d20fd0d388e1fb647ce29e4e80ceb7d812a0",
+      "search_mode": "four-cut"
+    },
+    "GQT|t{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 10404,
+      "candidates": {},
+      "pair_output_sha256": "1ec1837510a61b41292f2714324f42324bcda765f02189bf45e4754f5e18b206",
+      "search_mode": "four-cut"
+    },
+    "GQT|r{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 977,
+      "candidates": {},
+      "pair_output_sha256": "1e48fa13c7dc6c568be9dee0d07c0e0b20f0c0229c915190a916ad9b3b57ad8e",
+      "search_mode": "four-cut"
+    },
+    "GB]^Nw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 37182,
+      "candidates": {},
+      "pair_output_sha256": "35a740c2ac51c963ff78e598867a734216c74995b7bced4269db43ee554fc20f",
+      "search_mode": "four-cut"
+    },
+    "GB]^Ns": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 34509,
+      "candidates": {},
+      "pair_output_sha256": "14ce7b174ccd6277393c6f70a7567af2a27e1784f7e6ba53622e38c5957ca575",
+      "search_mode": "four-cut"
+    },
+    "GB]^Nk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 37158,
+      "candidates": {},
+      "pair_output_sha256": "f3c111e763f6e32407d9a31a0267f8b6a529a6ce5a7f4d8104cb148e59b3b751",
+      "search_mode": "four-cut"
+    },
+    "GB]^M{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 35068,
+      "candidates": {},
+      "pair_output_sha256": "632d39e16f370d4385e78b0cba5720981afa2098a1c966e9f7a04dc8273d921f",
+      "search_mode": "four-cut"
+    },
+    "GB]^J{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 20441,
+      "candidates": {},
+      "pair_output_sha256": "0d5bc6e2022e053b5452df7d5f7fe36a7082daa9ac15dd6bbbd626c2ed2f6161",
+      "search_mode": "four-cut"
+    },
+    "GHN]vw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 53400,
+      "candidates": {},
+      "pair_output_sha256": "fff0fb4b544ab318a85b67405ba6e20301917b97fe41f495a359338b217870ed",
+      "search_mode": "four-cut"
+    },
+    "GHN]vk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 346197,
+      "candidates": {},
+      "pair_output_sha256": "e2bb6131db04af8d881018e68c0e7c0b0001438b46ec6e2a25de77d3d7fe2b5f",
+      "search_mode": "binary-cuts"
+    },
+    "GHN]u{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 325217,
+      "candidates": {},
+      "pair_output_sha256": "f3d3b6c78236272c9ec49563d1f2f04025263506668074d2be160a706a1d24e8",
+      "search_mode": "binary-cuts"
+    },
+    "GHN]t{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 296269,
+      "candidates": {},
+      "pair_output_sha256": "79dda15cfd6ddd56ac816864f2a676f6aa2483bbacedfb175c777cfee76ac54a",
+      "search_mode": "binary-cuts"
+    },
+    "GHN]r{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 149345,
+      "candidates": {},
+      "pair_output_sha256": "c63134b8a3a1f571c1c77b2441e0e01444909fd4bf7f9ab92378410d05ee3a63",
+      "search_mode": "binary-cuts"
+    },
+    "GDh}vw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 79199,
+      "candidates": {},
+      "pair_output_sha256": "7399efc0da243213092add47e7ea554d9eac157c54d5a7afa89dcdc5b6e00281",
+      "search_mode": "binary-cuts"
+    },
+    "GDh}vk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 51898,
+      "candidates": {},
+      "pair_output_sha256": "c65d9a13acec44f2247f1dabbb892434a28f15c06b1ed3691d4a778efcafeccd",
+      "search_mode": "binary-cuts"
+    },
+    "GDh}u{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 26047,
+      "candidates": {},
+      "pair_output_sha256": "e9e067190d1db69329e650bad53e7e132d066a55ff80408318696c5b5e6c0ae8",
+      "search_mode": "binary-cuts"
+    },
+    "GDh}t{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 17187,
+      "candidates": {},
+      "pair_output_sha256": "3974b27e2cebeb6149d24ac0868897c4312fbe69e3cfda98fdbb607fec232082",
+      "search_mode": "binary-cuts"
+    },
+    "GJY[~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 29913,
+      "candidates": {},
+      "pair_output_sha256": "9239b1a643ef4a059a8e97bce41013eb70d3e3f99f274aaa054c1bd2f479045e",
+      "search_mode": "binary-cuts"
+    },
+    "GJY[~k": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 31034,
+      "candidates": {},
+      "pair_output_sha256": "003382aaa00793955b69067ee0265fa7ec7dd9191cb3b37cc107a79d1855b731",
+      "search_mode": "binary-cuts"
+    },
+    "GJY[}{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 29457,
+      "candidates": {},
+      "pair_output_sha256": "cd459131a22c9e6fd19bc4fcdea9386ccf322ad214edcc4487a08213fa3b1763",
+      "search_mode": "binary-cuts"
+    },
+    "GJY[z{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 13392,
+      "candidates": {},
+      "pair_output_sha256": "0e53b6786e5f610c47b1f7424f2a3415dffdae0f87d5a8fe47dc1de564cbe118",
+      "search_mode": "binary-cuts"
+    },
+    "GpLY~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 15347,
+      "candidates": {},
+      "pair_output_sha256": "d31ac2eaa19ec6e314222f40376ecfcdad99c68c49ab40122b8d4cf5e0aa2ddf",
+      "search_mode": "binary-cuts"
+    },
+    "GpLY}{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 5330,
+      "candidates": {},
+      "pair_output_sha256": "a106cdefd3acb5a2fb7370f6a1fb410f3f7609c682bb05ead560eaac4fd2306f",
+      "search_mode": "binary-cuts"
+    },
+    "GpLYz{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 519,
+      "candidates": {},
+      "pair_output_sha256": "0ff56608785964fe2ee0e1d41abe34f32fdfbc752b193bc33ed3dd271c91a7a9",
+      "search_mode": "binary-cuts"
+    },
+    "GFhuvw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 17391,
+      "candidates": {},
+      "pair_output_sha256": "6f4b9d9fd1bbbdb4c835c460527ce132d26b05109b722ce8c4cb79cf1892caf5",
+      "search_mode": "binary-cuts"
+    },
+    "GFhuvk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 11731,
+      "candidates": {},
+      "pair_output_sha256": "11e0773febb017b098fc8b60b65cb7cd0b70acf933f0289a4be55f43614a14fe",
+      "search_mode": "binary-cuts"
+    },
+    "GFhuv[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 32051,
+      "candidates": {},
+      "pair_output_sha256": "30760c40c335cdbad283a016585684fc19fd6e7ba951562836f444a018dc7003",
+      "search_mode": "binary-cuts"
+    },
+    "GBje~w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 49587,
+      "candidates": {},
+      "pair_output_sha256": "79088e6c2e3bf6bfc8a5c9b4fa5401a8b25d9a2b1ea34c0ea0220c484f9d55a5",
+      "search_mode": "binary-cuts"
+    },
+    "GBje~s": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 48164,
+      "candidates": {},
+      "pair_output_sha256": "d6caf5500a61e7b3d027a519ce6a9040b40cc669fedbc192b198f91b55319d25",
+      "search_mode": "binary-cuts"
+    },
+    "GBje}{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 16349,
+      "candidates": {},
+      "pair_output_sha256": "46f16fe02e6b89e8edd9071fdc5b09a01313581a0af5dc1252fcc2ac3b61aee7",
+      "search_mode": "binary-cuts"
+    },
+    "GF|cns": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 19364,
+      "candidates": {},
+      "pair_output_sha256": "707e8124eb458152367d5042e78414b59528352af379a952a4970c21e3e5a981",
+      "search_mode": "binary-cuts"
+    },
+    "GF|cnk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 51980,
+      "candidates": {},
+      "pair_output_sha256": "fb0d22e288a3e4b945b5e92a201781077d5a6666aa5298c8a39a74f0313a83b8",
+      "search_mode": "binary-cuts"
+    },
+    "GF|cn[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 80455,
+      "candidates": {},
+      "pair_output_sha256": "57be140e7b5255c051b8bc665a71a814b1376080e832677984ffaf4db6347508",
+      "search_mode": "binary-cuts"
+    },
+    "GFxsvk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 54179,
+      "candidates": {},
+      "pair_output_sha256": "bf771709f97a3b9069249700e6ce605c90f5eba0eb41d8640a853d13c270ffef",
+      "search_mode": "binary-cuts"
+    },
+    "GFxsv[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 47602,
+      "candidates": {},
+      "pair_output_sha256": "b0b7a9e6d4c5f6c9eab0f207a15605e442bffe639b0d52f7d1522df33c7df628",
+      "search_mode": "binary-cuts"
+    },
+    "GJa^^w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 16917,
+      "candidates": {},
+      "pair_output_sha256": "223daa0d2d90daf2147b240d9c831cc38fb9d9edfd03ca82c8611a9542d0b7e6",
+      "search_mode": "binary-cuts"
+    },
+    "GJa^^s": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 14699,
+      "candidates": {},
+      "pair_output_sha256": "a69f95580bc3272327d4e579ce4e1ebf2882b04812a8a9ffbb411fb7bfde4c1f",
+      "search_mode": "binary-cuts"
+    },
+    "GJa^^[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 5770,
+      "candidates": {},
+      "pair_output_sha256": "86c0e4f5e4af8fc0a53c0301253d8760e00a5b4e2fe2e1787ef7f823f9588b66",
+      "search_mode": "binary-cuts"
+    },
+    "GFhmvw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 35777,
+      "candidates": {},
+      "pair_output_sha256": "095d6d7e1ae9db7663afd3603f2a688e5c9b4945036940e410003ca8f65cdeda",
+      "search_mode": "binary-cuts"
+    },
+    "GFhmvs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 23769,
+      "candidates": {},
+      "pair_output_sha256": "6d4f363dad562e18cfa44ae37b68dad321934ae11f70f4110e049f51cb0880ec",
+      "search_mode": "binary-cuts"
+    },
+    "GFhmvk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 40492,
+      "candidates": {},
+      "pair_output_sha256": "1d454aed20ad11e289e8c95dcd06f39b5179fa93a4ff3d658c66291a22c7487a",
+      "search_mode": "binary-cuts"
+    },
+    "GFhmv[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 52528,
+      "candidates": {},
+      "pair_output_sha256": "70bdb38b94e9ec6df16dbc4100eb93eac6cd7590d79114e666bcd25af22a3bba",
+      "search_mode": "binary-cuts"
+    },
+    "GFhmu{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 22788,
+      "candidates": {},
+      "pair_output_sha256": "44ce378b72b39ac1308c3d7fd80f681ae5fd37776116bc2e590a92c46936d0c6",
+      "search_mode": "binary-cuts"
+    },
+    "GFhmt{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 24069,
+      "candidates": {},
+      "pair_output_sha256": "edc090c5fbdb962dcd5871faa289c8d1a6c03cfe4338751bfeb283750637dac4",
+      "search_mode": "binary-cuts"
+    },
+    "GFhmr{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 20434,
+      "candidates": {},
+      "pair_output_sha256": "b67aca6e52736529b0ca5210d2607155814d2a1eb489799d16cb20283e2ef6b4",
+      "search_mode": "binary-cuts"
+    },
+    "GL~Cnw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 14244,
+      "candidates": {},
+      "pair_output_sha256": "38c863559d6488bc402fb85046e9ba47cafd75f130d5ad23f2ff17aa9df79ae3",
+      "search_mode": "binary-cuts"
+    },
+    "GL~Cns": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 14923,
+      "candidates": {},
+      "pair_output_sha256": "124068356da847944003846e90a418026fefa5e845d94023a819732d45228a4c",
+      "search_mode": "binary-cuts"
+    },
+    "GL~Cnk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 16407,
+      "candidates": {},
+      "pair_output_sha256": "f1fd639cdaa56a235daddcfd3b31e47804c4a7c1270d7b8f93034e1dee74dd6d",
+      "search_mode": "binary-cuts"
+    },
+    "GL~Cn[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 17301,
+      "candidates": {},
+      "pair_output_sha256": "732c21fbe351b456c40374784a2113d0b63c999dc4ba0595cdfd0f86e9bb6ebd",
+      "search_mode": "binary-cuts"
+    },
+    "GKN^Vw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 50090,
+      "candidates": {},
+      "pair_output_sha256": "e14e897cdca52896a07fdb1afa382c939698ab5d8588b5614a1d00b8913ead17",
+      "search_mode": "binary-cuts"
+    },
+    "GKN^Vk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 36288,
+      "candidates": {},
+      "pair_output_sha256": "fda983eba60e6bc25e0f5196c30d157c484124ff8967c422558a19b36cd95efc",
+      "search_mode": "binary-cuts"
+    },
+    "GKN^V[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 21961,
+      "candidates": {},
+      "pair_output_sha256": "5f2338b6830a13aef3eab8cae6bf3a6e9789fbce460bf944de7d9d8884adc638",
+      "search_mode": "binary-cuts"
+    },
+    "GKN^T{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 22690,
+      "candidates": {},
+      "pair_output_sha256": "3702d2c2e4bb89475fe22696d48bf6ff9a5743166de13b37280b775d5b56c808",
+      "search_mode": "binary-cuts"
+    },
+    "GLUm^w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 81098,
+      "candidates": {},
+      "pair_output_sha256": "a661e99f88ef6bd17514bb248169bd80121901eddaeb1f825cfe14b2031bd6a3",
+      "search_mode": "binary-cuts"
+    },
+    "GLUm^s": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 110944,
+      "candidates": {},
+      "pair_output_sha256": "a28b70edaabd80bf65c0ede2d5a8ddc56782837754c2b5996de11c28d0b1356e",
+      "search_mode": "binary-cuts"
+    },
+    "GLUm^[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 112426,
+      "candidates": {},
+      "pair_output_sha256": "8779f1f2146a64a9c87d2c25b2d938182289b6354fbe489a4b4ed867a4f33f76",
+      "search_mode": "binary-cuts"
+    },
+    "GLUm\\{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 99276,
+      "candidates": {},
+      "pair_output_sha256": "66c259d228444b53e2a359044159e8c021ed00993103bf7587f5b83364e76316",
+      "search_mode": "binary-cuts"
+    },
+    "GLNM^w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 47354,
+      "candidates": {},
+      "pair_output_sha256": "d04efa81e2d71cb0d8d35d55dd389fb56bd9fedbfdac53186d3e33f540e24857",
+      "search_mode": "binary-cuts"
+    },
+    "GLNM^k": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 42470,
+      "candidates": {},
+      "pair_output_sha256": "7bdcb8779313350ee27e0f849f6d4e8e2946be4833eb521219ba13b3c239bf8f",
+      "search_mode": "binary-cuts"
+    },
+    "GLNM^[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 22766,
+      "candidates": {},
+      "pair_output_sha256": "b927ca1154aedc4f09effab778bb93c7da5c78156c0ae11a64ce3d3f17c66cd3",
+      "search_mode": "binary-cuts"
+    },
+    "GLNM\\{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 26010,
+      "candidates": {},
+      "pair_output_sha256": "09adbb38b4c52dc169892de130b43500fc75eaf08b7b9fc99db1d4db7112dee8",
+      "search_mode": "binary-cuts"
+    },
+    "Gfwhnw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 12700,
+      "candidates": {},
+      "pair_output_sha256": "b212f1c9bd11a63a2cb8ef314294392a8cb9f01a9571cfe3c4dac3807db61ff5",
+      "search_mode": "binary-cuts"
+    },
+    "Gfwhnk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 17921,
+      "candidates": {},
+      "pair_output_sha256": "4e75ac9017e25caf4bc4a8e6a8fdb9d0f1d5404b650e10f1e28ff9cac2772281",
+      "search_mode": "binary-cuts"
+    },
+    "Gfwhm{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 16105,
+      "candidates": {},
+      "pair_output_sha256": "c6f2f535c225b3e7455ff8823e77cd80e00427c36c923f925f4a5a163517ea4b",
+      "search_mode": "binary-cuts"
+    },
+    "Gfwhl{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 13923,
+      "candidates": {},
+      "pair_output_sha256": "a4ae3776bef5579d8d095c4bf2daac3bd5fc6055dc59300625aad049389788fb",
+      "search_mode": "binary-cuts"
+    },
+    "Gloxvw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 163247,
+      "candidates": {},
+      "pair_output_sha256": "1286dffb8158de7b6e505dcdf69c2bb779f5947bc6e43c6506a4a1c58b718b74",
+      "search_mode": "binary-cuts"
+    },
+    "Gloxvk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 113376,
+      "candidates": {},
+      "pair_output_sha256": "d4a7f1ee135366a338a25d0a6afabb1e2bd4089585f8d2b45235f7c9de92ac1e",
+      "search_mode": "binary-cuts"
+    },
+    "Gloxv[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 86467,
+      "candidates": {},
+      "pair_output_sha256": "9f671dbb49556185db3a30165c353ba5b601acf7bf14e03a2420eed6262f4626",
+      "search_mode": "binary-cuts"
+    },
+    "Gloxt{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 70735,
+      "candidates": {},
+      "pair_output_sha256": "ea6e4db86e66a55d9fb3e9e734dbff04e7c2dfe160c74dffac784138b317ddb0",
+      "search_mode": "binary-cuts"
+    },
+    "GBfnVw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 202390,
+      "candidates": {},
+      "pair_output_sha256": "807e5147995e014edd23d6e7c0929f7a8d923ea122578ca01638a951f8161920",
+      "search_mode": "binary-cuts"
+    },
+    "GBfnVk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 128011,
+      "candidates": {},
+      "pair_output_sha256": "11efb5b04719200a0a706a54c8384d6cf0409a477f5f297489157ef9a50012b3",
+      "search_mode": "binary-cuts"
+    },
+    "GBfnV[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 265900,
+      "candidates": {},
+      "pair_output_sha256": "d58330847885d5ac70b741033f99fd9dcdc26ccaacd1070bce997c236b1a30af",
+      "search_mode": "binary-cuts"
+    },
+    "GBfnU{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 374596,
+      "candidates": {},
+      "pair_output_sha256": "52e4ecc12ba2f7a18433bac1de945f9835db7f2e17199b93d443bb0dbfdc6396",
+      "search_mode": "binary-cuts"
+    },
+    "GBfnR{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 106963,
+      "candidates": {},
+      "pair_output_sha256": "84ccdfd0282e2bf7d6bbd5b1cb2edb711ddd911e2605d6bed75fc735889b8ca0",
+      "search_mode": "binary-cuts"
+    },
+    "GEl~Fw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 23820,
+      "candidates": {},
+      "pair_output_sha256": "a0bbe9522847723ec46e611257cd12a607961268a3da05e53c2444f060f965e2",
+      "search_mode": "binary-cuts"
+    },
+    "GEl~Fs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 43110,
+      "candidates": {},
+      "pair_output_sha256": "824233ded546d57f5c7c59904a9656f81f3cf5c367317c009d105b6141a69567",
+      "search_mode": "binary-cuts"
+    },
+    "GEl~E{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 23947,
+      "candidates": {},
+      "pair_output_sha256": "21337be4e04fa9bf6701b6b9bf405fc2613893402c9d317bc08afaf180e7c239",
+      "search_mode": "binary-cuts"
+    },
+    "G`urnw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 23333,
+      "candidates": {},
+      "pair_output_sha256": "9115ed6e861b341fea8d36b14fe86283eb3ba6915455e88d9fb72b7fa91f2d8c",
+      "search_mode": "binary-cuts"
+    },
+    "G`urnk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 17215,
+      "candidates": {},
+      "pair_output_sha256": "9a7d6a2d4f1e642e6dc698b91110ea6e94fde4b15577cd52aad0832148968f5a",
+      "search_mode": "binary-cuts"
+    },
+    "G`urm{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 18315,
+      "candidates": {},
+      "pair_output_sha256": "31f02c3847c4a67629609f8397323e82c0795531521e5bac1e168c14834b812e",
+      "search_mode": "binary-cuts"
+    },
+    "GreR^w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 151540,
+      "candidates": {},
+      "pair_output_sha256": "ba8af5688504bf27528f350cef7ae2af4ac4486a31f3f5edd4691d5ee3fdcc05",
+      "search_mode": "binary-cuts"
+    },
+    "GreR^s": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 137503,
+      "candidates": {},
+      "pair_output_sha256": "f32bf30000220c176770bf3b21c80c6436d3140f1cc313e130c57b2c12a561a3",
+      "search_mode": "binary-cuts"
+    },
+    "GhEN~w": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 16058,
+      "candidates": {},
+      "pair_output_sha256": "dcacba872887c340741e9df252048ecbf746a2991155b87c4f552f88c3132204",
+      "search_mode": "binary-cuts"
+    },
+    "GK|kvk": {
+      "cone_removable": 7,
+      "exteriors": 28,
+      "nodes": 7999,
+      "candidates": {},
+      "pair_output_sha256": "1079f1ba9f49890d466778ec159a3ec12750cbdc0c45f34e68b0815dce927175",
+      "search_mode": "binary-cuts"
+    },
+    "Gse|p{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 12401,
+      "candidates": {},
+      "pair_output_sha256": "4a333c96a9b65264362044b710de8e3defd9d29664ccd74feb018051cfddd39d",
+      "search_mode": "binary-cuts"
+    },
+    "G@\\~no": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 297847,
+      "candidates": {},
+      "pair_output_sha256": "dbd9a1f3abb7be88cad159d0121bab185724a8ed1e02b3bae6145e54364807b7",
+      "search_mode": "binary-cuts"
+    },
+    "GBX|~o": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 82183,
+      "candidates": {},
+      "pair_output_sha256": "6fd408544142ea7d74bb96df1ad95cedea83ff5ec1284d9564e2595734e82a13",
+      "search_mode": "binary-cuts"
+    },
+    "GBX|zs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 7359,
+      "candidates": {},
+      "pair_output_sha256": "585572c3b027cfccbde36c02fbb3755e132a744b4a17aa26c517ece5b0d0da45",
+      "search_mode": "binary-cuts"
+    },
+    "Gp~yFc": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 40180,
+      "candidates": {},
+      "pair_output_sha256": "0e2fb9bb35ef438c1dfb98057111676f2b30510451551f7da2d38b4920209fdc",
+      "search_mode": "binary-cuts"
+    },
+    "G~{WNK": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 7652,
+      "candidates": {},
+      "pair_output_sha256": "29ba3d386ff46b8a44c253f9f6e663f50140dd6ed9cd846c41bc571109056afe",
+      "search_mode": "binary-cuts"
+    },
+    "GB^b~o": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 30744,
+      "candidates": {},
+      "pair_output_sha256": "e9d3a09a51c89778033b8ca62164111db9d79a53cbacfbec9f6840bd57ef988a",
+      "search_mode": "binary-cuts"
+    },
+    "GB^b~g": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 91816,
+      "candidates": {},
+      "pair_output_sha256": "fc211d4264b072e2214e6225d37896d29689bd87f2e55ec5739689d5d1c8ebaf",
+      "search_mode": "binary-cuts"
+    },
+    "GB^bzw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 7221,
+      "candidates": {},
+      "pair_output_sha256": "e60d83b8a17e4c96acd57a521d0396d6dc9f7391baaf3571b23a96edaf28b6fd",
+      "search_mode": "binary-cuts"
+    },
+    "GBX~vo": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 394555,
+      "candidates": {},
+      "pair_output_sha256": "107c2a59cc2c2e763009b1c493167388cc653009685edfbad2ac0a84a59dbd82",
+      "search_mode": "binary-cuts"
+    },
+    "GBh|~o": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 34186,
+      "candidates": {},
+      "pair_output_sha256": "fd453f01ed358e628ddf713588803d3ebf27e2903266a0cc6e7e956083c44b1c",
+      "search_mode": "binary-cuts"
+    },
+    "G@]~no": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 484230,
+      "candidates": {},
+      "pair_output_sha256": "e015a56616dee93d02d4fa51cb9eb77a1e311bec2c81452eed1e3b5b508546c4",
+      "search_mode": "binary-cuts"
+    },
+    "GBY|~o": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 166069,
+      "candidates": {},
+      "pair_output_sha256": "47670094a33c71d756dc56c06c96a6e0dae3c0c8b9998efb12c8bf38aa8c9113",
+      "search_mode": "binary-cuts"
+    },
+    "G~{O^K": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 19857,
+      "candidates": {},
+      "pair_output_sha256": "dacc07e86a04268486b2cf5093ee997b0a07b0e6405fd19c962728ca458f3df2",
+      "search_mode": "binary-cuts"
+    },
+    "G@N~vo": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 477523,
+      "candidates": {},
+      "pair_output_sha256": "dae67c6737065377a0b75f3a15b20f01640d9f3c4070c42ec039dccd7db19284",
+      "search_mode": "binary-cuts"
+    },
+    "GPT}~o": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 93671,
+      "candidates": {},
+      "pair_output_sha256": "bc2e722a8390d037fc9e987b36835913db595f9ae3cf2550b7ec122ea319a569",
+      "search_mode": "binary-cuts"
+    },
+    "GNlje[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 57320,
+      "candidates": {},
+      "pair_output_sha256": "35b2c88faa51dec225a59c0fa70603b6937dd50a08380ad9f005b617daf32568",
+      "search_mode": "binary-cuts"
+    },
+    "G@t~no": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 424425,
+      "candidates": {},
+      "pair_output_sha256": "89cb46767a2240b53a42188a0f50a6eae773cc650bcebeac2d68ace51cdfed5f",
+      "search_mode": "binary-cuts"
+    },
+    "GtviJs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 67607,
+      "candidates": {},
+      "pair_output_sha256": "f6618ee370c67eb9045cbc3c9d028569ab7b59b4e3ce233ac67826162b983baf",
+      "search_mode": "binary-cuts"
+    },
+    "G~eqR[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 82026,
+      "candidates": {},
+      "pair_output_sha256": "0184b862e61f19c6863d4dba1f098b13ae7e99171e1e9842b8c97fdd723752cb",
+      "search_mode": "binary-cuts"
+    },
+    "G|VhMs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 139197,
+      "candidates": {},
+      "pair_output_sha256": "6b1bc496b47be44d5b8bf64980541921cce2fd3e7218183af79bf6f6f22008a0",
+      "search_mode": "binary-cuts"
+    },
+    "GFvH~K": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 99200,
+      "candidates": {},
+      "pair_output_sha256": "117c2b1ebe562996ee3eabe5b307eef8c34dc99490ae72c7fa07ae853f7ae54b",
+      "search_mode": "binary-cuts"
+    },
+    "GQT|~o": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 19536,
+      "candidates": {},
+      "pair_output_sha256": "82b72081f4f60b6ef2e009e23ed4b5f1e62c1ae25b8178d1ef14769c53de4b92",
+      "search_mode": "binary-cuts"
+    },
+    "Gp~o^c": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 1140398,
+      "candidates": {},
+      "pair_output_sha256": "10152602dac6383ae4fe4deaf3baba456576c98ebfe43ab63606057188957989",
+      "search_mode": "binary-cuts"
+    },
+    "Gyu{Rk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 115863,
+      "candidates": {},
+      "pair_output_sha256": "19738d210ceb20f97cfd7c669c7d0e838eeec52b323c2f10684f5d555ad6a5dc",
+      "search_mode": "binary-cuts"
+    },
+    "GfzM`{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 60532,
+      "candidates": {},
+      "pair_output_sha256": "e27da1c80fe04bc458e73500d4cab8c3264fadbf92f4b8118a7d7d8fff384366",
+      "search_mode": "binary-cuts"
+    },
+    "GHN]~o": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 455670,
+      "candidates": {},
+      "pair_output_sha256": "19bd443516c5812492273e518b32a4e22cafe02c7709c8cf7be1f6d994366e5c",
+      "search_mode": "binary-cuts"
+    },
+    "GyVwts": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 22833,
+      "candidates": {},
+      "pair_output_sha256": "2f9337c8f5d02bcc1c45917fc265315d3a35a758fdc50da513a90940fb3a71d4",
+      "search_mode": "binary-cuts"
+    },
+    "G}thdk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 79346,
+      "candidates": {},
+      "pair_output_sha256": "5e4b636d49b1c29ceeeb2f574c7b82d85dc9f6b79266e75bc0445b2f92563ec4",
+      "search_mode": "binary-cuts"
+    },
+    "G}thd[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 95544,
+      "candidates": {},
+      "pair_output_sha256": "916baf442f55967e0f676eaeb4c891bdf803c24fe383afe7652dda6ca08cefe9",
+      "search_mode": "binary-cuts"
+    },
+    "G}thc{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 104888,
+      "candidates": {},
+      "pair_output_sha256": "d122c65c2e3ca234aba85bc3a79a64e4d18567603e2f8184be009611f3914a50",
+      "search_mode": "binary-cuts"
+    },
+    "G|bJZw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 111335,
+      "candidates": {},
+      "pair_output_sha256": "50280ea45e5a9c4644f35900acfe2d39a3df99f4f5c0b5d3f42d5c0be0daeab6",
+      "search_mode": "binary-cuts"
+    },
+    "G@^vvo": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 1054725,
+      "candidates": {},
+      "pair_output_sha256": "718c9f65b2df6675c46fea1fdf35a2e078e31d310207160e3e7f1571da91fe89",
+      "search_mode": "binary-cuts"
+    },
+    "GBY~vo": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 324650,
+      "candidates": {},
+      "pair_output_sha256": "4e5db42d08e74691be8d57729dd5d50f377e5d8408516def3c5d5c2e6bfc7358",
+      "search_mode": "binary-cuts"
+    },
+    "G~yOZs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 16043,
+      "candidates": {},
+      "pair_output_sha256": "e16a70d50c837e0ffbf1756e05987ea3e5102ba94d29ef390a4bf77ff233b555",
+      "search_mode": "binary-cuts"
+    },
+    "G~yOZk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 24415,
+      "candidates": {},
+      "pair_output_sha256": "56654be3f49f5b719bf273921fe71a263aabb4c15a628f43e37e296e222dd00b",
+      "search_mode": "binary-cuts"
+    },
+    "G~yOZ[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 21788,
+      "candidates": {},
+      "pair_output_sha256": "4a13cffb4f6f665cb1d37631c1c41d9f407487cb52fcdc2b8b02977d5215897e",
+      "search_mode": "binary-cuts"
+    },
+    "G~yOY{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 21635,
+      "candidates": {},
+      "pair_output_sha256": "354ee5862fdbe52985c82389703c1e06cc8acb3c33b1cd1ba928f8533431d9ee",
+      "search_mode": "binary-cuts"
+    },
+    "GI]t~o": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 111131,
+      "candidates": {},
+      "pair_output_sha256": "cce20d45ed26e6d7b6fa0f5849ea72a56f44a4a633660a4a7fdcdf01f51c73ca",
+      "search_mode": "binary-cuts"
+    },
+    "GI]t~g": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 79428,
+      "candidates": {},
+      "pair_output_sha256": "e3d3e4ec4c05080cdbf755ca6df13ad51a7529335a05aa2310d28e5741f27441",
+      "search_mode": "binary-cuts"
+    },
+    "GI]t|w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 220576,
+      "candidates": {},
+      "pair_output_sha256": "eb5e52bed67e54c00bb4969b0c7754ed8c3d08c09adbc5cb8373ec8a5ad78ae9",
+      "search_mode": "binary-cuts"
+    },
+    "G^nKJs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 133151,
+      "candidates": {},
+      "pair_output_sha256": "2a7a988945fd4b6210494f6659e5502abfe53d4c19fd84ed9b496c51f684d063",
+      "search_mode": "binary-cuts"
+    },
+    "Gtvhbs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 25790,
+      "candidates": {},
+      "pair_output_sha256": "277d25b157c71be5c78874acbfb7b9a8aa6077b15bb223e25e493857160b5adf",
+      "search_mode": "binary-cuts"
+    },
+    "Gtvh`{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 27293,
+      "candidates": {},
+      "pair_output_sha256": "69984a2242368486d324a6f36457b12545849b6885a1a11775e13c943f96bd52",
+      "search_mode": "binary-cuts"
+    },
+    "Gljwvc": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 157806,
+      "candidates": {},
+      "pair_output_sha256": "048cd904b7eb79ecb88e0e62dca5d889d18a0620265ccaf8aec726bd9026abe9",
+      "search_mode": "binary-cuts"
+    },
+    "G`\\t|w": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 630107,
+      "candidates": {},
+      "pair_output_sha256": "93b784ced27edf19a216a3ee7169b1745d7ae55651a78f65cf8d208c327bbfe2",
+      "search_mode": "binary-cuts"
+    },
+    "G`L~vo": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 85227,
+      "candidates": {},
+      "pair_output_sha256": "840375aa0f45d0cd063961d75a5e35b35435fd4eaec793c300f95a4dcd8b68ec",
+      "search_mode": "binary-cuts"
+    },
+    "Ghe|rk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 96608,
+      "candidates": {},
+      "pair_output_sha256": "f58fd57234f7d8e9c84cdbef254395812cb700c73d97439f36ad43ef044de547",
+      "search_mode": "binary-cuts"
+    },
+    "Ghe|q{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 660626,
+      "candidates": {},
+      "pair_output_sha256": "84e903a6dbb932eeec6c4410374ccbb91e89d4867110720a00483da027ac2244",
+      "search_mode": "binary-cuts"
+    },
+    "Gxc{y{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 28090,
+      "candidates": {},
+      "pair_output_sha256": "38cffb1f73f1590a5939cb323884b712622f55bb27ac1990832380dfa8339fe1",
+      "search_mode": "binary-cuts"
+    },
+    "Gls{vK": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 50545,
+      "candidates": {},
+      "pair_output_sha256": "c2bba1824f10dc995abeb0af087a29d0c762e00f010de330e6347d76a290b9b6",
+      "search_mode": "binary-cuts"
+    },
+    "Gh`}~o": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 43331,
+      "candidates": {},
+      "pair_output_sha256": "e255ec5596ed55ad7740b46861f684f60ec87d016bb8a74426e4f0683081d6b3",
+      "search_mode": "binary-cuts"
+    },
+    "G@vnno": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 70049,
+      "candidates": {},
+      "pair_output_sha256": "81fddff78333f3392b2dada2f7ea9b55de1cf8ef6e46c49f43993e42d4038c9d",
+      "search_mode": "binary-cuts"
+    },
+    "GBfn^o": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 79019,
+      "candidates": {},
+      "pair_output_sha256": "a95e36f4786fd85ac5fb3d180330be316c2cfe79d916688b0bf10b6e56d0e5ee",
+      "search_mode": "binary-cuts"
+    },
+    "GxNg}s": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 31395,
+      "candidates": {},
+      "pair_output_sha256": "9c7e6737c9de67b3b38d017e0c61753c35de6ad765897ad2be2011f8584d1d28",
+      "search_mode": "binary-cuts"
+    },
+    "GgF~vo": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 109781,
+      "candidates": {},
+      "pair_output_sha256": "dd2fa83c490eb11bd57a3eb12527bd2429e7bcb1e67e5e0008fb0e6adb7744fc",
+      "search_mode": "binary-cuts"
+    },
+    "GreVZw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 76413,
+      "candidates": {},
+      "pair_output_sha256": "10b5ef0787a6d73c961ddf19573e012cb3a588590773202482585e300d25089c",
+      "search_mode": "binary-cuts"
+    },
+    "GHf^vo": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 119019,
+      "candidates": {},
+      "pair_output_sha256": "00451d8b082ed062be60caf5a80fc41bf5cc8e2625347bf3dc296fb3d17250ca",
+      "search_mode": "binary-cuts"
+    },
+    "G^TmTk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 73364,
+      "candidates": {},
+      "pair_output_sha256": "732fb7c9be7ceb2ad5a11359e1d43da78cdfe0ace17a39e0090d43d1d26a2c31",
+      "search_mode": "binary-cuts"
+    },
+    "G^TmT[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 49590,
+      "candidates": {},
+      "pair_output_sha256": "471d1750157997f30684c675a90cbc1d749cb4c66c34ebd71d46d2c9662ab827",
+      "search_mode": "binary-cuts"
+    },
+    "G^TmS{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 58862,
+      "candidates": {},
+      "pair_output_sha256": "9b40f3b4ca04fb2d1420cf30716123bb73aa0992988aac9eb6fc3045a3e0bcd5",
+      "search_mode": "binary-cuts"
+    },
+    "GltjLs": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 33206,
+      "candidates": {},
+      "pair_output_sha256": "f7334c1877ce62d12c56c7b06ba3c31f93bffef10d4e245dc02dff1925a9f53e",
+      "search_mode": "binary-cuts"
+    },
+    "GltjLk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 39782,
+      "candidates": {},
+      "pair_output_sha256": "3da6e25e172ee45ef79f425a69eb2a49d01f53121c59aefd5c505a87e93e5c7b",
+      "search_mode": "binary-cuts"
+    },
+    "GltjK{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 47388,
+      "candidates": {},
+      "pair_output_sha256": "c7c0d527d15ff0e79ef69cb0dc18c7cf97f5224fd3dfd8d2a88efb932ceb8a5c",
+      "search_mode": "binary-cuts"
+    },
+    "G@vvvo": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 396427,
+      "candidates": {},
+      "pair_output_sha256": "b625175d6539b8af902430745a9fe53ddb600b1340b1f6169e350110d236bb21",
+      "search_mode": "binary-cuts"
+    },
+    "GFh}vK": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 58955,
+      "candidates": {},
+      "pair_output_sha256": "2af59b2d6e63d2e929c1dbc2ecdbbdb14833f64f3225cefe0fb469af658de6d1",
+      "search_mode": "binary-cuts"
+    },
+    "GHvT~o": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 117032,
+      "candidates": {},
+      "pair_output_sha256": "039519668f0518a93b47a64d89315e05cebfb025b4cb08a838937da1d8188fa1",
+      "search_mode": "binary-cuts"
+    },
+    "GBne~o": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 100001,
+      "candidates": {},
+      "pair_output_sha256": "4cf2df82a47dd630b5692152f7453d66f30001e7a9e9025fbd94d9dfe2b25ebe",
+      "search_mode": "binary-cuts"
+    },
+    "GhNvUw": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 33636,
+      "candidates": {},
+      "pair_output_sha256": "9f250860cd0cdfa6f81762019fd62a9cb47aa5dca29ce4635bf1ad15e0128d60",
+      "search_mode": "binary-cuts"
+    },
+    "GhNvS{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 24198,
+      "candidates": {},
+      "pair_output_sha256": "4494707db3f92707c0186dbe445e88a043c4614bfe76a8940e814548bb514ecb",
+      "search_mode": "binary-cuts"
+    },
+    "GYU\\~o": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 37686,
+      "candidates": {},
+      "pair_output_sha256": "838191f1a0b5b4d764b9abd66a86f2c59adfae39197ba2c1a3650ce940bc849f",
+      "search_mode": "binary-cuts"
+    },
+    "Gfw}fK": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 74709,
+      "candidates": {},
+      "pair_output_sha256": "71906bcf8f722e7a63975aed81d60ad7f79e914f4a59164253a7a7ef4afbfd50",
+      "search_mode": "binary-cuts"
+    },
+    "G\\VMtk": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 102001,
+      "candidates": {},
+      "pair_output_sha256": "1f03e08c2c6163fc98a34c00055540d4256760ffa8789451e1fda667effe82a5",
+      "search_mode": "binary-cuts"
+    },
+    "G\\VMp{": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 225727,
+      "candidates": {},
+      "pair_output_sha256": "0a03b18717ec72fa54c6a0fb877ff0bc60627853226471e37f2985ebab6dc3d0",
+      "search_mode": "binary-cuts"
+    },
+    "GJe~Vg": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 44263,
+      "candidates": {},
+      "pair_output_sha256": "098836ebcad930a9c403beeba40725a47e2a626ada93ea64e732d392878e4fef",
+      "search_mode": "binary-cuts"
+    },
+    "Glox}[": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 46992,
+      "candidates": {},
+      "pair_output_sha256": "209ccbc5185f1296b58870c0ded3c2141ffe85af047e4bf3543977919ac0d14c",
+      "search_mode": "binary-cuts"
+    },
+    "Gb]lnW": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 16569,
+      "candidates": {},
+      "pair_output_sha256": "f7aad95c8dd365560eae15d4ee69f829feee7c2eb32dc75e06de4169d9c4cc48",
+      "search_mode": "binary-cuts"
+    },
+    "GzeR^W": {
+      "cone_removable": 6,
+      "exteriors": 138,
+      "nodes": 812528,
+      "candidates": {},
+      "pair_output_sha256": "e9a3ae4d642f2f48c0396b146526bed3500cfc339018351393c82f5d28f0b31d",
+      "search_mode": "binary-cuts"
+    }
+  }
+}

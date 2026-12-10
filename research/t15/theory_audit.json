@@ -1,0 +1,77 @@
+{
+  "dissociation": {
+    "atlas_graphs": 1253,
+    "extremal_sets": 2504,
+    "mu_minus_bound": {
+      "0": 572,
+      "1": 607,
+      "2": 68,
+      "3": 6
+    }
+  },
+  "extension_controls": {
+    "K4": {
+      "order": 4,
+      "high": 4,
+      "mu": 2,
+      "delta": 0,
+      "distinct_at_least_two": 1,
+      "extension_prefixes": 21,
+      "induced_seeds": 15,
+      "matching_exteriors": 11
+    },
+    "diamond": {
+      "order": 4,
+      "high": 2,
+      "mu": 2,
+      "delta": 2,
+      "distinct_at_least_two": 1,
+      "extension_prefixes": 23,
+      "induced_seeds": 15,
+      "matching_exteriors": 11,
+      "positive_endpoint_deficit": 1
+    },
+    "two_ears_sharing_one_endpoint": {
+      "order": 5,
+      "high": 3,
+      "mu": 2,
+      "delta": 1,
+      "distinct_at_least_two": 2,
+      "extension_prefixes": 45,
+      "induced_seeds": 31,
+      "matching_exteriors": 18,
+      "positive_endpoint_deficit": 3
+    },
+    "pendant_triangle": {
+      "order": 7,
+      "high": 5,
+      "mu": 3,
+      "delta": 1,
+      "distinct_at_least_two": 2,
+      "extension_prefixes": 189,
+      "induced_seeds": 127,
+      "matching_exteriors": 51,
+      "positive_endpoint_deficit": 25
+    },
+    "threshold14": {
+      "order": 13,
+      "high": 12,
+      "mu": 7,
+      "delta": 2,
+      "distinct_at_least_two": 12,
+      "extension_prefixes": 3613,
+      "induced_seeds": 8191,
+      "matching_exteriors": 544
+    },
+    "sharp": {
+      "order": 14,
+      "high": 13,
+      "mu": 8,
+      "delta": 3,
+      "distinct_at_least_two": 13,
+      "extension_prefixes": 6209,
+      "induced_seeds": 16383,
+      "matching_exteriors": 715
+    }
+  }
+}

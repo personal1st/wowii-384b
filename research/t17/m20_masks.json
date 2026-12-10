@@ -1,0 +1,656 @@
+{
+  "G~~ID{": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 28,
+    "search_prefixes": 740,
+    "exteriors_with_candidate": 0
+  },
+  "GB\\|~s": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 752,
+    "exteriors_with_candidate": 0
+  },
+  "Gsmtz{": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 28,
+    "search_prefixes": 2858,
+    "exteriors_with_candidate": 0
+  },
+  "GB\\~^w": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 4581,
+    "exteriors_with_candidate": 0
+  },
+  "GB\\~^s": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 5316,
+    "exteriors_with_candidate": 0
+  },
+  "GB\\~^[": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 901,
+    "exteriors_with_candidate": 0
+  },
+  "GK\\z~w": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 404,
+    "exteriors_with_candidate": 0
+  },
+  "G~~BD{": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 28,
+    "search_prefixes": 7286,
+    "exteriors_with_candidate": 0
+  },
+  "G~{sVk": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 3432,
+    "exteriors_with_candidate": 0
+  },
+  "Gse~Z{": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 28,
+    "search_prefixes": 14097,
+    "exteriors_with_candidate": 0
+  },
+  "Gsq|z{": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 28,
+    "search_prefixes": 9893,
+    "exteriors_with_candidate": 0
+  },
+  "Gyv{Vs": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 18867,
+    "exteriors_with_candidate": 0
+  },
+  "Gyv{Vk": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 14664,
+    "exteriors_with_candidate": 0
+  },
+  "GyvzD{": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 28,
+    "search_prefixes": 8754,
+    "exteriors_with_candidate": 0
+  },
+  "Gse~r{": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 28,
+    "search_prefixes": 44729,
+    "exteriors_with_candidate": 0
+  },
+  "GFn]v[": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 28,
+    "search_prefixes": 22735,
+    "exteriors_with_candidate": 0
+  },
+  "G~{W^k": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 28,
+    "search_prefixes": 2976,
+    "exteriors_with_candidate": 0
+  },
+  "GztxNs": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 78278,
+    "exteriors_with_candidate": 0
+  },
+  "GztxNk": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 16067,
+    "exteriors_with_candidate": 0
+  },
+  "GztxM{": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 76000,
+    "exteriors_with_candidate": 0
+  },
+  "GztxL{": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 92915,
+    "exteriors_with_candidate": 0
+  },
+  "GD\\~^w": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 62928,
+    "exteriors_with_candidate": 0
+  },
+  "GD\\~^[": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 12945,
+    "exteriors_with_candidate": 0
+  },
+  "GK\\|~w": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 15702,
+    "exteriors_with_candidate": 0
+  },
+  "GK\\|~s": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 18759,
+    "exteriors_with_candidate": 0
+  },
+  "GK\\|~[": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 2684,
+    "exteriors_with_candidate": 0
+  },
+  "GK\\|}{": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 3601,
+    "exteriors_with_candidate": 0
+  },
+  "G@^~vw": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 297592,
+    "exteriors_with_candidate": 0
+  },
+  "G`\\|~w": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 13343,
+    "exteriors_with_candidate": 0
+  },
+  "G`\\|~s": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 16693,
+    "exteriors_with_candidate": 0
+  },
+  "GI]|~w": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 81444,
+    "exteriors_with_candidate": 0
+  },
+  "GI]|~k": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 88261,
+    "exteriors_with_candidate": 0
+  },
+  "G~z_vk": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 9121,
+    "exteriors_with_candidate": 0
+  },
+  "G~z_u{": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 66002,
+    "exteriors_with_candidate": 0
+  },
+  "GlnyNs": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 28,
+    "search_prefixes": 28202,
+    "exteriors_with_candidate": 0
+  },
+  "GJd~^w": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 71985,
+    "exteriors_with_candidate": 0
+  },
+  "GJd~^s": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 95730,
+    "exteriors_with_candidate": 0
+  },
+  "GJd~^[": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 17881,
+    "exteriors_with_candidate": 0
+  },
+  "GBx~nw": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 260339,
+    "exteriors_with_candidate": 0
+  },
+  "GBx~ns": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 299389,
+    "exteriors_with_candidate": 0
+  },
+  "GBx~nk": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 69690,
+    "exteriors_with_candidate": 0
+  },
+  "G~v_^s": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 15198,
+    "exteriors_with_candidate": 0
+  },
+  "G~v_^[": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 16945,
+    "exteriors_with_candidate": 0
+  },
+  "G~v_\\{": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 59709,
+    "exteriors_with_candidate": 0
+  },
+  "G^vmD{": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 960710,
+    "exteriors_with_candidate": 0
+  },
+  "Gsfnj{": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 28,
+    "search_prefixes": 30040,
+    "exteriors_with_candidate": 0
+  },
+  "GreV~w": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 28,
+    "search_prefixes": 66660,
+    "exteriors_with_candidate": 0
+  },
+  "GEyn~w": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 28,
+    "search_prefixes": 18972,
+    "exteriors_with_candidate": 0
+  },
+  "GnzMd{": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 28,
+    "search_prefixes": 18330,
+    "exteriors_with_candidate": 0
+  },
+  "GC|v~w": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 28,
+    "search_prefixes": 133253,
+    "exteriors_with_candidate": 0
+  },
+  "GtrLz{": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 28,
+    "search_prefixes": 8125,
+    "exteriors_with_candidate": 0
+  },
+  "Gbk}~w": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 73508,
+    "exteriors_with_candidate": 0
+  },
+  "Gbk}~s": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 17361,
+    "exteriors_with_candidate": 0
+  },
+  "Gbk}~k": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 73336,
+    "exteriors_with_candidate": 0
+  },
+  "GBn^^w": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 195482,
+    "exteriors_with_candidate": 0
+  },
+  "GBn^^s": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 208729,
+    "exteriors_with_candidate": 0
+  },
+  "GBn^^[": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 60850,
+    "exteriors_with_candidate": 0
+  },
+  "GHn]~w": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 211060,
+    "exteriors_with_candidate": 0
+  },
+  "GHn]~k": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 214849,
+    "exteriors_with_candidate": 0
+  },
+  "GFx{~k": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 706438,
+    "exteriors_with_candidate": 0
+  },
+  "GEyv~w": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 28,
+    "search_prefixes": 117123,
+    "exteriors_with_candidate": 0
+  },
+  "Geg~~w": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 28,
+    "search_prefixes": 16811,
+    "exteriors_with_candidate": 0
+  },
+  "G{e}r{": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 28,
+    "search_prefixes": 14202,
+    "exteriors_with_candidate": 0
+  },
+  "Gtj]r{": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 28,
+    "search_prefixes": 248680,
+    "exteriors_with_candidate": 0
+  },
+  "GFy}ns": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 700996,
+    "exteriors_with_candidate": 0
+  },
+  "GFy}nk": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 193638,
+    "exteriors_with_candidate": 0
+  },
+  "GFy}n[": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 673282,
+    "exteriors_with_candidate": 0
+  },
+  "Gfk}^w": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 71397,
+    "exteriors_with_candidate": 0
+  },
+  "Gfk}^k": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 248772,
+    "exteriors_with_candidate": 0
+  },
+  "Gfk}^[": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 245845,
+    "exteriors_with_candidate": 0
+  },
+  "GLp|~w": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 199856,
+    "exteriors_with_candidate": 0
+  },
+  "GLp|~k": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 52710,
+    "exteriors_with_candidate": 0
+  },
+  "GLp|~[": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 54093,
+    "exteriors_with_candidate": 0
+  },
+  "GIm~nw": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 698586,
+    "exteriors_with_candidate": 0
+  },
+  "GIm~ns": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 650840,
+    "exteriors_with_candidate": 0
+  },
+  "GIm~nk": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 200814,
+    "exteriors_with_candidate": 0
+  },
+  "G`]~nw": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 244145,
+    "exteriors_with_candidate": 0
+  },
+  "G`]~ns": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 264649,
+    "exteriors_with_candidate": 0
+  },
+  "G`]~nk": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 66437,
+    "exteriors_with_candidate": 0
+  },
+  "Gbh|~w": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 202202,
+    "exteriors_with_candidate": 0
+  },
+  "GFy}vk": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 743232,
+    "exteriors_with_candidate": 0
+  },
+  "GbY|~w": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 708220,
+    "exteriors_with_candidate": 0
+  },
+  "GbY||{": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 38883,
+    "exteriors_with_candidate": 0
+  },
+  "GJq|~w": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 241949,
+    "exteriors_with_candidate": 0
+  },
+  "GJq||{": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 12368,
+    "exteriors_with_candidate": 0
+  },
+  "G@~vnw": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 1749961,
+    "exteriors_with_candidate": 0
+  },
+  "G@~vnk": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 518409,
+    "exteriors_with_candidate": 0
+  },
+  "Gfw}vk": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 260061,
+    "exteriors_with_candidate": 0
+  },
+  "GBzvvw": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 1631734,
+    "exteriors_with_candidate": 0
+  },
+  "GBzvvs": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 619449,
+    "exteriors_with_candidate": 0
+  },
+  "GJfnvw": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 674380,
+    "exteriors_with_candidate": 0
+  },
+  "GJfnvs": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 223105,
+    "exteriors_with_candidate": 0
+  },
+  "GJnV^w": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 541040,
+    "exteriors_with_candidate": 0
+  },
+  "GJnV^[": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 177736,
+    "exteriors_with_candidate": 0
+  },
+  "GLvb~w": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 580198,
+    "exteriors_with_candidate": 0
+  },
+  "GLvb~s": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 192236,
+    "exteriors_with_candidate": 0
+  },
+  "GLvb~k": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 190750,
+    "exteriors_with_candidate": 0
+  },
+  "GLvb}{": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 181522,
+    "exteriors_with_candidate": 0
+  },
+  "GLvbz{": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 46481,
+    "exteriors_with_candidate": 0
+  },
+  "GFzb~w": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 2743655,
+    "exteriors_with_candidate": 0
+  },
+  "GFzb~s": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 1204991,
+    "exteriors_with_candidate": 0
+  },
+  "GFzb}{": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 1142305,
+    "exteriors_with_candidate": 0
+  },
+  "GFzbz{": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 418224,
+    "exteriors_with_candidate": 0
+  },
+  "GzM]^w": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 511721,
+    "exteriors_with_candidate": 0
+  },
+  "GFznfw": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 1251356,
+    "exteriors_with_candidate": 0
+  },
+  "GFzne{": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 1152316,
+    "exteriors_with_candidate": 0
+  },
+  "GLvnno": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 1263888,
+    "exteriors_with_candidate": 0
+  },
+  "GF~nfK": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 2466773,
+    "exteriors_with_candidate": 0
+  },
+  "Gf~`~K": {
+    "exterior_classes": 1044,
+    "with_initial_mu_at_most_8": 138,
+    "search_prefixes": 1197209,
+    "exteriors_with_candidate": 0
+  }
+}
