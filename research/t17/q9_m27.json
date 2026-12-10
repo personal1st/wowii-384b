@@ -1,0 +1,6118 @@
+{
+  "labelled_complements": 42143500,
+  "eligible": 342,
+  "pairs": {
+    "matching": 1368,
+    "fixed": 47664,
+    "nonmatching": 4320
+  },
+  "neighbourhoods": {
+    "H^~u^VU": {
+      "sorted_cone_counts": [
+        13,
+        13,
+        16,
+        17,
+        17,
+        17,
+        17,
+        20,
+        20
+      ],
+      "rank": 8,
+      "deletion_mask": 1020
+    },
+    "H^~u^fM": {
+      "sorted_cone_counts": [
+        12,
+        13,
+        16,
+        16,
+        16,
+        17,
+        17,
+        20,
+        20
+      ],
+      "rank": 8,
+      "deletion_mask": 1020
+    },
+    "H^~vUnM": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        16,
+        16,
+        17,
+        17,
+        17,
+        20,
+        20
+      ],
+      "rank": 8,
+      "deletion_mask": 1020
+    },
+    "H^~v]fL": {
+      "sorted_cone_counts": [
+        11,
+        11,
+        16,
+        16,
+        16,
+        16,
+        18,
+        20,
+        20
+      ],
+      "rank": 8,
+      "deletion_mask": 1020
+    },
+    "H^~v]rF": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        17,
+        17,
+        17,
+        17,
+        18,
+        20,
+        20
+      ],
+      "rank": 8,
+      "deletion_mask": 1020
+    },
+    "H^~v]zB": {
+      "sorted_cone_counts": [
+        8,
+        16,
+        16,
+        17,
+        17,
+        18,
+        18,
+        20,
+        20
+      ],
+      "rank": 8,
+      "deletion_mask": 1020
+    },
+    "H^~ve^M": {
+      "sorted_cone_counts": [
+        11,
+        11,
+        15,
+        15,
+        15,
+        17,
+        17,
+        20,
+        20
+      ],
+      "rank": 8,
+      "deletion_mask": 1020
+    },
+    "H^~~eVF": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        16,
+        17,
+        17,
+        18,
+        18,
+        20,
+        20
+      ],
+      "rank": 8,
+      "deletion_mask": 1020
+    },
+    "H^~~e^B": {
+      "sorted_cone_counts": [
+        9,
+        16,
+        16,
+        18,
+        18,
+        18,
+        18,
+        20,
+        20
+      ],
+      "rank": 8,
+      "deletion_mask": 1020
+    },
+    "Hr~~vbp": {
+      "sorted_cone_counts": [
+        13,
+        13,
+        13,
+        13,
+        18,
+        20,
+        20,
+        20,
+        20
+      ],
+      "rank": 8,
+      "deletion_mask": 1014
+    },
+    "Hr~~vjo": {
+      "sorted_cone_counts": [
+        8,
+        13,
+        13,
+        18,
+        18,
+        20,
+        20,
+        20,
+        20
+      ],
+      "rank": 8,
+      "deletion_mask": 1014
+    },
+    "Hr~~~bo": {
+      "sorted_cone_counts": [
+        8,
+        8,
+        19,
+        19,
+        19,
+        20,
+        20,
+        20,
+        20
+      ],
+      "rank": 8,
+      "deletion_mask": 1014
+    },
+    "Hvx~vjk": {
+      "sorted_cone_counts": [
+        13,
+        13,
+        13,
+        16,
+        17,
+        17,
+        20,
+        20,
+        21
+      ],
+      "rank": 8,
+      "deletion_mask": 1017
+    },
+    "Hv|vnZk": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        13,
+        15,
+        17,
+        17,
+        20,
+        20,
+        21
+      ],
+      "rank": 8,
+      "deletion_mask": 1017
+    },
+    "Hv|~nRd": {
+      "sorted_cone_counts": [
+        12,
+        13,
+        13,
+        16,
+        17,
+        18,
+        20,
+        20,
+        21
+      ],
+      "rank": 8,
+      "deletion_mask": 1017
+    },
+    "Hv|~vJd": {
+      "sorted_cone_counts": [
+        13,
+        13,
+        14,
+        16,
+        18,
+        18,
+        20,
+        20,
+        21
+      ],
+      "rank": 8,
+      "deletion_mask": 1017
+    },
+    "Hv~fnX{": {
+      "sorted_cone_counts": [
+        12,
+        13,
+        13,
+        16,
+        17,
+        17,
+        20,
+        20,
+        22
+      ],
+      "rank": 8,
+      "deletion_mask": 1017
+    },
+    "Hv~r~Vc": {
+      "sorted_cone_counts": [
+        9,
+        13,
+        17,
+        17,
+        18,
+        18,
+        20,
+        20,
+        21
+      ],
+      "rank": 8,
+      "deletion_mask": 1017
+    },
+    "Hv~r~Za": {
+      "sorted_cone_counts": [
+        8,
+        13,
+        16,
+        17,
+        17,
+        18,
+        20,
+        20,
+        21
+      ],
+      "rank": 8,
+      "deletion_mask": 1017
+    },
+    "Hv~vVL{": {
+      "sorted_cone_counts": [
+        13,
+        13,
+        13,
+        17,
+        17,
+        18,
+        20,
+        20,
+        22
+      ],
+      "rank": 8,
+      "deletion_mask": 1017
+    },
+    "Hv~vZza": {
+      "sorted_cone_counts": [
+        9,
+        13,
+        17,
+        17,
+        17,
+        18,
+        20,
+        20,
+        22
+      ],
+      "rank": 8,
+      "deletion_mask": 1017
+    },
+    "Hv~vZ~_": {
+      "sorted_cone_counts": [
+        5,
+        18,
+        18,
+        18,
+        18,
+        18,
+        20,
+        20,
+        21
+      ],
+      "rank": 8,
+      "deletion_mask": 1017
+    },
+    "Hv~v^Pt": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        13,
+        17,
+        17,
+        17,
+        20,
+        20,
+        22
+      ],
+      "rank": 8,
+      "deletion_mask": 1017
+    },
+    "Hv~v^dk": {
+      "sorted_cone_counts": [
+        8,
+        13,
+        16,
+        16,
+        17,
+        17,
+        20,
+        20,
+        23
+      ],
+      "rank": 8,
+      "deletion_mask": 1017
+    },
+    "Hv~v^pe": {
+      "sorted_cone_counts": [
+        9,
+        14,
+        17,
+        17,
+        18,
+        18,
+        20,
+        20,
+        23
+      ],
+      "rank": 8,
+      "deletion_mask": 1017
+    },
+    "Hv~vfXm": {
+      "sorted_cone_counts": [
+        11,
+        12,
+        13,
+        16,
+        16,
+        17,
+        20,
+        20,
+        22
+      ],
+      "rank": 8,
+      "deletion_mask": 1017
+    },
+    "Hv~vvHl": {
+      "sorted_cone_counts": [
+        12,
+        13,
+        14,
+        17,
+        17,
+        18,
+        20,
+        20,
+        22
+      ],
+      "rank": 8,
+      "deletion_mask": 1017
+    },
+    "Hv~zvNa": {
+      "sorted_cone_counts": [
+        8,
+        12,
+        15,
+        18,
+        18,
+        18,
+        20,
+        20,
+        21
+      ],
+      "rank": 8,
+      "deletion_mask": 1017
+    },
+    "Hv~z~F`": {
+      "sorted_cone_counts": [
+        9,
+        12,
+        17,
+        19,
+        19,
+        19,
+        20,
+        20,
+        21
+      ],
+      "rank": 8,
+      "deletion_mask": 1017
+    },
+    "Hv~~b^a": {
+      "sorted_cone_counts": [
+        9,
+        12,
+        16,
+        18,
+        18,
+        18,
+        20,
+        20,
+        22
+      ],
+      "rank": 8,
+      "deletion_mask": 1017
+    },
+    "Hv~~fDl": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        13,
+        18,
+        18,
+        18,
+        20,
+        20,
+        22
+      ],
+      "rank": 8,
+      "deletion_mask": 1017
+    },
+    "Hv~~fPf": {
+      "sorted_cone_counts": [
+        11,
+        12,
+        12,
+        17,
+        18,
+        18,
+        20,
+        20,
+        22
+      ],
+      "rank": 8,
+      "deletion_mask": 1017
+    },
+    "Hv~~fTe": {
+      "sorted_cone_counts": [
+        8,
+        13,
+        16,
+        17,
+        18,
+        18,
+        20,
+        20,
+        23
+      ],
+      "rank": 8,
+      "deletion_mask": 1017
+    },
+    "Hv~~rN`": {
+      "sorted_cone_counts": [
+        8,
+        11,
+        17,
+        17,
+        19,
+        19,
+        20,
+        20,
+        22
+      ],
+      "rank": 8,
+      "deletion_mask": 1017
+    },
+    "Hv~~vHb": {
+      "sorted_cone_counts": [
+        8,
+        12,
+        17,
+        18,
+        19,
+        19,
+        20,
+        20,
+        23
+      ],
+      "rank": 8,
+      "deletion_mask": 1017
+    },
+    "Hv~~vL`": {
+      "sorted_cone_counts": [
+        5,
+        16,
+        18,
+        18,
+        19,
+        19,
+        20,
+        20,
+        24
+      ],
+      "rank": 8,
+      "deletion_mask": 1017
+    },
+    "H}N~vrw": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        12,
+        12,
+        14,
+        20,
+        20,
+        21,
+        21
+      ],
+      "rank": 8,
+      "deletion_mask": 1011
+    },
+    "H}l~vjk": {
+      "sorted_cone_counts": [
+        13,
+        13,
+        13,
+        16,
+        16,
+        16,
+        21,
+        21,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H}n~v`x": {
+      "sorted_cone_counts": [
+        12,
+        13,
+        13,
+        13,
+        16,
+        20,
+        20,
+        21,
+        22
+      ],
+      "rank": 8,
+      "deletion_mask": 1011
+    },
+    "H}n~vpw": {
+      "sorted_cone_counts": [
+        8,
+        13,
+        13,
+        13,
+        20,
+        20,
+        20,
+        20,
+        23
+      ],
+      "rank": 8,
+      "deletion_mask": 1005
+    },
+    "H}q|r|}": {
+      "sorted_cone_counts": [
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H}}~jzo": {
+      "sorted_cone_counts": [
+        9,
+        13,
+        13,
+        17,
+        18,
+        20,
+        20,
+        21,
+        22
+      ],
+      "rank": 8,
+      "deletion_mask": 1011
+    },
+    "H}}~nhw": {
+      "sorted_cone_counts": [
+        9,
+        13,
+        13,
+        17,
+        17,
+        20,
+        20,
+        21,
+        23
+      ],
+      "rank": 8,
+      "deletion_mask": 1011
+    },
+    "H}}~vhs": {
+      "sorted_cone_counts": [
+        8,
+        13,
+        14,
+        16,
+        18,
+        20,
+        20,
+        21,
+        23
+      ],
+      "rank": 8,
+      "deletion_mask": 1011
+    },
+    "H}~tzzo": {
+      "sorted_cone_counts": [
+        9,
+        13,
+        13,
+        17,
+        17,
+        20,
+        20,
+        22,
+        22
+      ],
+      "rank": 8,
+      "deletion_mask": 1011
+    },
+    "H}~vdxy": {
+      "sorted_cone_counts": [
+        13,
+        13,
+        13,
+        13,
+        17,
+        20,
+        20,
+        22,
+        22
+      ],
+      "rank": 8,
+      "deletion_mask": 1011
+    },
+    "H}~vlpx": {
+      "sorted_cone_counts": [
+        13,
+        13,
+        14,
+        14,
+        18,
+        20,
+        20,
+        22,
+        22
+      ],
+      "rank": 8,
+      "deletion_mask": 1011
+    },
+    "H}~vtxs": {
+      "sorted_cone_counts": [
+        9,
+        13,
+        14,
+        17,
+        18,
+        20,
+        20,
+        22,
+        23
+      ],
+      "rank": 8,
+      "deletion_mask": 1011
+    },
+    "H}~vvg{": {
+      "sorted_cone_counts": [
+        8,
+        14,
+        14,
+        17,
+        17,
+        20,
+        20,
+        23,
+        23
+      ],
+      "rank": 8,
+      "deletion_mask": 1011
+    },
+    "H}~|rno": {
+      "sorted_cone_counts": [
+        9,
+        12,
+        12,
+        18,
+        18,
+        20,
+        20,
+        22,
+        22
+      ],
+      "rank": 8,
+      "deletion_mask": 1011
+    },
+    "H}~|~`q": {
+      "sorted_cone_counts": [
+        8,
+        9,
+        17,
+        19,
+        19,
+        20,
+        20,
+        21,
+        23
+      ],
+      "rank": 8,
+      "deletion_mask": 1011
+    },
+    "H}~|~do": {
+      "sorted_cone_counts": [
+        5,
+        13,
+        18,
+        19,
+        19,
+        20,
+        20,
+        21,
+        24
+      ],
+      "rank": 8,
+      "deletion_mask": 1011
+    },
+    "H}~~`~o": {
+      "sorted_cone_counts": [
+        9,
+        12,
+        12,
+        18,
+        18,
+        20,
+        20,
+        22,
+        22
+      ],
+      "rank": 8,
+      "deletion_mask": 1011
+    },
+    "H}~~dpr": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        13,
+        14,
+        18,
+        20,
+        20,
+        22,
+        22
+      ],
+      "rank": 8,
+      "deletion_mask": 1011
+    },
+    "H}~~dts": {
+      "sorted_cone_counts": [
+        9,
+        13,
+        13,
+        18,
+        18,
+        20,
+        20,
+        22,
+        23
+      ],
+      "rank": 8,
+      "deletion_mask": 1011
+    },
+    "H}~~dxq": {
+      "sorted_cone_counts": [
+        9,
+        13,
+        14,
+        19,
+        19,
+        20,
+        20,
+        22,
+        23
+      ],
+      "rank": 8,
+      "deletion_mask": 1011
+    },
+    "H}~~f_z": {
+      "sorted_cone_counts": [
+        11,
+        12,
+        12,
+        14,
+        17,
+        20,
+        20,
+        22,
+        22
+      ],
+      "rank": 8,
+      "deletion_mask": 1011
+    },
+    "H}~~fc{": {
+      "sorted_cone_counts": [
+        9,
+        14,
+        14,
+        18,
+        18,
+        20,
+        20,
+        23,
+        23
+      ],
+      "rank": 8,
+      "deletion_mask": 1011
+    },
+    "H}~~thp": {
+      "sorted_cone_counts": [
+        8,
+        12,
+        14,
+        18,
+        19,
+        20,
+        20,
+        22,
+        23
+      ],
+      "rank": 8,
+      "deletion_mask": 1011
+    },
+    "H}~~thq": {
+      "sorted_cone_counts": [
+        9,
+        9,
+        18,
+        18,
+        19,
+        20,
+        20,
+        23,
+        23
+      ],
+      "rank": 8,
+      "deletion_mask": 1011
+    },
+    "H}~~tlo": {
+      "sorted_cone_counts": [
+        5,
+        13,
+        18,
+        18,
+        19,
+        20,
+        20,
+        22,
+        24
+      ],
+      "rank": 8,
+      "deletion_mask": 1011
+    },
+    "H}~~v_t": {
+      "sorted_cone_counts": [
+        8,
+        12,
+        14,
+        17,
+        19,
+        20,
+        20,
+        23,
+        23
+      ],
+      "rank": 8,
+      "deletion_mask": 1011
+    },
+    "H}~~v_u": {
+      "sorted_cone_counts": [
+        8,
+        9,
+        17,
+        17,
+        19,
+        20,
+        20,
+        23,
+        23
+      ],
+      "rank": 8,
+      "deletion_mask": 1011
+    },
+    "H}~~vgq": {
+      "sorted_cone_counts": [
+        5,
+        14,
+        17,
+        19,
+        19,
+        20,
+        20,
+        24,
+        24
+      ],
+      "rank": 8,
+      "deletion_mask": 1011
+    },
+    "H}~~vko": {
+      "sorted_cone_counts": [
+        2,
+        19,
+        19,
+        19,
+        19,
+        20,
+        20,
+        25,
+        25
+      ],
+      "rank": 8,
+      "deletion_mask": 1011
+    },
+    "H}~~|`p": {
+      "sorted_cone_counts": [
+        8,
+        8,
+        20,
+        20,
+        20,
+        20,
+        20,
+        23,
+        23
+      ],
+      "rank": 8,
+      "deletion_mask": 1011
+    },
+    "H}~~~_p": {
+      "sorted_cone_counts": [
+        5,
+        12,
+        20,
+        20,
+        20,
+        20,
+        20,
+        24,
+        24
+      ],
+      "rank": 8,
+      "deletion_mask": 1011
+    },
+    "H~qz~ZY": {
+      "sorted_cone_counts": [
+        13,
+        13,
+        16,
+        16,
+        16,
+        17,
+        17,
+        21,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~qz~rM": {
+      "sorted_cone_counts": [
+        13,
+        13,
+        16,
+        16,
+        16,
+        17,
+        17,
+        21,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~r~tpx": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        13,
+        13,
+        14,
+        21,
+        21,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~s~nZk": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        13,
+        14,
+        16,
+        17,
+        21,
+        21,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 988
+    },
+    "H~unnX{": {
+      "sorted_cone_counts": [
+        12,
+        13,
+        13,
+        15,
+        16,
+        17,
+        21,
+        21,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~uv^X{": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        12,
+        15,
+        15,
+        17,
+        21,
+        21,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~uz~Za": {
+      "sorted_cone_counts": [
+        9,
+        13,
+        16,
+        17,
+        17,
+        18,
+        21,
+        21,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~u~VL{": {
+      "sorted_cone_counts": [
+        13,
+        13,
+        13,
+        16,
+        16,
+        18,
+        21,
+        21,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~u~^Pt": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        13,
+        16,
+        16,
+        17,
+        21,
+        21,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~u~fXm": {
+      "sorted_cone_counts": [
+        11,
+        13,
+        13,
+        16,
+        16,
+        17,
+        21,
+        21,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~u~vHl": {
+      "sorted_cone_counts": [
+        12,
+        13,
+        14,
+        16,
+        16,
+        18,
+        21,
+        21,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~y[z~e": {
+      "sorted_cone_counts": [
+        11,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 1012
+    },
+    "H~y^nX{": {
+      "sorted_cone_counts": [
+        12,
+        13,
+        13,
+        14,
+        17,
+        17,
+        21,
+        21,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1012
+    },
+    "H~yy~NY": {
+      "sorted_cone_counts": [
+        12,
+        13,
+        15,
+        16,
+        16,
+        16,
+        17,
+        21,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 1012
+    },
+    "H~yy~fM": {
+      "sorted_cone_counts": [
+        13,
+        13,
+        15,
+        16,
+        17,
+        17,
+        17,
+        21,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 1012
+    },
+    "H~yzmvM": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        15,
+        16,
+        16,
+        17,
+        17,
+        21,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~yzunM": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        15,
+        15,
+        17,
+        17,
+        17,
+        21,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~yz}jJ": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        16,
+        16,
+        17,
+        17,
+        18,
+        21,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~yz}rF": {
+      "sorted_cone_counts": [
+        11,
+        12,
+        16,
+        16,
+        16,
+        16,
+        18,
+        21,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~zTY{~": {
+      "sorted_cone_counts": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~zTZ}]": {
+      "sorted_cone_counts": [
+        12,
+        16,
+        16,
+        16,
+        16,
+        16,
+        17,
+        17,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 1004
+    },
+    "H~zTz~K": {
+      "sorted_cone_counts": [
+        9,
+        16,
+        16,
+        17,
+        17,
+        18,
+        18,
+        21,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~zT}\\{": {
+      "sorted_cone_counts": [
+        12,
+        13,
+        16,
+        16,
+        16,
+        17,
+        17,
+        21,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~zT~X]": {
+      "sorted_cone_counts": [
+        12,
+        13,
+        16,
+        16,
+        16,
+        17,
+        17,
+        21,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1012
+    },
+    "H~zUX{~": {
+      "sorted_cone_counts": [
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "rank": 7,
+      "deletion_mask": 986
+    },
+    "H~zV\\x{": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        13,
+        15,
+        16,
+        17,
+        21,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~zX~NY": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        14,
+        16,
+        16,
+        16,
+        16,
+        21,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 956
+    },
+    "H~zX~fM": {
+      "sorted_cone_counts": [
+        13,
+        13,
+        14,
+        17,
+        17,
+        17,
+        17,
+        21,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 956
+    },
+    "H~z\\q}f": {
+      "sorted_cone_counts": [
+        11,
+        15,
+        16,
+        16,
+        16,
+        16,
+        16,
+        17,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 956
+    },
+    "H~z\\rmN": {
+      "sorted_cone_counts": [
+        12,
+        15,
+        16,
+        16,
+        16,
+        17,
+        17,
+        17,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 956
+    },
+    "H~z\\s|f": {
+      "sorted_cone_counts": [
+        10,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 956
+    },
+    "H~z\\ulm": {
+      "sorted_cone_counts": [
+        12,
+        13,
+        15,
+        16,
+        17,
+        17,
+        17,
+        21,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~z\\vL]": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        15,
+        16,
+        16,
+        16,
+        17,
+        21,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1012
+    },
+    "H~z\\zng": {
+      "sorted_cone_counts": [
+        10,
+        13,
+        17,
+        17,
+        17,
+        18,
+        21,
+        21,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~z\\zvD": {
+      "sorted_cone_counts": [
+        8,
+        15,
+        16,
+        17,
+        17,
+        17,
+        18,
+        21,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~z\\zzB": {
+      "sorted_cone_counts": [
+        7,
+        15,
+        15,
+        17,
+        17,
+        17,
+        17,
+        21,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~z\\zza": {
+      "sorted_cone_counts": [
+        9,
+        13,
+        16,
+        17,
+        17,
+        17,
+        21,
+        21,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~z\\zzo": {
+      "sorted_cone_counts": [
+        10,
+        13,
+        13,
+        17,
+        17,
+        21,
+        21,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~z\\z~_": {
+      "sorted_cone_counts": [
+        6,
+        18,
+        18,
+        18,
+        18,
+        18,
+        21,
+        21,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~z\\~D\\": {
+      "sorted_cone_counts": [
+        11,
+        11,
+        16,
+        16,
+        16,
+        17,
+        17,
+        21,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1012
+    },
+    "H~z\\~HZ": {
+      "sorted_cone_counts": [
+        10,
+        11,
+        16,
+        16,
+        16,
+        16,
+        16,
+        21,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1012
+    },
+    "H~z\\~Lw": {
+      "sorted_cone_counts": [
+        9,
+        13,
+        16,
+        16,
+        17,
+        17,
+        21,
+        21,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~z\\~`N": {
+      "sorted_cone_counts": [
+        11,
+        12,
+        16,
+        17,
+        17,
+        17,
+        17,
+        21,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1004
+    },
+    "H~z\\~hi": {
+      "sorted_cone_counts": [
+        9,
+        14,
+        16,
+        17,
+        17,
+        18,
+        21,
+        21,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~z\\~pe": {
+      "sorted_cone_counts": [
+        8,
+        14,
+        16,
+        16,
+        17,
+        17,
+        21,
+        21,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~z^Lxy": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        13,
+        16,
+        16,
+        16,
+        21,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~z^dxm": {
+      "sorted_cone_counts": [
+        12,
+        13,
+        13,
+        16,
+        17,
+        17,
+        21,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~z^lpl": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        14,
+        16,
+        17,
+        17,
+        21,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~z^nO|": {
+      "sorted_cone_counts": [
+        11,
+        13,
+        14,
+        16,
+        17,
+        17,
+        21,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~z^thl": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        14,
+        16,
+        17,
+        17,
+        21,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~z^txs": {
+      "sorted_cone_counts": [
+        9,
+        13,
+        14,
+        16,
+        17,
+        21,
+        21,
+        22,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~z^vG|": {
+      "sorted_cone_counts": [
+        11,
+        12,
+        14,
+        16,
+        16,
+        16,
+        21,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~z^vg{": {
+      "sorted_cone_counts": [
+        8,
+        14,
+        14,
+        16,
+        16,
+        21,
+        21,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~zcy{~": {
+      "sorted_cone_counts": [
+        15,
+        15,
+        15,
+        16,
+        16,
+        16,
+        16,
+        16,
+        16
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~zcz}]": {
+      "sorted_cone_counts": [
+        12,
+        15,
+        15,
+        15,
+        16,
+        16,
+        17,
+        17,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 1012
+    },
+    "H~zd}x]": {
+      "sorted_cone_counts": [
+        11,
+        12,
+        15,
+        15,
+        15,
+        16,
+        17,
+        21,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1012
+    },
+    "H~zex}\\": {
+      "sorted_cone_counts": [
+        11,
+        15,
+        15,
+        15,
+        15,
+        16,
+        16,
+        17,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 892
+    },
+    "H~ze|w^": {
+      "sorted_cone_counts": [
+        11,
+        15,
+        15,
+        15,
+        16,
+        16,
+        17,
+        17,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~ze|x]": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        15,
+        15,
+        15,
+        17,
+        17,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1012
+    },
+    "H~ze|x{": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        12,
+        15,
+        15,
+        15,
+        22,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~ze||[": {
+      "sorted_cone_counts": [
+        7,
+        15,
+        15,
+        15,
+        17,
+        17,
+        17,
+        21,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 1012
+    },
+    "H~ze}w}": {
+      "sorted_cone_counts": [
+        11,
+        12,
+        15,
+        15,
+        15,
+        16,
+        16,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~zu|px": {
+      "sorted_cone_counts": [
+        13,
+        13,
+        13,
+        14,
+        16,
+        21,
+        22,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~z}tpr": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        12,
+        14,
+        16,
+        21,
+        22,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~z}ttw": {
+      "sorted_cone_counts": [
+        9,
+        13,
+        13,
+        14,
+        20,
+        20,
+        22,
+        22,
+        23
+      ],
+      "rank": 8,
+      "deletion_mask": 999
+    },
+    "H~z}|pw": {
+      "sorted_cone_counts": [
+        9,
+        9,
+        14,
+        19,
+        20,
+        20,
+        22,
+        23,
+        23
+      ],
+      "rank": 8,
+      "deletion_mask": 999
+    },
+    "H~z~eoz": {
+      "sorted_cone_counts": [
+        11,
+        12,
+        13,
+        14,
+        16,
+        21,
+        22,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~z~uox": {
+      "sorted_cone_counts": [
+        8,
+        12,
+        14,
+        14,
+        20,
+        20,
+        22,
+        23,
+        23
+      ],
+      "rank": 8,
+      "deletion_mask": 999
+    },
+    "H~z~uo{": {
+      "sorted_cone_counts": [
+        9,
+        9,
+        14,
+        18,
+        20,
+        20,
+        23,
+        23,
+        23
+      ],
+      "rank": 8,
+      "deletion_mask": 999
+    },
+    "H~z~uww": {
+      "sorted_cone_counts": [
+        5,
+        14,
+        14,
+        19,
+        20,
+        20,
+        22,
+        24,
+        24
+      ],
+      "rank": 8,
+      "deletion_mask": 999
+    },
+    "H~z~vo[": {
+      "sorted_cone_counts": [
+        5,
+        14,
+        14,
+        17,
+        20,
+        20,
+        24,
+        24,
+        24
+      ],
+      "rank": 8,
+      "deletion_mask": 999
+    },
+    "H~z~}ow": {
+      "sorted_cone_counts": [
+        5,
+        9,
+        20,
+        20,
+        20,
+        20,
+        23,
+        24,
+        24
+      ],
+      "rank": 8,
+      "deletion_mask": 999
+    },
+    "H~z~~oW": {
+      "sorted_cone_counts": [
+        2,
+        14,
+        20,
+        20,
+        20,
+        20,
+        25,
+        25,
+        25
+      ]
+    },
+    "H~}^NL{": {
+      "sorted_cone_counts": [
+        13,
+        13,
+        13,
+        14,
+        18,
+        18,
+        21,
+        21,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1012
+    },
+    "H~}^nHl": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        13,
+        14,
+        17,
+        18,
+        21,
+        21,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1004
+    },
+    "H~}r]nM": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        15,
+        15,
+        17,
+        17,
+        17,
+        21,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~}rm^M": {
+      "sorted_cone_counts": [
+        11,
+        11,
+        15,
+        15,
+        16,
+        17,
+        17,
+        21,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~}zmVF": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        15,
+        16,
+        17,
+        18,
+        18,
+        21,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~}zuNF": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        15,
+        15,
+        18,
+        18,
+        18,
+        21,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~Nlxs": {
+      "sorted_cone_counts": [
+        8,
+        13,
+        13,
+        14,
+        18,
+        21,
+        21,
+        22,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~Nng{": {
+      "sorted_cone_counts": [
+        8,
+        13,
+        13,
+        14,
+        17,
+        21,
+        21,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~VLxm": {
+      "sorted_cone_counts": [
+        12,
+        13,
+        13,
+        15,
+        17,
+        18,
+        21,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~V\\hl": {
+      "sorted_cone_counts": [
+        11,
+        12,
+        13,
+        15,
+        17,
+        17,
+        21,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~V^G|": {
+      "sorted_cone_counts": [
+        11,
+        12,
+        13,
+        15,
+        17,
+        17,
+        21,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~VlXl": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        14,
+        15,
+        17,
+        18,
+        21,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~X~Na": {
+      "sorted_cone_counts": [
+        8,
+        12,
+        14,
+        17,
+        18,
+        18,
+        21,
+        21,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 956
+    },
+    "H~~\\j^a": {
+      "sorted_cone_counts": [
+        9,
+        12,
+        15,
+        17,
+        18,
+        18,
+        21,
+        21,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~\\nLi": {
+      "sorted_cone_counts": [
+        8,
+        13,
+        15,
+        17,
+        17,
+        18,
+        21,
+        21,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~\\nTe": {
+      "sorted_cone_counts": [
+        8,
+        13,
+        15,
+        16,
+        18,
+        18,
+        21,
+        21,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~\\vLe": {
+      "sorted_cone_counts": [
+        7,
+        12,
+        15,
+        15,
+        18,
+        18,
+        21,
+        21,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~\\zN`": {
+      "sorted_cone_counts": [
+        9,
+        11,
+        17,
+        17,
+        19,
+        19,
+        21,
+        21,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~\\~Hb": {
+      "sorted_cone_counts": [
+        8,
+        12,
+        16,
+        17,
+        19,
+        19,
+        21,
+        21,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~^Dlm": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        12,
+        16,
+        18,
+        18,
+        21,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~^Lhj": {
+      "sorted_cone_counts": [
+        11,
+        11,
+        12,
+        16,
+        17,
+        18,
+        21,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~^Lpf": {
+      "sorted_cone_counts": [
+        11,
+        12,
+        13,
+        16,
+        18,
+        18,
+        21,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~^NC|": {
+      "sorted_cone_counts": [
+        11,
+        12,
+        13,
+        16,
+        18,
+        18,
+        21,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~^NGz": {
+      "sorted_cone_counts": [
+        10,
+        11,
+        11,
+        16,
+        17,
+        17,
+        21,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~^dXf": {
+      "sorted_cone_counts": [
+        11,
+        12,
+        13,
+        16,
+        18,
+        18,
+        21,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~^fGn": {
+      "sorted_cone_counts": [
+        10,
+        12,
+        12,
+        16,
+        17,
+        18,
+        21,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~`}nM": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        14,
+        16,
+        17,
+        17,
+        17,
+        21,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 956
+    },
+    "H~~czmN": {
+      "sorted_cone_counts": [
+        12,
+        15,
+        16,
+        16,
+        16,
+        17,
+        17,
+        17,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 988
+    },
+    "H~~c}lm": {
+      "sorted_cone_counts": [
+        12,
+        13,
+        15,
+        16,
+        17,
+        17,
+        17,
+        21,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1004
+    },
+    "H~~c~L]": {
+      "sorted_cone_counts": [
+        12,
+        13,
+        15,
+        16,
+        17,
+        17,
+        17,
+        21,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1012
+    },
+    "H~~dm\\]": {
+      "sorted_cone_counts": [
+        11,
+        12,
+        15,
+        16,
+        16,
+        17,
+        17,
+        21,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1012
+    },
+    "H~~dy~D": {
+      "sorted_cone_counts": [
+        9,
+        15,
+        16,
+        17,
+        18,
+        18,
+        18,
+        21,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 1012
+    },
+    "H~~d}L\\": {
+      "sorted_cone_counts": [
+        11,
+        12,
+        16,
+        16,
+        17,
+        17,
+        18,
+        21,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1012
+    },
+    "H~~d}hN": {
+      "sorted_cone_counts": [
+        11,
+        12,
+        16,
+        16,
+        17,
+        17,
+        18,
+        21,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1004
+    },
+    "H~~eh}N": {
+      "sorted_cone_counts": [
+        12,
+        15,
+        16,
+        16,
+        16,
+        17,
+        17,
+        17,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 892
+    },
+    "H~~el[^": {
+      "sorted_cone_counts": [
+        11,
+        16,
+        16,
+        16,
+        16,
+        16,
+        17,
+        17,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~el\\]": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        16,
+        16,
+        16,
+        17,
+        17,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1004
+    },
+    "H~~el|M": {
+      "sorted_cone_counts": [
+        8,
+        16,
+        16,
+        16,
+        17,
+        18,
+        18,
+        21,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 1004
+    },
+    "H~~em[}": {
+      "sorted_cone_counts": [
+        11,
+        13,
+        16,
+        16,
+        16,
+        17,
+        17,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~ex~c": {
+      "sorted_cone_counts": [
+        10,
+        12,
+        16,
+        17,
+        18,
+        18,
+        21,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 892
+    },
+    "H~~e|hl": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        13,
+        16,
+        17,
+        17,
+        22,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~e|lk": {
+      "sorted_cone_counts": [
+        9,
+        13,
+        16,
+        17,
+        17,
+        18,
+        21,
+        22,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~e|xe": {
+      "sorted_cone_counts": [
+        9,
+        13,
+        16,
+        16,
+        18,
+        18,
+        21,
+        22,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~e|xs": {
+      "sorted_cone_counts": [
+        9,
+        13,
+        13,
+        15,
+        18,
+        21,
+        22,
+        22,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~e||c": {
+      "sorted_cone_counts": [
+        6,
+        16,
+        18,
+        18,
+        19,
+        19,
+        21,
+        21,
+        24
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~e~K{": {
+      "sorted_cone_counts": [
+        8,
+        14,
+        16,
+        17,
+        17,
+        17,
+        21,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~e~gm": {
+      "sorted_cone_counts": [
+        8,
+        14,
+        16,
+        16,
+        17,
+        18,
+        21,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~fK{^": {
+      "sorted_cone_counts": [
+        11,
+        16,
+        16,
+        16,
+        16,
+        16,
+        17,
+        17,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~fK|]": {
+      "sorted_cone_counts": [
+        11,
+        11,
+        16,
+        16,
+        16,
+        16,
+        17,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1012
+    },
+    "H~~fMw}": {
+      "sorted_cone_counts": [
+        11,
+        13,
+        13,
+        16,
+        17,
+        17,
+        22,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~fmW|": {
+      "sorted_cone_counts": [
+        11,
+        12,
+        14,
+        16,
+        17,
+        17,
+        22,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~fmw{": {
+      "sorted_cone_counts": [
+        8,
+        13,
+        14,
+        15,
+        17,
+        21,
+        22,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~mh~o": {
+      "sorted_cone_counts": [
+        10,
+        12,
+        12,
+        17,
+        18,
+        21,
+        22,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 892
+    },
+    "H~~mllw": {
+      "sorted_cone_counts": [
+        10,
+        13,
+        13,
+        17,
+        18,
+        21,
+        22,
+        22,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~mthr": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        13,
+        13,
+        18,
+        22,
+        22,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~mtls": {
+      "sorted_cone_counts": [
+        9,
+        12,
+        13,
+        16,
+        18,
+        21,
+        22,
+        22,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~m|hp": {
+      "sorted_cone_counts": [
+        9,
+        12,
+        14,
+        17,
+        19,
+        21,
+        22,
+        22,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~m|hq": {
+      "sorted_cone_counts": [
+        9,
+        9,
+        17,
+        17,
+        19,
+        21,
+        21,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~m|lo": {
+      "sorted_cone_counts": [
+        6,
+        13,
+        18,
+        18,
+        19,
+        21,
+        21,
+        22,
+        24
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~m~_u": {
+      "sorted_cone_counts": [
+        8,
+        10,
+        17,
+        17,
+        19,
+        21,
+        21,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~m~gq": {
+      "sorted_cone_counts": [
+        5,
+        14,
+        16,
+        18,
+        19,
+        21,
+        21,
+        24,
+        24
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~nc|s": {
+      "sorted_cone_counts": [
+        9,
+        12,
+        13,
+        16,
+        18,
+        21,
+        22,
+        22,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 1012
+    },
+    "H~~nek{": {
+      "sorted_cone_counts": [
+        9,
+        13,
+        14,
+        16,
+        18,
+        21,
+        22,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~newu": {
+      "sorted_cone_counts": [
+        8,
+        13,
+        14,
+        16,
+        19,
+        21,
+        22,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~nkxp": {
+      "sorted_cone_counts": [
+        8,
+        11,
+        14,
+        17,
+        18,
+        21,
+        22,
+        22,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 1012
+    },
+    "H~~nmgx": {
+      "sorted_cone_counts": [
+        8,
+        11,
+        14,
+        17,
+        17,
+        21,
+        22,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~nmot": {
+      "sorted_cone_counts": [
+        7,
+        12,
+        14,
+        16,
+        18,
+        21,
+        22,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~nn_\\": {
+      "sorted_cone_counts": [
+        7,
+        12,
+        14,
+        16,
+        17,
+        21,
+        23,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~nugt": {
+      "sorted_cone_counts": [
+        8,
+        12,
+        15,
+        16,
+        19,
+        21,
+        22,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~p}VF": {
+      "sorted_cone_counts": [
+        12,
+        12,
+        14,
+        17,
+        17,
+        18,
+        18,
+        21,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 956
+    },
+    "H~~sz^a": {
+      "sorted_cone_counts": [
+        8,
+        12,
+        14,
+        17,
+        17,
+        18,
+        21,
+        21,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1004
+    },
+    "H~~s~Te": {
+      "sorted_cone_counts": [
+        8,
+        13,
+        14,
+        17,
+        18,
+        18,
+        21,
+        21,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 988
+    },
+    "H~~tY~B": {
+      "sorted_cone_counts": [
+        8,
+        15,
+        15,
+        17,
+        17,
+        18,
+        18,
+        21,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 1004
+    },
+    "H~~t]TV": {
+      "sorted_cone_counts": [
+        11,
+        12,
+        15,
+        17,
+        17,
+        17,
+        18,
+        21,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 988
+    },
+    "H~~t]dN": {
+      "sorted_cone_counts": [
+        11,
+        11,
+        15,
+        16,
+        16,
+        17,
+        18,
+        21,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1004
+    },
+    "H~~tuLN": {
+      "sorted_cone_counts": [
+        11,
+        12,
+        15,
+        16,
+        17,
+        18,
+        18,
+        21,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1004
+    },
+    "H~~uX~B": {
+      "sorted_cone_counts": [
+        8,
+        14,
+        16,
+        17,
+        17,
+        18,
+        18,
+        21,
+        21
+      ],
+      "rank": 7,
+      "deletion_mask": 892
+    },
+    "H~~uX~a": {
+      "sorted_cone_counts": [
+        9,
+        12,
+        15,
+        17,
+        17,
+        18,
+        21,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 892
+    },
+    "H~~uX~o": {
+      "sorted_cone_counts": [
+        10,
+        12,
+        12,
+        17,
+        17,
+        22,
+        22,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 892
+    },
+    "H~~u\\TV": {
+      "sorted_cone_counts": [
+        11,
+        11,
+        16,
+        17,
+        17,
+        17,
+        17,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 956
+    },
+    "H~~u\\\\R": {
+      "sorted_cone_counts": [
+        7,
+        15,
+        16,
+        16,
+        17,
+        17,
+        18,
+        21,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 956
+    },
+    "H~~u\\\\q": {
+      "sorted_cone_counts": [
+        8,
+        13,
+        15,
+        17,
+        17,
+        17,
+        21,
+        22,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~u\\dN": {
+      "sorted_cone_counts": [
+        10,
+        11,
+        16,
+        16,
+        16,
+        17,
+        17,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 956
+    },
+    "H~~u\\tF": {
+      "sorted_cone_counts": [
+        8,
+        15,
+        16,
+        16,
+        18,
+        18,
+        18,
+        21,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 956
+    },
+    "H~~u\\te": {
+      "sorted_cone_counts": [
+        9,
+        13,
+        15,
+        17,
+        18,
+        18,
+        21,
+        22,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~u]Sv": {
+      "sorted_cone_counts": [
+        10,
+        12,
+        16,
+        17,
+        17,
+        17,
+        17,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~u][r": {
+      "sorted_cone_counts": [
+        6,
+        16,
+        16,
+        16,
+        16,
+        17,
+        17,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~u^C^": {
+      "sorted_cone_counts": [
+        10,
+        11,
+        16,
+        16,
+        16,
+        17,
+        17,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~u^Su": {
+      "sorted_cone_counts": [
+        8,
+        14,
+        15,
+        17,
+        17,
+        18,
+        21,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~u^cm": {
+      "sorted_cone_counts": [
+        8,
+        13,
+        15,
+        16,
+        16,
+        18,
+        21,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~ud\\m": {
+      "sorted_cone_counts": [
+        10,
+        11,
+        11,
+        16,
+        16,
+        17,
+        22,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~utXf": {
+      "sorted_cone_counts": [
+        11,
+        12,
+        12,
+        17,
+        17,
+        18,
+        22,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~ut\\e": {
+      "sorted_cone_counts": [
+        8,
+        12,
+        15,
+        16,
+        18,
+        18,
+        21,
+        22,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~uvKm": {
+      "sorted_cone_counts": [
+        7,
+        13,
+        15,
+        16,
+        17,
+        18,
+        21,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~ux^`": {
+      "sorted_cone_counts": [
+        8,
+        10,
+        17,
+        17,
+        17,
+        19,
+        21,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 892
+    },
+    "H~~u|Td": {
+      "sorted_cone_counts": [
+        8,
+        11,
+        17,
+        17,
+        18,
+        19,
+        21,
+        22,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~u|Xb": {
+      "sorted_cone_counts": [
+        7,
+        11,
+        16,
+        17,
+        17,
+        19,
+        21,
+        22,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~u|\\`": {
+      "sorted_cone_counts": [
+        5,
+        15,
+        18,
+        18,
+        18,
+        19,
+        21,
+        21,
+        24
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~u~Cl": {
+      "sorted_cone_counts": [
+        7,
+        11,
+        16,
+        16,
+        17,
+        19,
+        21,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~u~Of": {
+      "sorted_cone_counts": [
+        7,
+        12,
+        16,
+        17,
+        18,
+        19,
+        21,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~vE[}": {
+      "sorted_cone_counts": [
+        11,
+        11,
+        12,
+        16,
+        16,
+        18,
+        22,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~vSlN": {
+      "sorted_cone_counts": [
+        11,
+        11,
+        16,
+        16,
+        17,
+        17,
+        18,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 988
+    },
+    "H~~vS|F": {
+      "sorted_cone_counts": [
+        8,
+        15,
+        16,
+        16,
+        18,
+        18,
+        18,
+        21,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 988
+    },
+    "H~~vS|e": {
+      "sorted_cone_counts": [
+        9,
+        12,
+        16,
+        16,
+        18,
+        18,
+        22,
+        22,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 988
+    },
+    "H~~vS|s": {
+      "sorted_cone_counts": [
+        10,
+        12,
+        13,
+        17,
+        18,
+        22,
+        22,
+        22,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 1012
+    },
+    "H~~vS|w": {
+      "sorted_cone_counts": [
+        10,
+        12,
+        13,
+        13,
+        22,
+        22,
+        22,
+        22,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 1012
+    },
+    "H~~vUK^": {
+      "sorted_cone_counts": [
+        10,
+        12,
+        16,
+        16,
+        17,
+        17,
+        18,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~vUK|": {
+      "sorted_cone_counts": [
+        11,
+        11,
+        13,
+        17,
+        17,
+        18,
+        22,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~vUWv": {
+      "sorted_cone_counts": [
+        10,
+        11,
+        12,
+        17,
+        17,
+        17,
+        22,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~vUc|": {
+      "sorted_cone_counts": [
+        11,
+        11,
+        13,
+        13,
+        17,
+        22,
+        22,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~vUgn": {
+      "sorted_cone_counts": [
+        10,
+        12,
+        13,
+        17,
+        17,
+        18,
+        22,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~vUgz": {
+      "sorted_cone_counts": [
+        11,
+        12,
+        13,
+        14,
+        18,
+        22,
+        22,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~vUkN": {
+      "sorted_cone_counts": [
+        7,
+        16,
+        16,
+        16,
+        16,
+        18,
+        18,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~vUkm": {
+      "sorted_cone_counts": [
+        8,
+        13,
+        16,
+        16,
+        17,
+        18,
+        22,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~vUk{": {
+      "sorted_cone_counts": [
+        9,
+        13,
+        13,
+        17,
+        17,
+        22,
+        22,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~vUov": {
+      "sorted_cone_counts": [
+        10,
+        12,
+        12,
+        13,
+        18,
+        22,
+        22,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~vU{e": {
+      "sorted_cone_counts": [
+        5,
+        16,
+        16,
+        18,
+        19,
+        19,
+        21,
+        24,
+        24
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~vVG^": {
+      "sorted_cone_counts": [
+        9,
+        12,
+        12,
+        17,
+        17,
+        17,
+        22,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~vVK]": {
+      "sorted_cone_counts": [
+        7,
+        14,
+        16,
+        16,
+        17,
+        17,
+        23,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~vW~`": {
+      "sorted_cone_counts": [
+        7,
+        9,
+        17,
+        17,
+        17,
+        17,
+        22,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 892
+    },
+    "H~~v[xb": {
+      "sorted_cone_counts": [
+        7,
+        10,
+        17,
+        17,
+        17,
+        18,
+        22,
+        22,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 892
+    },
+    "H~~v[xp": {
+      "sorted_cone_counts": [
+        8,
+        11,
+        14,
+        17,
+        17,
+        22,
+        22,
+        22,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 1012
+    },
+    "H~~v[|`": {
+      "sorted_cone_counts": [
+        4,
+        14,
+        18,
+        18,
+        18,
+        18,
+        21,
+        21,
+        24
+      ],
+      "rank": 7,
+      "deletion_mask": 892
+    },
+    "H~~v[|o": {
+      "sorted_cone_counts": [
+        6,
+        13,
+        18,
+        18,
+        18,
+        21,
+        22,
+        22,
+        24
+      ],
+      "rank": 7,
+      "deletion_mask": 1012
+    },
+    "H~~v]cl": {
+      "sorted_cone_counts": [
+        6,
+        10,
+        16,
+        16,
+        17,
+        17,
+        22,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~v]c{": {
+      "sorted_cone_counts": [
+        9,
+        9,
+        17,
+        17,
+        17,
+        21,
+        23,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~v]of": {
+      "sorted_cone_counts": [
+        7,
+        11,
+        17,
+        17,
+        18,
+        18,
+        22,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~v]ot": {
+      "sorted_cone_counts": [
+        8,
+        12,
+        14,
+        17,
+        18,
+        22,
+        22,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~v]ou": {
+      "sorted_cone_counts": [
+        9,
+        10,
+        17,
+        18,
+        18,
+        21,
+        23,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~v]ox": {
+      "sorted_cone_counts": [
+        9,
+        13,
+        14,
+        14,
+        22,
+        22,
+        22,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~v]o{": {
+      "sorted_cone_counts": [
+        9,
+        10,
+        14,
+        17,
+        21,
+        22,
+        23,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~v]ss": {
+      "sorted_cone_counts": [
+        6,
+        14,
+        17,
+        18,
+        19,
+        21,
+        22,
+        24,
+        24
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~v]wb": {
+      "sorted_cone_counts": [
+        4,
+        15,
+        16,
+        18,
+        18,
+        19,
+        21,
+        24,
+        24
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~v]wq": {
+      "sorted_cone_counts": [
+        5,
+        14,
+        16,
+        18,
+        18,
+        21,
+        22,
+        24,
+        24
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~v]ww": {
+      "sorted_cone_counts": [
+        6,
+        14,
+        14,
+        18,
+        21,
+        22,
+        22,
+        24,
+        24
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~v]{o": {
+      "sorted_cone_counts": [
+        3,
+        19,
+        19,
+        19,
+        19,
+        21,
+        21,
+        25,
+        25
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~v^_N": {
+      "sorted_cone_counts": [
+        6,
+        11,
+        16,
+        16,
+        17,
+        18,
+        23,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~v^_]": {
+      "sorted_cone_counts": [
+        8,
+        10,
+        17,
+        17,
+        17,
+        21,
+        23,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~v^c[": {
+      "sorted_cone_counts": [
+        5,
+        14,
+        16,
+        16,
+        18,
+        21,
+        24,
+        24,
+        24
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~v^oU": {
+      "sorted_cone_counts": [
+        5,
+        15,
+        16,
+        17,
+        19,
+        21,
+        24,
+        24,
+        24
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~vc\\N": {
+      "sorted_cone_counts": [
+        11,
+        11,
+        15,
+        15,
+        15,
+        18,
+        18,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1004
+    },
+    "H~~veWn": {
+      "sorted_cone_counts": [
+        10,
+        12,
+        12,
+        16,
+        16,
+        18,
+        22,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~veWz": {
+      "sorted_cone_counts": [
+        11,
+        11,
+        13,
+        13,
+        17,
+        22,
+        22,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~ve[N": {
+      "sorted_cone_counts": [
+        7,
+        15,
+        15,
+        15,
+        16,
+        18,
+        18,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~ve[m": {
+      "sorted_cone_counts": [
+        7,
+        12,
+        15,
+        15,
+        15,
+        18,
+        22,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~ve[{": {
+      "sorted_cone_counts": [
+        9,
+        12,
+        13,
+        16,
+        16,
+        22,
+        22,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~vfO^": {
+      "sorted_cone_counts": [
+        9,
+        12,
+        12,
+        12,
+        17,
+        22,
+        22,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~vfW]": {
+      "sorted_cone_counts": [
+        7,
+        12,
+        14,
+        16,
+        16,
+        22,
+        23,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~vf[M": {
+      "sorted_cone_counts": [
+        3,
+        15,
+        15,
+        15,
+        18,
+        18,
+        24,
+        24,
+        24
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~vuWt": {
+      "sorted_cone_counts": [
+        8,
+        11,
+        15,
+        17,
+        18,
+        22,
+        22,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~vuW{": {
+      "sorted_cone_counts": [
+        9,
+        9,
+        15,
+        16,
+        21,
+        23,
+        23,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~vvG\\": {
+      "sorted_cone_counts": [
+        7,
+        12,
+        15,
+        17,
+        17,
+        22,
+        23,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~vvW[": {
+      "sorted_cone_counts": [
+        5,
+        14,
+        15,
+        16,
+        21,
+        22,
+        24,
+        24,
+        24
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~{~Db": {
+      "sorted_cone_counts": [
+        8,
+        12,
+        14,
+        19,
+        19,
+        19,
+        21,
+        21,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 956
+    },
+    "H~~}\\dq": {
+      "sorted_cone_counts": [
+        8,
+        8,
+        14,
+        19,
+        19,
+        21,
+        21,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~}^cq": {
+      "sorted_cone_counts": [
+        4,
+        13,
+        14,
+        19,
+        19,
+        21,
+        21,
+        24,
+        24
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~}dTf": {
+      "sorted_cone_counts": [
+        11,
+        11,
+        11,
+        18,
+        18,
+        18,
+        22,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~}tLb": {
+      "sorted_cone_counts": [
+        8,
+        11,
+        15,
+        18,
+        19,
+        19,
+        21,
+        22,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 1016
+    },
+    "H~~}vCf": {
+      "sorted_cone_counts": [
+        7,
+        12,
+        15,
+        17,
+        19,
+        19,
+        21,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~C|q": {
+      "sorted_cone_counts": [
+        9,
+        11,
+        12,
+        19,
+        19,
+        22,
+        22,
+        22,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 1012
+    },
+    "H~~~Ecn": {
+      "sorted_cone_counts": [
+        10,
+        11,
+        12,
+        18,
+        18,
+        18,
+        22,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~Ecz": {
+      "sorted_cone_counts": [
+        11,
+        12,
+        12,
+        15,
+        18,
+        22,
+        22,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~FC^": {
+      "sorted_cone_counts": [
+        9,
+        12,
+        12,
+        18,
+        18,
+        18,
+        22,
+        22,
+        22
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~Moy": {
+      "sorted_cone_counts": [
+        8,
+        10,
+        12,
+        19,
+        22,
+        22,
+        23,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~Slp": {
+      "sorted_cone_counts": [
+        8,
+        10,
+        12,
+        18,
+        19,
+        22,
+        22,
+        22,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 1012
+    },
+    "H~~~Uct": {
+      "sorted_cone_counts": [
+        8,
+        11,
+        13,
+        18,
+        19,
+        22,
+        22,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~Ucu": {
+      "sorted_cone_counts": [
+        8,
+        9,
+        15,
+        18,
+        19,
+        21,
+        23,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~Ugr": {
+      "sorted_cone_counts": [
+        7,
+        12,
+        12,
+        19,
+        19,
+        22,
+        22,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~Ukq": {
+      "sorted_cone_counts": [
+        5,
+        13,
+        15,
+        19,
+        19,
+        21,
+        22,
+        24,
+        24
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~VcU": {
+      "sorted_cone_counts": [
+        4,
+        14,
+        15,
+        17,
+        19,
+        21,
+        24,
+        24,
+        24
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~]_r": {
+      "sorted_cone_counts": [
+        7,
+        8,
+        17,
+        20,
+        20,
+        21,
+        23,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~]cp": {
+      "sorted_cone_counts": [
+        5,
+        11,
+        18,
+        20,
+        20,
+        21,
+        22,
+        24,
+        24
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~^_R": {
+      "sorted_cone_counts": [
+        4,
+        12,
+        16,
+        20,
+        20,
+        21,
+        24,
+        24,
+        24
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~c\\b": {
+      "sorted_cone_counts": [
+        8,
+        10,
+        16,
+        18,
+        18,
+        19,
+        22,
+        22,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 956
+    },
+    "H~~~c\\p": {
+      "sorted_cone_counts": [
+        7,
+        9,
+        12,
+        18,
+        18,
+        22,
+        22,
+        22,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 892
+    },
+    "H~~~eSf": {
+      "sorted_cone_counts": [
+        7,
+        11,
+        16,
+        17,
+        18,
+        19,
+        22,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~eSt": {
+      "sorted_cone_counts": [
+        7,
+        10,
+        13,
+        18,
+        18,
+        22,
+        22,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~eSu": {
+      "sorted_cone_counts": [
+        9,
+        9,
+        16,
+        18,
+        18,
+        23,
+        23,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~eSx": {
+      "sorted_cone_counts": [
+        8,
+        11,
+        13,
+        15,
+        22,
+        22,
+        22,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~eWr": {
+      "sorted_cone_counts": [
+        7,
+        11,
+        13,
+        19,
+        19,
+        22,
+        22,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~eWy": {
+      "sorted_cone_counts": [
+        9,
+        10,
+        13,
+        19,
+        22,
+        23,
+        23,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~eW{": {
+      "sorted_cone_counts": [
+        10,
+        10,
+        10,
+        23,
+        23,
+        23,
+        23,
+        23,
+        23
+      ]
+    },
+    "H~~~e[b": {
+      "sorted_cone_counts": [
+        5,
+        15,
+        16,
+        19,
+        19,
+        19,
+        21,
+        24,
+        24
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~e[q": {
+      "sorted_cone_counts": [
+        6,
+        13,
+        16,
+        19,
+        19,
+        22,
+        22,
+        24,
+        24
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~e[w": {
+      "sorted_cone_counts": [
+        6,
+        13,
+        13,
+        19,
+        22,
+        22,
+        22,
+        24,
+        24
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~fCN": {
+      "sorted_cone_counts": [
+        6,
+        12,
+        16,
+        17,
+        17,
+        19,
+        23,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~fC\\": {
+      "sorted_cone_counts": [
+        7,
+        11,
+        14,
+        18,
+        18,
+        22,
+        23,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~fC]": {
+      "sorted_cone_counts": [
+        8,
+        10,
+        16,
+        18,
+        18,
+        23,
+        23,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~fOV": {
+      "sorted_cone_counts": [
+        6,
+        11,
+        12,
+        17,
+        19,
+        22,
+        23,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~fOZ": {
+      "sorted_cone_counts": [
+        7,
+        12,
+        12,
+        15,
+        22,
+        22,
+        23,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~fO]": {
+      "sorted_cone_counts": [
+        8,
+        10,
+        12,
+        18,
+        22,
+        23,
+        23,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~fSF": {
+      "sorted_cone_counts": [
+        4,
+        16,
+        16,
+        16,
+        19,
+        19,
+        24,
+        24,
+        24
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~fSU": {
+      "sorted_cone_counts": [
+        5,
+        14,
+        16,
+        17,
+        19,
+        22,
+        24,
+        24,
+        24
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~fS[": {
+      "sorted_cone_counts": [
+        6,
+        14,
+        14,
+        18,
+        22,
+        22,
+        24,
+        24,
+        24
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~f[Q": {
+      "sorted_cone_counts": [
+        3,
+        16,
+        19,
+        20,
+        20,
+        21,
+        25,
+        25,
+        25
+      ]
+    },
+    "H~~~f_N": {
+      "sorted_cone_counts": [
+        5,
+        11,
+        11,
+        17,
+        17,
+        23,
+        23,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~fcM": {
+      "sorted_cone_counts": [
+        4,
+        15,
+        16,
+        17,
+        17,
+        24,
+        24,
+        24,
+        24
+      ]
+    },
+    "H~~~mOx": {
+      "sorted_cone_counts": [
+        8,
+        8,
+        15,
+        20,
+        22,
+        23,
+        23,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~mSw": {
+      "sorted_cone_counts": [
+        6,
+        9,
+        18,
+        20,
+        21,
+        23,
+        23,
+        24,
+        24
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~nOX": {
+      "sorted_cone_counts": [
+        5,
+        12,
+        15,
+        20,
+        22,
+        22,
+        24,
+        24,
+        24
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~nOY": {
+      "sorted_cone_counts": [
+        5,
+        10,
+        17,
+        20,
+        21,
+        23,
+        24,
+        24,
+        24
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~nSW": {
+      "sorted_cone_counts": [
+        3,
+        14,
+        19,
+        20,
+        21,
+        22,
+        25,
+        25,
+        25
+      ]
+    },
+    "H~~~noI": {
+      "sorted_cone_counts": [
+        2,
+        15,
+        16,
+        20,
+        21,
+        25,
+        25,
+        25,
+        25
+      ]
+    },
+    "H~~~uGr": {
+      "sorted_cone_counts": [
+        7,
+        7,
+        18,
+        18,
+        20,
+        23,
+        23,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~uKp": {
+      "sorted_cone_counts": [
+        4,
+        10,
+        18,
+        18,
+        20,
+        22,
+        22,
+        24,
+        24
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~uKw": {
+      "sorted_cone_counts": [
+        6,
+        9,
+        18,
+        18,
+        23,
+        23,
+        23,
+        24,
+        24
+      ]
+    },
+    "H~~~v?V": {
+      "sorted_cone_counts": [
+        6,
+        7,
+        17,
+        17,
+        20,
+        23,
+        23,
+        23,
+        23
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~v?\\": {
+      "sorted_cone_counts": [
+        7,
+        7,
+        15,
+        18,
+        23,
+        23,
+        23,
+        23,
+        23
+      ]
+    },
+    "H~~~vGR": {
+      "sorted_cone_counts": [
+        4,
+        11,
+        17,
+        19,
+        20,
+        22,
+        24,
+        24,
+        24
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~vGX": {
+      "sorted_cone_counts": [
+        4,
+        11,
+        15,
+        19,
+        22,
+        22,
+        24,
+        24,
+        24
+      ],
+      "rank": 7,
+      "deletion_mask": 764
+    },
+    "H~~~vGY": {
+      "sorted_cone_counts": [
+        6,
+        10,
+        18,
+        19,
+        23,
+        23,
+        24,
+        24,
+        24
+      ]
+    },
+    "H~~~vG[": {
+      "sorted_cone_counts": [
+        6,
+        10,
+        15,
+        22,
+        23,
+        23,
+        24,
+        24,
+        24
+      ]
+    },
+    "H~~~vKP": {
+      "sorted_cone_counts": [
+        2,
+        15,
+        19,
+        19,
+        20,
+        21,
+        25,
+        25,
+        25
+      ]
+    },
+    "H~~~vKW": {
+      "sorted_cone_counts": [
+        3,
+        14,
+        19,
+        19,
+        22,
+        22,
+        25,
+        25,
+        25
+      ]
+    },
+    "H~~~v_F": {
+      "sorted_cone_counts": [
+        3,
+        11,
+        16,
+        16,
+        20,
+        24,
+        24,
+        24,
+        24
+      ]
+    },
+    "H~~~v_L": {
+      "sorted_cone_counts": [
+        4,
+        11,
+        15,
+        17,
+        22,
+        24,
+        24,
+        24,
+        24
+      ]
+    },
+    "H~~~v_M": {
+      "sorted_cone_counts": [
+        5,
+        10,
+        17,
+        17,
+        23,
+        24,
+        24,
+        24,
+        24
+      ]
+    },
+    "H~~~vgB": {
+      "sorted_cone_counts": [
+        2,
+        16,
+        16,
+        20,
+        20,
+        25,
+        25,
+        25,
+        25
+      ]
+    },
+    "H~~~vgI": {
+      "sorted_cone_counts": [
+        3,
+        15,
+        17,
+        20,
+        22,
+        25,
+        25,
+        25,
+        25
+      ]
+    },
+    "H~~~vgK": {
+      "sorted_cone_counts": [
+        3,
+        15,
+        15,
+        22,
+        22,
+        25,
+        25,
+        25,
+        25
+      ]
+    },
+    "H~~~vkG": {
+      "sorted_cone_counts": [
+        1,
+        20,
+        20,
+        20,
+        21,
+        26,
+        26,
+        26,
+        26
+      ]
+    },
+    "H~~~voE": {
+      "sorted_cone_counts": [
+        2,
+        15,
+        16,
+        16,
+        25,
+        25,
+        25,
+        25,
+        25
+      ]
+    },
+    "H~~~~?X": {
+      "sorted_cone_counts": [
+        4,
+        7,
+        21,
+        21,
+        23,
+        23,
+        24,
+        24,
+        24
+      ]
+    },
+    "H~~~~?[": {
+      "sorted_cone_counts": [
+        6,
+        6,
+        21,
+        24,
+        24,
+        24,
+        24,
+        24,
+        24
+      ]
+    },
+    "H~~~~_H": {
+      "sorted_cone_counts": [
+        2,
+        11,
+        21,
+        21,
+        22,
+        25,
+        25,
+        25,
+        25
+      ]
+    },
+    "H~~~~_K": {
+      "sorted_cone_counts": [
+        3,
+        10,
+        21,
+        23,
+        23,
+        25,
+        25,
+        25,
+        25
+      ]
+    },
+    "H~~~~o@": {
+      "sorted_cone_counts": [
+        1,
+        16,
+        21,
+        21,
+        26,
+        26,
+        26,
+        26,
+        26
+      ]
+    },
+    "H~~~~oC": {
+      "sorted_cone_counts": [
+        1,
+        15,
+        21,
+        22,
+        26,
+        26,
+        26,
+        26,
+        26
+      ]
+    },
+    "H~~~~w?": {
+      "sorted_cone_counts": [
+        0,
+        21,
+        21,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27
+      ]
+    }
+  },
+  "exteriors": {
+    "E???": {
+      "rank": 0,
+      "deletion_mask": 0
+    },
+    "E??G": {
+      "rank": 0,
+      "deletion_mask": 0
+    },
+    "EC?G": {
+      "rank": 0,
+      "deletion_mask": 0
+    },
+    "EI??": {
+      "rank": 1,
+      "deletion_mask": 2
+    },
+    "EJ??": {
+      "rank": 1,
+      "deletion_mask": 8
+    },
+    "ECa?": {
+      "rank": 1,
+      "deletion_mask": 1
+    },
+    "E?EG": {
+      "rank": 1,
+      "deletion_mask": 32
+    },
+    "E?D_": {
+      "rank": 1,
+      "deletion_mask": 32
+    },
+    "EK?G": {
+      "rank": 0,
+      "deletion_mask": 0
+    },
+    "ECaG": {
+      "rank": 1,
+      "deletion_mask": 32
+    },
+    "EC_W": {
+      "rank": 2,
+      "deletion_mask": 24
+    },
+    "E?Bo": {
+      "rank": 1,
+      "deletion_mask": 32
+    },
+    "EBc?": {
+      "rank": 1,
+      "deletion_mask": 16
+    },
+    "EY?O": {
+      "rank": 2,
+      "deletion_mask": 12
+    },
+    "EJA?": {
+      "rank": 1,
+      "deletion_mask": 8
+    },
+    "EKa?": {
+      "rank": 1,
+      "deletion_mask": 1
+    },
+    "EGEG": {
+      "rank": 1,
+      "deletion_mask": 32
+    },
+    "EQ_O": {
+      "rank": 2,
+      "deletion_mask": 9
+    },
+    "ECaW": {
+      "rank": 2,
+      "deletion_mask": 24
+    },
+    "EBCW": {
+      "rank": 1,
+      "deletion_mask": 32
+    },
+    "E@cW": {
+      "rank": 2,
+      "deletion_mask": 24
+    },
+    "EJc?": {
+      "rank": 2,
+      "deletion_mask": 20
+    },
+    "EHs?": {
+      "rank": 2,
+      "deletion_mask": 20
+    },
+    "Ehc?": {
+      "rank": 2,
+      "deletion_mask": 20
+    },
+    "E?Bw": {
+      "rank": 1,
+      "deletion_mask": 32
+    },
+    "EhP?": {
+      "rank": 1,
+      "deletion_mask": 4
+    },
+    "EsCO": {
+      "rank": 2,
+      "deletion_mask": 9
+    },
+    "EiGO": {
+      "rank": 2,
+      "deletion_mask": 12
+    },
+    "EBe?": {
+      "rank": 2,
+      "deletion_mask": 9
+    },
+    "Ej?G": {
+      "rank": 1,
+      "deletion_mask": 8
+    },
+    "E`EG": {
+      "rank": 2,
+      "deletion_mask": 40
+    },
+    "ECd_": {
+      "rank": 2,
+      "deletion_mask": 48
+    },
+    "EK_W": {
+      "rank": 2,
+      "deletion_mask": 24
+    },
+    "ECeW": {
+      "rank": 2,
+      "deletion_mask": 48
+    },
+    "EB{?": {
+      "rank": 2,
+      "deletion_mask": 24
+    },
+    "EJw?": {
+      "rank": 2,
+      "deletion_mask": 24
+    },
+    "EOkW": {
+      "rank": 2,
+      "deletion_mask": 36
+    },
+    "Elc?": {
+      "rank": 2,
+      "deletion_mask": 20
+    },
+    "ErW?": {
+      "rank": 3,
+      "deletion_mask": 25
+    },
+    "E?Fw": {
+      "rank": 1,
+      "deletion_mask": 32
+    },
+    "EC{O": {
+      "rank": 2,
+      "deletion_mask": 24
+    },
+    "E@dW": {
+      "rank": 2,
+      "deletion_mask": 48
+    },
+    "EG}?": {
+      "rank": 2,
+      "deletion_mask": 5
+    },
+    "E]a?": {
+      "rank": 2,
+      "deletion_mask": 12
+    },
+    "EYWO": {
+      "rank": 2,
+      "deletion_mask": 24
+    },
+    "E]_O": {
+      "rank": 2,
+      "deletion_mask": 12
+    },
+    "EQKo": {
+      "rank": 2,
+      "deletion_mask": 48
+    },
+    "EsCW": {
+      "rank": 2,
+      "deletion_mask": 33
+    },
+    "EKaW": {
+      "rank": 2,
+      "deletion_mask": 24
+    },
+    "EJe?": {
+      "rank": 2,
+      "deletion_mask": 20
+    },
+    "EBy?": {
+      "rank": 3,
+      "deletion_mask": 7
+    },
+    "Ehd?": {
+      "rank": 2,
+      "deletion_mask": 20
+    },
+    "EhEG": {
+      "rank": 3,
+      "deletion_mask": 42
+    },
+    "EJaG": {
+      "rank": 2,
+      "deletion_mask": 40
+    },
+    "E~A?": {
+      "rank": 2,
+      "deletion_mask": 12
+    },
+    "EzW?": {
+      "rank": 3,
+      "deletion_mask": 25
+    },
+    "Ejs?": {
+      "rank": 2,
+      "deletion_mask": 24
+    },
+    "Ev@_": {
+      "rank": 3,
+      "deletion_mask": 41
+    },
+    "EB{G": {
+      "rank": 2,
+      "deletion_mask": 24
+    },
+    "EhX_": {
+      "rank": 2,
+      "deletion_mask": 48
+    },
+    "E^_O": {
+      "rank": 2,
+      "deletion_mask": 12
+    },
+    "EJwG": {
+      "rank": 2,
+      "deletion_mask": 24
+    },
+    "E`Xg": {
+      "rank": 2,
+      "deletion_mask": 48
+    },
+    "E~?G": {
+      "rank": 2,
+      "deletion_mask": 12
+    },
+    "EtaG": {
+      "rank": 2,
+      "deletion_mask": 40
+    },
+    "Eht?": {
+      "rank": 2,
+      "deletion_mask": 20
+    },
+    "EtoO": {
+      "rank": 2,
+      "deletion_mask": 24
+    },
+    "EB}?": {
+      "rank": 3,
+      "deletion_mask": 7
+    },
+    "EXSg": {
+      "rank": 3,
+      "deletion_mask": 42
+    },
+    "Eld?": {
+      "rank": 2,
+      "deletion_mask": 20
+    },
+    "EJy?": {
+      "rank": 3,
+      "deletion_mask": 7
+    },
+    "Exd?": {
+      "rank": 3,
+      "deletion_mask": 22
+    },
+    "EYOw": {
+      "rank": 3,
+      "deletion_mask": 28
+    },
+    "ERUO": {
+      "rank": 3,
+      "deletion_mask": 52
+    },
+    "EZEG": {
+      "rank": 3,
+      "deletion_mask": 44
+    },
+    "ElEG": {
+      "rank": 3,
+      "deletion_mask": 42
+    },
+    "EheO": {
+      "rank": 3,
+      "deletion_mask": 52
+    },
+    "E{CW": {
+      "rank": 2,
+      "deletion_mask": 36
+    },
+    "E~@_": {
+      "rank": 3,
+      "deletion_mask": 41
+    },
+    "El{?": {
+      "rank": 3,
+      "deletion_mask": 26
+    },
+    "E~a?": {
+      "rank": 2,
+      "deletion_mask": 12
+    },
+    "E~_O": {
+      "rank": 2,
+      "deletion_mask": 12
+    },
+    "EzW_": {
+      "rank": 3,
+      "deletion_mask": 25
+    },
+    "Ejt?": {
+      "rank": 2,
+      "deletion_mask": 24
+    },
+    "EjsG": {
+      "rank": 2,
+      "deletion_mask": 24
+    },
+    "Ez`_": {
+      "rank": 3,
+      "deletion_mask": 41
+    },
+    "Eju?": {
+      "rank": 3,
+      "deletion_mask": 21
+    },
+    "Ev`_": {
+      "rank": 3,
+      "deletion_mask": 41
+    },
+    "EXSw": {
+      "rank": 3,
+      "deletion_mask": 42
+    },
+    "E~AG": {
+      "rank": 3,
+      "deletion_mask": 44
+    },
+    "Er`o": {
+      "rank": 3,
+      "deletion_mask": 41
+    },
+    "EB}G": {
+      "rank": 3,
+      "deletion_mask": 38
+    },
+    "Exe_": {
+      "rank": 3,
+      "deletion_mask": 50
+    },
+    "E?~o": {
+      "rank": 4,
+      "deletion_mask": 15
+    },
+    "EhMg": {
+      "rank": 3,
+      "deletion_mask": 50
+    },
+    "EyUG": {
+      "rank": 3,
+      "deletion_mask": 44
+    },
+    "Ele_": {
+      "rank": 3,
+      "deletion_mask": 50
+    },
+    "EJyG": {
+      "rank": 3,
+      "deletion_mask": 38
+    },
+    "EhdW": {
+      "rank": 3,
+      "deletion_mask": 52
+    },
+    "EhNG": {
+      "rank": 3,
+      "deletion_mask": 42
+    },
+    "Ehf_": {
+      "rank": 3,
+      "deletion_mask": 52
+    },
+    "EhUg": {
+      "rank": 3,
+      "deletion_mask": 42
+    },
+    "En{?": {
+      "rank": 3,
+      "deletion_mask": 26
+    },
+    "E~H_": {
+      "rank": 3,
+      "deletion_mask": 41
+    },
+    "E~`_": {
+      "rank": 3,
+      "deletion_mask": 41
+    },
+    "El{G": {
+      "rank": 3,
+      "deletion_mask": 26
+    },
+    "EZSw": {
+      "rank": 3,
+      "deletion_mask": 28
+    },
+    "E~@g": {
+      "rank": 3,
+      "deletion_mask": 44
+    },
+    "E?~w": {
+      "rank": 4,
+      "deletion_mask": 15
+    },
+    "E|e_": {
+      "rank": 3,
+      "deletion_mask": 50
+    },
+    "EyuG": {
+      "rank": 3,
+      "deletion_mask": 44
+    },
+    "EyVG": {
+      "rank": 3,
+      "deletion_mask": 52
+    },
+    "E~aG": {
+      "rank": 3,
+      "deletion_mask": 44
+    },
+    "ElfO": {
+      "rank": 3,
+      "deletion_mask": 52
+    },
+    "E^eG": {
+      "rank": 3,
+      "deletion_mask": 44
+    },
+    "E^MG": {
+      "rank": 3,
+      "deletion_mask": 44
+    },
+    "Exf_": {
+      "rank": 3,
+      "deletion_mask": 52
+    },
+    "EO~o": {
+      "rank": 4,
+      "deletion_mask": 15
+    },
+    "Ehew": {
+      "rank": 3,
+      "deletion_mask": 52
+    },
+    "Elf_": {
+      "rank": 3,
+      "deletion_mask": 52
+    },
+    "ElMg": {
+      "rank": 3,
+      "deletion_mask": 44
+    },
+    "EtTg": {
+      "rank": 3,
+      "deletion_mask": 42
+    },
+    "ElUg": {
+      "rank": 3,
+      "deletion_mask": 42
+    },
+    "E~{?": {
+      "rank": 3,
+      "deletion_mask": 28
+    },
+    "En{G": {
+      "rank": 3,
+      "deletion_mask": 26
+    },
+    "En}?": {
+      "rank": 3,
+      "deletion_mask": 26
+    },
+    "E_~w": {
+      "rank": 4,
+      "deletion_mask": 15
+    },
+    "EjtW": {
+      "rank": 3,
+      "deletion_mask": 52
+    },
+    "E^mG": {
+      "rank": 3,
+      "deletion_mask": 44
+    },
+    "E^Mg": {
+      "rank": 3,
+      "deletion_mask": 44
+    },
+    "EjvG": {
+      "rank": 3,
+      "deletion_mask": 56
+    },
+    "Elfo": {
+      "rank": 3,
+      "deletion_mask": 52
+    },
+    "Exv_": {
+      "rank": 3,
+      "deletion_mask": 52
+    },
+    "ErXw": {
+      "rank": 4,
+      "deletion_mask": 57
+    },
+    "Ehfw": {
+      "rank": 3,
+      "deletion_mask": 52
+    },
+    "EzNG": {
+      "rank": 3,
+      "deletion_mask": 44
+    },
+    "E^NG": {
+      "rank": 3,
+      "deletion_mask": 44
+    },
+    "EyUw": {
+      "rank": 4,
+      "deletion_mask": 29
+    },
+    "E~|?": {
+      "rank": 3,
+      "deletion_mask": 28
+    },
+    "E~Xo": {
+      "rank": 4,
+      "deletion_mask": 57
+    },
+    "En}G": {
+      "rank": 3,
+      "deletion_mask": 44
+    },
+    "E~wW": {
+      "rank": 4,
+      "deletion_mask": 39
+    },
+    "EyVw": {
+      "rank": 4,
+      "deletion_mask": 29
+    },
+    "ER~g": {
+      "rank": 3,
+      "deletion_mask": 56
+    },
+    "E}^G": {
+      "rank": 4,
+      "deletion_mask": 46
+    },
+    "Ep~o": {
+      "rank": 4,
+      "deletion_mask": 15
+    },
+    "El^g": {
+      "rank": 3,
+      "deletion_mask": 56
+    },
+    "E~{W": {
+      "rank": 4,
+      "deletion_mask": 39
+    },
+    "E~z_": {
+      "rank": 4,
+      "deletion_mask": 60
+    },
+    "Ep~w": {
+      "rank": 4,
+      "deletion_mask": 15
+    },
+    "E~^G": {
+      "rank": 4,
+      "deletion_mask": 46
+    },
+    "EznW": {
+      "rank": 4,
+      "deletion_mask": 54
+    },
+    "E~~G": {
+      "rank": 4,
+      "deletion_mask": 60
+    },
+    "E~nW": {
+      "rank": 4,
+      "deletion_mask": 54
+    },
+    "Ez~w": {
+      "rank": 4,
+      "deletion_mask": 54
+    },
+    "E~~w": {
+      "rank": 4,
+      "deletion_mask": 60
+    }
+  }
+}

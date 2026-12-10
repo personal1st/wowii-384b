@@ -1,0 +1,2061 @@
+{
+  "stages": {
+    "triples": 1223,
+    "budget": 117,
+    "quadruples": 28
+  },
+  "stage_by_matching_size": {
+    "H^~u^VU": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H^~u^fM": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H^~vUnM": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H^~v]fL": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H^~v]rF": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H^~v]zB": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H^~ve^M": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H^~~eVF": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H^~~e^B": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "Hr~~vbp": [
+      "triples",
+      "triples",
+      "triples",
+      "budget"
+    ],
+    "Hr~~vjo": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "Hr~~~bo": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "Hvx~vjk": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "Hv|vnZk": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "Hv|~nRd": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "Hv|~vJd": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "Hv~fnX{": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "Hv~r~Vc": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "Hv~r~Za": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "Hv~vVL{": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "Hv~vZza": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "Hv~vZ~_": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "Hv~v^Pt": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "Hv~v^dk": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "Hv~v^pe": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "Hv~vfXm": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "Hv~vvHl": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "Hv~zvNa": [
+      "quadruples",
+      "quadruples",
+      "triples",
+      "triples"
+    ],
+    "Hv~z~F`": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "Hv~~b^a": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "Hv~~fDl": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "Hv~~fPf": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "Hv~~fTe": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "Hv~~rN`": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "Hv~~vHb": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "Hv~~vL`": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H}N~vrw": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H}l~vjk": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H}n~v`x": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H}n~vpw": [
+      "triples",
+      "triples",
+      "triples",
+      "budget"
+    ],
+    "H}q|r|}": [
+      "triples",
+      "triples",
+      "triples",
+      "budget"
+    ],
+    "H}}~jzo": [
+      "quadruples",
+      "quadruples",
+      "triples",
+      "triples"
+    ],
+    "H}}~nhw": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H}}~vhs": [
+      "quadruples",
+      "quadruples",
+      "triples",
+      "triples"
+    ],
+    "H}~tzzo": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H}~vdxy": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H}~vlpx": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H}~vtxs": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H}~vvg{": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H}~|rno": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H}~|~`q": [
+      "quadruples",
+      "quadruples",
+      "triples",
+      "triples"
+    ],
+    "H}~|~do": [
+      "budget",
+      "quadruples",
+      "triples",
+      "triples"
+    ],
+    "H}~~`~o": [
+      "quadruples",
+      "quadruples",
+      "triples",
+      "triples"
+    ],
+    "H}~~dpr": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H}~~dts": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H}~~dxq": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H}~~f_z": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H}~~fc{": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H}~~thp": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H}~~thq": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H}~~tlo": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H}~~v_t": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H}~~v_u": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H}~~vgq": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H}~~vko": [
+      "budget",
+      "budget",
+      "triples",
+      "triples"
+    ],
+    "H}~~|`p": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H}~~~_p": [
+      "budget",
+      "budget",
+      "triples",
+      "triples"
+    ],
+    "H~qz~ZY": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~qz~rM": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~r~tpx": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~s~nZk": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~unnX{": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~uv^X{": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~uz~Za": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~u~VL{": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~u~^Pt": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~u~fXm": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~u~vHl": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~y[z~e": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~y^nX{": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~yy~NY": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~yy~fM": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~yzmvM": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~yzunM": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~yz}jJ": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~yz}rF": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~zTY{~": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~zTZ}]": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~zTz~K": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~zT}\\{": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~zT~X]": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~zUX{~": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~zV\\x{": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~zX~NY": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~zX~fM": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~z\\q}f": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~z\\rmN": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~z\\s|f": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~z\\ulm": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~z\\vL]": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~z\\zng": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~z\\zvD": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~z\\zzB": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~z\\zza": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~z\\zzo": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~z\\z~_": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~z\\~D\\": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~z\\~HZ": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~z\\~Lw": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~z\\~`N": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~z\\~hi": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~z\\~pe": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~z^Lxy": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~z^dxm": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~z^lpl": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~z^nO|": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~z^thl": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~z^txs": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~z^vG|": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~z^vg{": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~zcy{~": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~zcz}]": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~zd}x]": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~zex}\\": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~ze|w^": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~ze|x]": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~ze|x{": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~ze||[": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~ze}w}": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~zu|px": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~z}tpr": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~z}ttw": [
+      "quadruples",
+      "quadruples",
+      "triples",
+      "triples"
+    ],
+    "H~z}|pw": [
+      "budget",
+      "quadruples",
+      "triples",
+      "triples"
+    ],
+    "H~z~eoz": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~z~uox": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~z~uo{": [
+      "budget",
+      "quadruples",
+      "triples",
+      "triples"
+    ],
+    "H~z~uww": [
+      "budget",
+      "quadruples",
+      "triples",
+      "triples"
+    ],
+    "H~z~vo[": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~z~}ow": [
+      "budget",
+      "budget",
+      "triples",
+      "triples"
+    ],
+    "H~}^NL{": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~}^nHl": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~}r]nM": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~}rm^M": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~}zmVF": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~}zuNF": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~Nlxs": [
+      "quadruples",
+      "quadruples",
+      "triples",
+      "triples"
+    ],
+    "H~~Nng{": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~VLxm": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~V\\hl": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~V^G|": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~VlXl": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~X~Na": [
+      "quadruples",
+      "quadruples",
+      "triples",
+      "triples"
+    ],
+    "H~~\\j^a": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~\\nLi": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~\\nTe": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~\\vLe": [
+      "quadruples",
+      "quadruples",
+      "triples",
+      "triples"
+    ],
+    "H~~\\zN`": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~\\~Hb": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~^Dlm": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~^Lhj": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~^Lpf": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~^NC|": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~^NGz": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~^dXf": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~^fGn": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~`}nM": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~czmN": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~c}lm": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~c~L]": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~dm\\]": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~dy~D": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~d}L\\": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~d}hN": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~eh}N": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~el[^": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~el\\]": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~el|M": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~em[}": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~ex~c": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~e|hl": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~e|lk": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~e|xe": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~e|xs": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~e||c": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~e~K{": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~e~gm": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~fK{^": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~fK|]": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~fMw}": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~fmW|": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~fmw{": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~mh~o": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~mllw": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~mthr": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~mtls": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~m|hp": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~m|hq": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~m|lo": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~m~_u": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~m~gq": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~nc|s": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~nek{": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~newu": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~nkxp": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~nmgx": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~nmot": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~nn_\\": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~nugt": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~p}VF": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~sz^a": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~s~Te": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~tY~B": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~t]TV": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~t]dN": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~tuLN": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~uX~B": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~uX~a": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~uX~o": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~u\\TV": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~u\\\\R": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~u\\\\q": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~u\\dN": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~u\\tF": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~u\\te": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~u]Sv": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~u][r": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~u^C^": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~u^Su": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~u^cm": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~ud\\m": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~utXf": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~ut\\e": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~uvKm": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~ux^`": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~u|Td": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~u|Xb": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~u|\\`": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~u~Cl": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~u~Of": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~vE[}": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~vSlN": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~vS|F": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~vS|e": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~vS|s": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~vS|w": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~vUK^": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~vUK|": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~vUWv": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~vUc|": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~vUgn": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~vUgz": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~vUkN": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~vUkm": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~vUk{": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~vUov": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~vU{e": [
+      "budget",
+      "budget",
+      "triples",
+      "triples"
+    ],
+    "H~~vVG^": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~vVK]": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~vW~`": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~v[xb": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~v[xp": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~v[|`": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~v[|o": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~v]cl": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~v]c{": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~v]of": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~v]ot": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~v]ou": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~v]ox": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~v]o{": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~v]ss": [
+      "budget",
+      "budget",
+      "triples",
+      "triples"
+    ],
+    "H~~v]wb": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~v]wq": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~v]ww": [
+      "budget",
+      "budget",
+      "triples",
+      "triples"
+    ],
+    "H~~v]{o": [
+      "budget",
+      "budget",
+      "budget",
+      "budget"
+    ],
+    "H~~v^_N": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~v^_]": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~v^c[": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~v^oU": [
+      "budget",
+      "budget",
+      "triples",
+      "triples"
+    ],
+    "H~~vc\\N": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~veWn": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~veWz": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~ve[N": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~ve[m": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~ve[{": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~vfO^": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~vfW]": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~vf[M": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~vuWt": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~vuW{": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~vvG\\": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~vvW[": [
+      "budget",
+      "budget",
+      "triples",
+      "triples"
+    ],
+    "H~~{~Db": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~}\\dq": [
+      "quadruples",
+      "quadruples",
+      "triples",
+      "triples"
+    ],
+    "H~~}^cq": [
+      "budget",
+      "quadruples",
+      "triples",
+      "triples"
+    ],
+    "H~~}dTf": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~}tLb": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~}vCf": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~~C|q": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~~Ecn": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~~Ecz": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~~FC^": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~~Moy": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~~Slp": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~~Uct": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~~Ucu": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~~Ugr": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~~Ukq": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~~VcU": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~~]_r": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~~]cp": [
+      "budget",
+      "budget",
+      "triples",
+      "triples"
+    ],
+    "H~~~^_R": [
+      "budget",
+      "budget",
+      "triples",
+      "triples"
+    ],
+    "H~~~c\\b": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~~c\\p": [
+      "quadruples",
+      "quadruples",
+      "triples",
+      "triples"
+    ],
+    "H~~~eSf": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~~eSt": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~~eSu": [
+      "budget",
+      "budget",
+      "triples",
+      "triples"
+    ],
+    "H~~~eSx": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~~eWr": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~~eWy": [
+      "budget",
+      "budget",
+      "triples",
+      "triples"
+    ],
+    "H~~~e[b": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~~e[q": [
+      "budget",
+      "budget",
+      "triples",
+      "triples"
+    ],
+    "H~~~e[w": [
+      "budget",
+      "budget",
+      "triples",
+      "triples"
+    ],
+    "H~~~fCN": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~~fC\\": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~~fC]": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~~fOV": [
+      "triples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~~fOZ": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~~fO]": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~~fSF": [
+      "budget",
+      "budget",
+      "triples",
+      "triples"
+    ],
+    "H~~~fSU": [
+      "budget",
+      "budget",
+      "budget",
+      "triples"
+    ],
+    "H~~~fS[": [
+      "budget",
+      "budget",
+      "budget",
+      "triples"
+    ],
+    "H~~~f_N": [
+      "quadruples",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~~mOx": [
+      "budget",
+      "budget",
+      "triples",
+      "triples"
+    ],
+    "H~~~mSw": [
+      "budget",
+      "budget",
+      "triples",
+      "triples"
+    ],
+    "H~~~nOX": [
+      "budget",
+      "budget",
+      "budget",
+      "triples"
+    ],
+    "H~~~nOY": [
+      "budget",
+      "budget",
+      "triples",
+      "triples"
+    ],
+    "H~~~uGr": [
+      "budget",
+      "budget",
+      "triples",
+      "triples"
+    ],
+    "H~~~uKp": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~~v?V": [
+      "budget",
+      "triples",
+      "triples",
+      "triples"
+    ],
+    "H~~~vGR": [
+      "budget",
+      "budget",
+      "budget",
+      "triples"
+    ],
+    "H~~~vGX": [
+      "budget",
+      "budget",
+      "triples",
+      "triples"
+    ]
+  }
+}
