@@ -1,0 +1,977 @@
+{
+  "maximum": 33,
+  "missing_graph_edges": 22,
+  "code": 4126411749340,
+  "surviving_degrees": [
+    7,
+    6,
+    4,
+    4,
+    4,
+    4,
+    3,
+    3,
+    3,
+    3,
+    3
+  ],
+  "distinct_sorted_labellings": 1440,
+  "degree_multiplicities": {
+    "3": 5,
+    "4": 4,
+    "6": 1,
+    "7": 1
+  },
+  "profiles": [
+    {
+      "degrees": [
+        9,
+        8,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 5661,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "f5e7ff3a1b3663179a631f409f678dca1f63d4604d7d75c926e838dad493b09e"
+    },
+    {
+      "degrees": [
+        9,
+        7,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 5903,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "c19079e3d2e14b1ee46b29f66903d68973bf4c73772cf07c7ef7291b417586b1"
+    },
+    {
+      "degrees": [
+        9,
+        6,
+        5,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6068,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "e959c3dec9bc7fceddb82a5103406a5057c46fb5b1c4a35c9b2169aea9430f29"
+    },
+    {
+      "degrees": [
+        9,
+        6,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6137,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "3f325654651ffb22d86b27a3137f8f180591135ffcad322e3bc5f223b9120902"
+    },
+    {
+      "degrees": [
+        9,
+        5,
+        5,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6233,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "95a51d52958223e64e5220e22ea3cf34f02fae1d41c8006088b91036163a7bdc"
+    },
+    {
+      "degrees": [
+        9,
+        5,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6302,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "b9220e7013256173bb4e42bcf33f9fc111395a4834e1a38e55d07bd2e44404e2"
+    },
+    {
+      "degrees": [
+        9,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6371,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "02a6136f4a38ff760306a44618626ccd5e9510e003762da536bcae69d862b674"
+    },
+    {
+      "degrees": [
+        8,
+        8,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 5862,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "92296fd243e1c569097ac912fb476c95e87d3478798cccfcc4d0968e36ec0c4b"
+    },
+    {
+      "degrees": [
+        8,
+        7,
+        5,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6035,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "f113ece265359d68df0b3b5a02f74547f6f41e4dac00b0fbf7944638e4e498cb"
+    },
+    {
+      "degrees": [
+        8,
+        7,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6104,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "44604695093183a38c578e626ed863e26adfc7d3ed7bc63790dd6c965f7a5b51"
+    },
+    {
+      "degrees": [
+        8,
+        6,
+        6,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6104,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "e00d4220b21c08ebedb633579dc309e6e410fdd9ae3f6b7b494b327572b39df7"
+    },
+    {
+      "degrees": [
+        8,
+        6,
+        5,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6269,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "e7ca74f651cc211b82b60b479802627a396186bec639e0454b9bd8a07151dc51"
+    },
+    {
+      "degrees": [
+        8,
+        6,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6338,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "5893e4d417399d8033e4f1ef84008c241691cfb2a4ec9450d5ed55aaabe849ab"
+    },
+    {
+      "degrees": [
+        8,
+        5,
+        5,
+        5,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6365,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "a04caa02a2631b8c42ed8ff58371c41ae70f554962802376fbf7cdced1673a88"
+    },
+    {
+      "degrees": [
+        8,
+        5,
+        5,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6434,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "2506958be02cc0d752d661fd48fa586bed59fcb48c1a586b4e4c87907cb32fca"
+    },
+    {
+      "degrees": [
+        8,
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6503,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "9583878b7e7951fa5b879c7d0ddc8238b9c09f2785baf4fa5d4f820488a0b9e9"
+    },
+    {
+      "degrees": [
+        8,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6572,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "7279e39ad35ff65ac8a19106da19bb5b86c1464f1f4f47d2b85fb03a81413bd8"
+    },
+    {
+      "degrees": [
+        7,
+        7,
+        6,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6112,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "10082e424804855f086f2b327693afc011b8e9119afd440db57ae4d5092693e7"
+    },
+    {
+      "degrees": [
+        7,
+        7,
+        5,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6277,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "d064c21458911b33a46ecd5e9f32940d1380d914cfa7dd5b005d02c6c53b07e4"
+    },
+    {
+      "degrees": [
+        7,
+        7,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6346,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "b7523a5614177891ed979171f552d22a9540174926d0b3f51e167a9ee1982179"
+    },
+    {
+      "degrees": [
+        7,
+        6,
+        6,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6346,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "582cd2bd052f41613078ea8a0227d10df6f9b85b575839ba2852b9befad65fdb"
+    },
+    {
+      "degrees": [
+        7,
+        6,
+        5,
+        5,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6442,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "5b3f4a7174226d8580f78460b79b0ea5ff946cdb92ae762a6d15bbfbbc6606dc"
+    },
+    {
+      "degrees": [
+        7,
+        6,
+        5,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6511,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "ea3ddfc970339c5ce1ca07cf7be91eda56b4eb977f30ae1d7c0ef7f51745e0a1"
+    },
+    {
+      "degrees": [
+        7,
+        6,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 8020,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 1440,
+      "cnf_sha256": "555500d8fcc4fb0f997ea37953c4418c2d69541be1326eff470f5ce4a6e063cf"
+    },
+    {
+      "degrees": [
+        7,
+        5,
+        5,
+        5,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6607,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "65780bd3722ca64489e77932aa24cef188e7106788b6bb0aa1576d08f7292ef1"
+    },
+    {
+      "degrees": [
+        7,
+        5,
+        5,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6676,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "59b46e903571935c8957a344e34ffa8e5885e531499172138d6b90c2d96c352d"
+    },
+    {
+      "degrees": [
+        7,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6745,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "7e08f75442c751d0b7d279487b4f8aaa73de5a1aa36f97c7c11d58b86f9c7e5b"
+    },
+    {
+      "degrees": [
+        7,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6814,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "c26600d3deede442441a55ccd0e7f8b905912534b1e5b97788fe1a2764f346af"
+    },
+    {
+      "degrees": [
+        6,
+        6,
+        6,
+        5,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6511,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "9782fb8a73dc4841751c5ae71726e688d7565bcb41e2f3e8df6e1426c49e9720"
+    },
+    {
+      "degrees": [
+        6,
+        6,
+        6,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6580,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "7c737e23da71ec41b8b600c197a2287bdbd6802858742b410f9c7cc3a34dca75"
+    },
+    {
+      "degrees": [
+        6,
+        6,
+        5,
+        5,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6676,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "6f07ded7f07616816ad747bbe054dc63683f76bc2c75086947156d2cc852ea4c"
+    },
+    {
+      "degrees": [
+        6,
+        6,
+        5,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6745,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "b03a314076c1bb9eb04df411a524906f0f4862f354e3cdcd44569965c4b86a99"
+    },
+    {
+      "degrees": [
+        6,
+        6,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6814,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "b7ec8b225f3c28e6a9b788feb7406c260ebaf010ceb5a19b928a4d152652f5c7"
+    },
+    {
+      "degrees": [
+        6,
+        5,
+        5,
+        5,
+        5,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6772,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "c9d30161600b9ebea35e632b160ea13ca78358305aa7605a643b6111c77da96e"
+    },
+    {
+      "degrees": [
+        6,
+        5,
+        5,
+        5,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6841,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "b80be36ced0892e18210d46d07d2266ac538216a3b5a2ecf6fb348c6876e4a65"
+    },
+    {
+      "degrees": [
+        6,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6910,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "33d2f57b89ae02c633f1708b2295fa0b90925f429026079dca952d4df8a5cb76"
+    },
+    {
+      "degrees": [
+        6,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6979,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "232f1328cde2f987e930729c84f46a21fa4db9bc798950d1e57f7f906749b0fc"
+    },
+    {
+      "degrees": [
+        6,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3
+      ],
+      "clauses": 7048,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "fcb8c1e86c4cc5bdadbc56bd048b3019c28a8769eb3b9dc41b88b0c1e9d14ebd"
+    },
+    {
+      "degrees": [
+        5,
+        5,
+        5,
+        5,
+        5,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6937,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "89a85666f53eaf8213df40a54cacd7b80d923ca7288dd6009da95393e2784da2"
+    },
+    {
+      "degrees": [
+        5,
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 7006,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "111924ac65a556843b4b76b86289cdbedda1d6c5bc9e9c27ad3efc1fae5465b3"
+    },
+    {
+      "degrees": [
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3
+      ],
+      "clauses": 7075,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "8ed45e416205f86fed84dfee798c8a2de58f2cd343aaca8137c97fa6d46821b6"
+    },
+    {
+      "degrees": [
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3
+      ],
+      "clauses": 7144,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "0b040268fafc7d459fe79be75356fd8a9f93dc14f2d1a71149d406627a21d058"
+    },
+    {
+      "degrees": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3
+      ],
+      "clauses": 7213,
+      "fixed_root_neighbours": [],
+      "blocked_labellings": 0,
+      "cnf_sha256": "18c5e9d652e1787e2307b11b0105f142dee96af37e4a9b1351151a3366191ae1"
+    },
+    {
+      "degrees": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "clauses": 7286,
+      "fixed_root_neighbours": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "blocked_labellings": 0,
+      "cnf_sha256": "dfd7654a2a029800e576a7094e4a174386c1f7f30f2530d834160cf280be8b5c"
+    }
+  ],
+  "exterior": {
+    "supported_fours": 153,
+    "co_retained_pairs": 54,
+    "uncovered_pair": [
+      0,
+      1
+    ],
+    "its_cone_common_neighbours": [
+      2,
+      3,
+      4,
+      5,
+      7,
+      8,
+      11
+    ],
+    "four_point_cover": [
+      [
+        0,
+        2,
+        4,
+        10
+      ],
+      [
+        0,
+        3,
+        8,
+        9
+      ],
+      [
+        1,
+        3,
+        5,
+        10
+      ],
+      [
+        1,
+        4,
+        6,
+        9
+      ],
+      [
+        0,
+        6,
+        7,
+        10
+      ],
+      [
+        2,
+        4,
+        7,
+        8
+      ],
+      [
+        2,
+        5,
+        9,
+        10
+      ],
+      [
+        1,
+        7,
+        8,
+        9
+      ],
+      [
+        0,
+        4,
+        5,
+        9
+      ],
+      [
+        1,
+        2,
+        6,
+        10
+      ],
+      [
+        2,
+        3,
+        4,
+        11
+      ],
+      [
+        3,
+        5,
+        6,
+        10
+      ],
+      [
+        3,
+        5,
+        7,
+        10
+      ],
+      [
+        5,
+        8,
+        10,
+        11
+      ],
+      [
+        0,
+        6,
+        8,
+        9
+      ]
+    ]
+  }
+}

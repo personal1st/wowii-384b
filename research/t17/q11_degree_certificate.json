@@ -1,0 +1,694 @@
+{
+  "35": [
+    {
+      "degrees": [
+        9,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 3758,
+      "cnf_sha256": "caf00d4993fc42334d0222df45cd885033ff8494b5c41a15973af2b88b91eabe"
+    },
+    {
+      "degrees": [
+        8,
+        5,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 3890,
+      "cnf_sha256": "ec27fa353f6fbe55a4249be43dd10b9aa886ce997f3cb692e7cdc4631dca38f1"
+    },
+    {
+      "degrees": [
+        8,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 3959,
+      "cnf_sha256": "b7c22b6c0f3e528be6fc514e1a055567e32aca580f7b005230025a2efe261616"
+    },
+    {
+      "degrees": [
+        7,
+        6,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 3967,
+      "cnf_sha256": "250773edda66217955dac1add2f588bbbd75ec875e42e85845b8c1f4ab15ae09"
+    },
+    {
+      "degrees": [
+        7,
+        5,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 4132,
+      "cnf_sha256": "a30d67e9222d15d817d512754dc65560b2d0da47aa29260fab647ccc4a070841"
+    },
+    {
+      "degrees": [
+        7,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 4201,
+      "cnf_sha256": "45138256e1513ada6cd427835070ce6b4b1c42c3ac1ed24ff32ea2d0bf6ac70a"
+    },
+    {
+      "degrees": [
+        6,
+        6,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 4201,
+      "cnf_sha256": "df65d16d278698fc53c0a5e5aaca11b0fa5c5ac384fe3040fcadb726f3edf156"
+    },
+    {
+      "degrees": [
+        6,
+        5,
+        5,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 4297,
+      "cnf_sha256": "1fc328d334c1bce8861c6ced7e20b31cba80d2ce6716505a34b8a49063a9d563"
+    },
+    {
+      "degrees": [
+        6,
+        5,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 4366,
+      "cnf_sha256": "9b00dc670a231d8ea72daee0c10d073ebf288393393862f08e34e9ae6f42acd9"
+    },
+    {
+      "degrees": [
+        6,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 4435,
+      "cnf_sha256": "c441f04696bd3a080be872a7426b9c220cb7798b3ccc2a4716871df04d4fb0d8"
+    },
+    {
+      "degrees": [
+        5,
+        5,
+        5,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 4462,
+      "cnf_sha256": "cacb115b5f54d6993de2df46fd96b943da2e8f278ac52c34833dfb54bd8ed3b4"
+    },
+    {
+      "degrees": [
+        5,
+        5,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 4531,
+      "cnf_sha256": "d41210e383b18ec7bb6de84b71e70a9cbbc08bf6175a4577bea4d415aa2466be"
+    },
+    {
+      "degrees": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 4600,
+      "cnf_sha256": "3d8ceb97a87ffec7fa2fb127b6ab241e7348abc01c5e6d39ca562f24e3e961c4"
+    },
+    {
+      "degrees": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 4669,
+      "cnf_sha256": "f31cad5818834e7e045e3697b77bb343b194c5ceb2a3e61c81f4aafd31c9467c"
+    }
+  ],
+  "34": [
+    {
+      "degrees": [
+        9,
+        6,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 5903,
+      "cnf_sha256": "b32b04723f43c1bf61428e0636f0f84c0cae9aed72b432d74fdc30a9310764cc"
+    },
+    {
+      "degrees": [
+        9,
+        5,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6068,
+      "cnf_sha256": "b5502d16d9a95e41c95c8f99de55ffd8400bed395df14177e283a1bbb1d046ca"
+    },
+    {
+      "degrees": [
+        9,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6137,
+      "cnf_sha256": "597abf13dc9272556d95bba096ca59b5b5b3c55be0cdac32f8be79ca621bc737"
+    },
+    {
+      "degrees": [
+        8,
+        7,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 5870,
+      "cnf_sha256": "ccfe3a348ff3b33dd870ddf0823e4494612b8c5cf6c797eb140dc1edbbacd14b"
+    },
+    {
+      "degrees": [
+        8,
+        6,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6104,
+      "cnf_sha256": "a8077d921c8d77f7e8ee1d42d1c0e4068e7c8aba51def16c1f2303e744f2536b"
+    },
+    {
+      "degrees": [
+        8,
+        5,
+        5,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6200,
+      "cnf_sha256": "2781f6a79e1e7dd6361d4f5da797b8f0c2dee77c636d4468918045b49f5fdf17"
+    },
+    {
+      "degrees": [
+        8,
+        5,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6269,
+      "cnf_sha256": "cb48ab73318ffde5a1e2f455820ebcac99fe84cad4d8c5ddad85e64e691bb29a"
+    },
+    {
+      "degrees": [
+        8,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6338,
+      "cnf_sha256": "8b0474074fc570d6dc3816299e0a93e674d573355eff71d42ab2e9659e0be578"
+    },
+    {
+      "degrees": [
+        7,
+        7,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6112,
+      "cnf_sha256": "768bc0bf44ae5d789ee7066838f3a0696f07bfebcdee91b985b690bcb515a099"
+    },
+    {
+      "degrees": [
+        7,
+        6,
+        5,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6277,
+      "cnf_sha256": "6e6ffe0aa33d491d06da95d783eb3e1bfa06d38feb4f1faf5d3d4952d782919b"
+    },
+    {
+      "degrees": [
+        7,
+        6,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6346,
+      "cnf_sha256": "dd9141c838c601b4f80e26e2d238fbdf8a39369f46340fe4f0fb30cf911a3a38"
+    },
+    {
+      "degrees": [
+        7,
+        5,
+        5,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6442,
+      "cnf_sha256": "d77e7d950c9f37b73575f68fc32b91ec6bc9c05bb8e7c686982a69626991b5ec"
+    },
+    {
+      "degrees": [
+        7,
+        5,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6511,
+      "cnf_sha256": "d27ba5d9338a464577c7166f525730e055745bd237ebeed1447297de1f455d82"
+    },
+    {
+      "degrees": [
+        7,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6580,
+      "cnf_sha256": "43d2891ca2cbc10259262ff808cc682fd98feb121853041bd1bccb61fa347529"
+    },
+    {
+      "degrees": [
+        6,
+        6,
+        6,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6346,
+      "cnf_sha256": "3e3b73a8f30632e1ede49855c663fadaa721696314ad6f88f0538ae0e70a03c9"
+    },
+    {
+      "degrees": [
+        6,
+        6,
+        5,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6511,
+      "cnf_sha256": "ef614e2ac1b40c1433985a2c6c2058f7e96abf5c37daab076e985c27a325805d"
+    },
+    {
+      "degrees": [
+        6,
+        6,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6580,
+      "cnf_sha256": "cf4386296b46a77fd7bd798d33e89372f2066c27df6c1dda5027e5aa5547368f"
+    },
+    {
+      "degrees": [
+        6,
+        5,
+        5,
+        5,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6607,
+      "cnf_sha256": "77053e2a7ff1d4e9d75a43b6a9d2dc114cd1e43fd1a4409acc7be6060eda2408"
+    },
+    {
+      "degrees": [
+        6,
+        5,
+        5,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6676,
+      "cnf_sha256": "6ebcf2a10f8f8296b7648731d900b4eb993620e0d7dd8097962b296deb39db3e"
+    },
+    {
+      "degrees": [
+        6,
+        5,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6745,
+      "cnf_sha256": "f154511109b5fc82dd26cf9b963af71add4d6f5bdf8a8a5f214f769b11de07fb"
+    },
+    {
+      "degrees": [
+        6,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6814,
+      "cnf_sha256": "1bfb1e2d8ab92ff993ebc0bd8748119b8dbb11f680a830cd47a755f905dcc62e"
+    },
+    {
+      "degrees": [
+        5,
+        5,
+        5,
+        5,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6772,
+      "cnf_sha256": "0bdf8107bef0139dc228be414cdc4f92a12c7a30ab060427fe01e833b9968c86"
+    },
+    {
+      "degrees": [
+        5,
+        5,
+        5,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6841,
+      "cnf_sha256": "fa0ae2576a5fac453ccc8ee777af4dc3b2c216c343bffbc5f62e6722c913b932"
+    },
+    {
+      "degrees": [
+        5,
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6910,
+      "cnf_sha256": "2c3fe1b99d95ccc6ebb19b2e22fb4be9e47b610384319c843502970cd986988e"
+    },
+    {
+      "degrees": [
+        5,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3,
+        3
+      ],
+      "clauses": 6979,
+      "cnf_sha256": "b55076576496540f04622669582e4a1aa097f8c4bd50a482ec9c03ea5ddbfcec"
+    },
+    {
+      "degrees": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        3,
+        3
+      ],
+      "clauses": 7048,
+      "cnf_sha256": "7ac8c7e7064793bbf65a9f9dccc4b540b134d0daa1857866b3d9a33f468dd41c"
+    }
+  ],
+  "positive_control": {
+    "maximum": 33,
+    "complement_code": 4126411749340,
+    "variables": 550,
+    "clauses": 6635,
+    "cnf_sha256": "61578e1525bd0d742f1a4f034bd6c8744d0fe5a4532231f14501be33926ba0a1",
+    "verified_model": true
+  }
+}
