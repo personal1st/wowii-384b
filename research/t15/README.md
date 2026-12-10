@@ -89,3 +89,22 @@ cl /nologo /std:c++20 /O2 /EHsc /arch:AVX2 /Fo.lake\t15\ext.obj /Fe.lake\t15\ext
 ~~~
 
 回放按二进制与分片数据的哈希缓存已完成分片。全新工作目录会重新计算全部分片；再次运行时会比较每阶输入 SHA-256 和全部计数与保存的 JSON。
+
+### 核对原始运行的三个源码指纹
+
+15 档全量计算完成后，17 档验证器给共享头文件 `fast_witness.hpp` 增加了三个只读访问器 `vertex_tests`、`block_count`、`deletion_at`。15 档的 `extensions.cpp` 不调用它们。当前头文件的 SHA-256 为 `c626ce9d65c2a2218e016f40da3e1cf3ac199b188b7e920845b58197c3f8dc3c`。在项目根目录运行下面的 Python 代码，可以重建当时的源文件字节，并把全部三个文件与原始回执逐项对照。[运行时的源码与二进制指纹](run_receipt.json)
+
+```python
+from hashlib import sha256
+import json
+from pathlib import Path
+
+record = json.loads(Path("research/t15/run_receipt.json").read_bytes())
+for name, expected in record["source_sha256"].items():
+    source = Path(name).read_bytes()
+    if name == "research/t15/fast_witness.hpp":
+        start = source.index(b"    std::array<RowTest,max_order> vertex_tests(")
+        stop = source.index(b"    template<size_t N>", start)
+        source = source[:start] + source[stop:]
+    assert sha256(source).hexdigest() == expected, name
+```

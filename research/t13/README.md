@@ -69,9 +69,10 @@ Lean 另核验了上述外点邻数限制，以及核心路线中潜在反例有
 
 ## 复跑
 
-从项目根目录，在 Visual Studio 2022 x64 开发者命令行中编译。Linux 可用 `g++ -O3 -std=c++20 research/t13/extensions.cpp -o .lake/t13/extensions`，将下面的 `--checker` 参数改为该文件。输入目录已随项目保存，生成该目录的方法另附在邻域说明中。[图目录复现与校验](neighbourhoods.md)
+从项目根目录，在 Visual Studio 2022 x64 开发者命令行中编译。在 Linux 上先执行 `mkdir -p .lake/t13`，再用 `g++ -O3 -std=c++20 research/t13/extensions.cpp -o .lake/t13/extensions` 编译，将下面的 `--checker` 参数改为该文件。输入目录已随项目保存，生成该目录的方法另附在邻域说明中。[图目录复现与校验](neighbourhoods.md)
 
 ~~~cmd
+if not exist .lake\t13 mkdir .lake\t13
 cl /nologo /std:c++20 /O2 /EHsc /W4 /arch:AVX2 /Fo.lake\t13\extensions.obj /Fe.lake\t13\extensions.exe research\t13\extensions.cpp
 ~~~
 

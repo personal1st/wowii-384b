@@ -1,0 +1,1981 @@
+{
+  "all_neighbourhoods": 33,
+  "eligible_neighbourhoods": 29,
+  "exterior_classes": 156,
+  "stages": {
+    "matching_budget": 94,
+    "fixed_witness": 4232,
+    "joint_triples": 22,
+    "two_exterior_vertices": 176
+  },
+  "neighbourhoods": {
+    "H]~~~zo": {
+      "base_counts": [
+        8,
+        19,
+        19,
+        22,
+        22,
+        22,
+        22,
+        25,
+        25
+      ],
+      "cone_rank": 8,
+      "budget": 32,
+      "retained_triples": 72,
+      "pairs_covered": 32,
+      "fixed_witnesses": 152,
+      "nonmatching": {},
+      "matching": {
+        "E???": {
+          "edges": 0,
+          "minimum_cost_without_triple_constraints": 42,
+          "joint_prefixes": 0
+        },
+        "E??G": {
+          "edges": 1,
+          "minimum_cost_without_triple_constraints": 36,
+          "joint_prefixes": 0
+        },
+        "EC?G": {
+          "edges": 2,
+          "minimum_cost_without_triple_constraints": 33,
+          "joint_prefixes": 0
+        },
+        "EK?G": {
+          "edges": 3,
+          "minimum_cost_without_triple_constraints": 30,
+          "joint_prefixes": 25
+        }
+      }
+    },
+    "H]~vfzv": {
+      "base_counts": [
+        13,
+        13,
+        19,
+        22,
+        22,
+        22,
+        22,
+        24,
+        24
+      ],
+      "cone_rank": 8,
+      "budget": 35,
+      "retained_triples": 76,
+      "pairs_covered": 32,
+      "fixed_witnesses": 152,
+      "nonmatching": {},
+      "matching": {
+        "E???": {
+          "edges": 0,
+          "minimum_cost_without_triple_constraints": 42,
+          "joint_prefixes": 0
+        },
+        "E??G": {
+          "edges": 1,
+          "minimum_cost_without_triple_constraints": 36,
+          "joint_prefixes": 0
+        },
+        "EC?G": {
+          "edges": 2,
+          "minimum_cost_without_triple_constraints": 33,
+          "joint_prefixes": 20
+        },
+        "EK?G": {
+          "edges": 3,
+          "minimum_cost_without_triple_constraints": null,
+          "joint_prefixes": 0
+        }
+      }
+    },
+    "H]~~vru": {
+      "base_counts": [
+        13,
+        18,
+        18,
+        18,
+        22,
+        22,
+        22,
+        22,
+        23
+      ],
+      "cone_rank": 8,
+      "budget": 38,
+      "retained_triples": 82,
+      "pairs_covered": 34,
+      "fixed_witnesses": 152,
+      "nonmatching": {},
+      "matching": {
+        "E???": {
+          "edges": 0,
+          "minimum_cost_without_triple_constraints": 42,
+          "joint_prefixes": 0
+        },
+        "E??G": {
+          "edges": 1,
+          "minimum_cost_without_triple_constraints": 36,
+          "joint_prefixes": 21
+        },
+        "EC?G": {
+          "edges": 2,
+          "minimum_cost_without_triple_constraints": 33,
+          "joint_prefixes": 20
+        },
+        "EK?G": {
+          "edges": 3,
+          "minimum_cost_without_triple_constraints": null,
+          "joint_prefixes": 0
+        }
+      }
+    },
+    "H]~v~rx": {
+      "base_counts": [
+        13,
+        18,
+        19,
+        19,
+        22,
+        22,
+        22,
+        22,
+        24
+      ],
+      "cone_rank": 8,
+      "budget": 35,
+      "retained_triples": 92,
+      "pairs_covered": 34,
+      "fixed_witnesses": 152,
+      "nonmatching": {},
+      "matching": {
+        "E???": {
+          "edges": 0,
+          "minimum_cost_without_triple_constraints": 42,
+          "joint_prefixes": 0
+        },
+        "E??G": {
+          "edges": 1,
+          "minimum_cost_without_triple_constraints": 39,
+          "joint_prefixes": 0
+        },
+        "EC?G": {
+          "edges": 2,
+          "minimum_cost_without_triple_constraints": null,
+          "joint_prefixes": 0
+        },
+        "EK?G": {
+          "edges": 3,
+          "minimum_cost_without_triple_constraints": null,
+          "joint_prefixes": 0
+        }
+      }
+    },
+    "H]~vvzu": {
+      "base_counts": [
+        18,
+        18,
+        18,
+        18,
+        18,
+        22,
+        22,
+        22,
+        22
+      ],
+      "cone_rank": 8,
+      "budget": 38,
+      "retained_triples": 90,
+      "pairs_covered": 36,
+      "fixed_witnesses": 152,
+      "nonmatching": {},
+      "matching": {
+        "E???": {
+          "edges": 0,
+          "minimum_cost_without_triple_constraints": 42,
+          "joint_prefixes": 0
+        },
+        "E??G": {
+          "edges": 1,
+          "minimum_cost_without_triple_constraints": 39,
+          "joint_prefixes": 0
+        },
+        "EC?G": {
+          "edges": 2,
+          "minimum_cost_without_triple_constraints": null,
+          "joint_prefixes": 0
+        },
+        "EK?G": {
+          "edges": 3,
+          "minimum_cost_without_triple_constraints": null,
+          "joint_prefixes": 0
+        }
+      }
+    },
+    "H]v~~zw": {
+      "base_counts": [
+        12,
+        16,
+        18,
+        18,
+        22,
+        22,
+        23,
+        23,
+        24
+      ],
+      "cone_rank": 8,
+      "budget": 38,
+      "retained_triples": 80,
+      "pairs_covered": 34,
+      "fixed_witnesses": 152,
+      "nonmatching": {},
+      "matching": {
+        "E???": {
+          "edges": 0,
+          "minimum_cost_without_triple_constraints": 42,
+          "joint_prefixes": 0
+        },
+        "E??G": {
+          "edges": 1,
+          "minimum_cost_without_triple_constraints": 36,
+          "joint_prefixes": 244
+        },
+        "EC?G": {
+          "edges": 2,
+          "minimum_cost_without_triple_constraints": 33,
+          "joint_prefixes": 176
+        },
+        "EK?G": {
+          "edges": 3,
+          "minimum_cost_without_triple_constraints": 30,
+          "joint_prefixes": 176
+        }
+      }
+    },
+    "H]v~vzy": {
+      "base_counts": [
+        16,
+        18,
+        18,
+        18,
+        18,
+        22,
+        22,
+        23,
+        23
+      ],
+      "cone_rank": 8,
+      "budget": 38,
+      "retained_triples": 97,
+      "pairs_covered": 34,
+      "fixed_witnesses": 152,
+      "nonmatching": {},
+      "matching": {
+        "E???": {
+          "edges": 0,
+          "minimum_cost_without_triple_constraints": 42,
+          "joint_prefixes": 0
+        },
+        "E??G": {
+          "edges": 1,
+          "minimum_cost_without_triple_constraints": 36,
+          "joint_prefixes": 134
+        },
+        "EC?G": {
+          "edges": 2,
+          "minimum_cost_without_triple_constraints": 33,
+          "joint_prefixes": 112
+        },
+        "EK?G": {
+          "edges": 3,
+          "minimum_cost_without_triple_constraints": 30,
+          "joint_prefixes": 112
+        }
+      }
+    },
+    "H]r~~~w": {
+      "base_counts": [
+        11,
+        17,
+        17,
+        17,
+        22,
+        22,
+        24,
+        24,
+        24
+      ],
+      "cone_rank": 8,
+      "budget": 38,
+      "retained_triples": 80,
+      "pairs_covered": 36,
+      "fixed_witnesses": 152,
+      "nonmatching": {},
+      "matching": {
+        "E???": {
+          "edges": 0,
+          "minimum_cost_without_triple_constraints": 42,
+          "joint_prefixes": 0
+        },
+        "E??G": {
+          "edges": 1,
+          "minimum_cost_without_triple_constraints": 39,
+          "joint_prefixes": 0
+        },
+        "EC?G": {
+          "edges": 2,
+          "minimum_cost_without_triple_constraints": 36,
+          "joint_prefixes": 167
+        },
+        "EK?G": {
+          "edges": 3,
+          "minimum_cost_without_triple_constraints": null,
+          "joint_prefixes": 0
+        }
+      }
+    },
+    "H]r~vzz": {
+      "base_counts": [
+        17,
+        17,
+        17,
+        17,
+        17,
+        22,
+        22,
+        23,
+        23
+      ],
+      "cone_rank": 8,
+      "budget": 41,
+      "retained_triples": 85,
+      "pairs_covered": 36,
+      "fixed_witnesses": 152,
+      "nonmatching": {},
+      "matching": {
+        "E???": {
+          "edges": 0,
+          "minimum_cost_without_triple_constraints": 42,
+          "joint_prefixes": 0
+        },
+        "E??G": {
+          "edges": 1,
+          "minimum_cost_without_triple_constraints": 39,
+          "joint_prefixes": 142
+        },
+        "EC?G": {
+          "edges": 2,
+          "minimum_cost_without_triple_constraints": null,
+          "joint_prefixes": 0
+        },
+        "EK?G": {
+          "edges": 3,
+          "minimum_cost_without_triple_constraints": null,
+          "joint_prefixes": 0
+        }
+      }
+    },
+    "H^~~~~?": {
+      "base_counts": [
+        2,
+        22,
+        22,
+        27,
+        27,
+        27,
+        27,
+        27,
+        27
+      ],
+      "cone_rank": 8,
+      "budget": 8,
+      "excluded_initial_labels": true
+    },
+    "H]zvnnv": {
+      "base_counts": [
+        5,
+        20,
+        22,
+        22,
+        23,
+        26,
+        26,
+        26,
+        26
+      ],
+      "cone_rank": 8,
+      "budget": 20,
+      "excluded_initial_labels": true
+    },
+    "H]zn^nv": {
+      "base_counts": [
+        9,
+        14,
+        22,
+        22,
+        24,
+        24,
+        25,
+        25,
+        25
+      ],
+      "cone_rank": 8,
+      "budget": 26,
+      "retained_triples": 67,
+      "pairs_covered": 36,
+      "fixed_witnesses": 152,
+      "nonmatching": {},
+      "matching": {
+        "E???": {
+          "edges": 0,
+          "minimum_cost_without_triple_constraints": 42,
+          "joint_prefixes": 0
+        },
+        "E??G": {
+          "edges": 1,
+          "minimum_cost_without_triple_constraints": 39,
+          "joint_prefixes": 0
+        },
+        "EC?G": {
+          "edges": 2,
+          "minimum_cost_without_triple_constraints": 36,
+          "joint_prefixes": 0
+        },
+        "EK?G": {
+          "edges": 3,
+          "minimum_cost_without_triple_constraints": 33,
+          "joint_prefixes": 0
+        }
+      }
+    },
+    "H]zn^zz": {
+      "base_counts": [
+        9,
+        19,
+        19,
+        22,
+        22,
+        23,
+        23,
+        25,
+        25
+      ],
+      "cone_rank": 8,
+      "budget": 29,
+      "retained_triples": 73,
+      "pairs_covered": 36,
+      "fixed_witnesses": 152,
+      "nonmatching": {},
+      "matching": {
+        "E???": {
+          "edges": 0,
+          "minimum_cost_without_triple_constraints": 42,
+          "joint_prefixes": 0
+        },
+        "E??G": {
+          "edges": 1,
+          "minimum_cost_without_triple_constraints": 39,
+          "joint_prefixes": 0
+        },
+        "EC?G": {
+          "edges": 2,
+          "minimum_cost_without_triple_constraints": 36,
+          "joint_prefixes": 0
+        },
+        "EK?G": {
+          "edges": 3,
+          "minimum_cost_without_triple_constraints": 37,
+          "joint_prefixes": 0
+        }
+      }
+    },
+    "H]zn^n}": {
+      "base_counts": [
+        8,
+        17,
+        20,
+        22,
+        22,
+        23,
+        25,
+        25,
+        25
+      ],
+      "cone_rank": 8,
+      "budget": 29,
+      "retained_triples": 75,
+      "pairs_covered": 36,
+      "fixed_witnesses": 152,
+      "nonmatching": {},
+      "matching": {
+        "E???": {
+          "edges": 0,
+          "minimum_cost_without_triple_constraints": 42,
+          "joint_prefixes": 0
+        },
+        "E??G": {
+          "edges": 1,
+          "minimum_cost_without_triple_constraints": 39,
+          "joint_prefixes": 0
+        },
+        "EC?G": {
+          "edges": 2,
+          "minimum_cost_without_triple_constraints": 36,
+          "joint_prefixes": 0
+        },
+        "EK?G": {
+          "edges": 3,
+          "minimum_cost_without_triple_constraints": 33,
+          "joint_prefixes": 0
+        }
+      }
+    },
+    "H^zm^nv": {
+      "base_counts": [
+        13,
+        14,
+        18,
+        22,
+        22,
+        23,
+        24,
+        24,
+        24
+      ],
+      "cone_rank": 8,
+      "budget": 32,
+      "retained_triples": 77,
+      "pairs_covered": 36,
+      "fixed_witnesses": 152,
+      "nonmatching": {},
+      "matching": {
+        "E???": {
+          "edges": 0,
+          "minimum_cost_without_triple_constraints": 42,
+          "joint_prefixes": 0
+        },
+        "E??G": {
+          "edges": 1,
+          "minimum_cost_without_triple_constraints": 39,
+          "joint_prefixes": 0
+        },
+        "EC?G": {
+          "edges": 2,
+          "minimum_cost_without_triple_constraints": 36,
+          "joint_prefixes": 0
+        },
+        "EK?G": {
+          "edges": 3,
+          "minimum_cost_without_triple_constraints": null,
+          "joint_prefixes": 0
+        }
+      }
+    },
+    "H]z]~nv": {
+      "base_counts": [
+        12,
+        12,
+        20,
+        22,
+        22,
+        24,
+        24,
+        24,
+        24
+      ],
+      "cone_rank": 8,
+      "budget": 32,
+      "retained_triples": 79,
+      "pairs_covered": 36,
+      "fixed_witnesses": 152,
+      "nonmatching": {},
+      "matching": {
+        "E???": {
+          "edges": 0,
+          "minimum_cost_without_triple_constraints": 42,
+          "joint_prefixes": 0
+        },
+        "E??G": {
+          "edges": 1,
+          "minimum_cost_without_triple_constraints": 39,
+          "joint_prefixes": 0
+        },
+        "EC?G": {
+          "edges": 2,
+          "minimum_cost_without_triple_constraints": 36,
+          "joint_prefixes": 0
+        },
+        "EK?G": {
+          "edges": 3,
+          "minimum_cost_without_triple_constraints": null,
+          "joint_prefixes": 0
+        }
+      }
+    },
+    "H]~n^zr": {
+      "base_counts": [
+        13,
+        17,
+        18,
+        19,
+        22,
+        22,
+        23,
+        23,
+        24
+      ],
+      "cone_rank": 8,
+      "budget": 35,
+      "retained_triples": 83,
+      "pairs_covered": 36,
+      "fixed_witnesses": 152,
+      "nonmatching": {},
+      "matching": {
+        "E???": {
+          "edges": 0,
+          "minimum_cost_without_triple_constraints": 42,
+          "joint_prefixes": 0
+        },
+        "E??G": {
+          "edges": 1,
+          "minimum_cost_without_triple_constraints": 39,
+          "joint_prefixes": 0
+        },
+        "EC?G": {
+          "edges": 2,
+          "minimum_cost_without_triple_constraints": 36,
+          "joint_prefixes": 0
+        },
+        "EK?G": {
+          "edges": 3,
+          "minimum_cost_without_triple_constraints": null,
+          "joint_prefixes": 0
+        }
+      }
+    },
+    "H^~NNnv": {
+      "base_counts": [
+        12,
+        17,
+        18,
+        19,
+        22,
+        22,
+        23,
+        24,
+        24
+      ],
+      "cone_rank": 8,
+      "budget": 35,
+      "retained_triples": 83,
+      "pairs_covered": 36,
+      "fixed_witnesses": 152,
+      "nonmatching": {},
+      "matching": {
+        "E???": {
+          "edges": 0,
+          "minimum_cost_without_triple_constraints": 42,
+          "joint_prefixes": 0
+        },
+        "E??G": {
+          "edges": 1,
+          "minimum_cost_without_triple_constraints": 39,
+          "joint_prefixes": 0
+        },
+        "EC?G": {
+          "edges": 2,
+          "minimum_cost_without_triple_constraints": 36,
+          "joint_prefixes": 0
+        },
+        "EK?G": {
+          "edges": 3,
+          "minimum_cost_without_triple_constraints": 33,
+          "joint_prefixes": 119
+        }
+      }
+    },
+    "H]z]~zz": {
+      "base_counts": [
+        14,
+        18,
+        18,
+        18,
+        22,
+        22,
+        23,
+        23,
+        23
+      ],
+      "cone_rank": 8,
+      "budget": 35,
+      "retained_triples": 83,
+      "pairs_covered": 36,
+      "fixed_witnesses": 152,
+      "nonmatching": {},
+      "matching": {
+        "E???": {
+          "edges": 0,
+          "minimum_cost_without_triple_constraints": 42,
+          "joint_prefixes": 0
+        },
+        "E??G": {
+          "edges": 1,
+          "minimum_cost_without_triple_constraints": 39,
+          "joint_prefixes": 0
+        },
+        "EC?G": {
+          "edges": 2,
+          "minimum_cost_without_triple_constraints": 36,
+          "joint_prefixes": 0
+        },
+        "EK?G": {
+          "edges": 3,
+          "minimum_cost_without_triple_constraints": null,
+          "joint_prefixes": 0
+        }
+      }
+    },
+    "H]zvvz^": {
+      "base_counts": [
+        17,
+        17,
+        18,
+        18,
+        18,
+        22,
+        22,
+        23,
+        23
+      ],
+      "cone_rank": 8,
+      "budget": 38,
+      "retained_triples": 88,
+      "pairs_covered": 36,
+      "fixed_witnesses": 152,
+      "nonmatching": {},
+      "matching": {
+        "E???": {
+          "edges": 0,
+          "minimum_cost_without_triple_constraints": 42,
+          "joint_prefixes": 0
+        },
+        "E??G": {
+          "edges": 1,
+          "minimum_cost_without_triple_constraints": 39,
+          "joint_prefixes": 0
+        },
+        "EC?G": {
+          "edges": 2,
+          "minimum_cost_without_triple_constraints": 36,
+          "joint_prefixes": 98
+        },
+        "EK?G": {
+          "edges": 3,
+          "minimum_cost_without_triple_constraints": null,
+          "joint_prefixes": 0
+        }
+      }
+    },
+    "HNzn~z{": {
+      "base_counts": [
+        16,
+        16,
+        17,
+        17,
+        17,
+        23,
+        23,
+        23,
+        23
+      ],
+      "cone_rank": 7,
+      "budget": 41,
+      "retained_triples": 85,
+      "pairs_covered": 36,
+      "fixed_witnesses": 136,
+      "nonmatching": {
+        "EI??": [
+          0,
+          1
+        ],
+        "EJ??": [
+          0,
+          1
+        ],
+        "ECa?": [
+          0,
+          1
+        ],
+        "E?EG": [
+          0,
+          3
+        ],
+        "E?D_": [
+          0,
+          5
+        ],
+        "ECaG": [
+          0,
+          1
+        ],
+        "E?Bo": [
+          0,
+          1
+        ],
+        "EBc?": [
+          0,
+          1
+        ],
+        "EJA?": [
+          0,
+          1
+        ],
+        "EKa?": [
+          0,
+          1
+        ],
+        "EGEG": [
+          0,
+          1
+        ],
+        "EBCW": [
+          0,
+          3
+        ],
+        "E?Bw": [
+          0,
+          1
+        ],
+        "EhP?": [
+          0,
+          2
+        ],
+        "Ej?G": [
+          0,
+          2
+        ],
+        "E?Fw": [
+          0,
+          1
+        ]
+      },
+      "matching": {
+        "E???": {
+          "edges": 0,
+          "minimum_cost_without_triple_constraints": 42,
+          "joint_prefixes": 0
+        },
+        "E??G": {
+          "edges": 1,
+          "minimum_cost_without_triple_constraints": 39,
+          "joint_prefixes": 867
+        },
+        "EC?G": {
+          "edges": 2,
+          "minimum_cost_without_triple_constraints": 39,
+          "joint_prefixes": 867
+        },
+        "EK?G": {
+          "edges": 3,
+          "minimum_cost_without_triple_constraints": null,
+          "joint_prefixes": 0
+        }
+      }
+    },
+    "HN~~~~_": {
+      "base_counts": [
+        4,
+        16,
+        23,
+        23,
+        26,
+        26,
+        26,
+        26,
+        26
+      ],
+      "cone_rank": 7,
+      "budget": 20,
+      "excluded_initial_labels": true
+    },
+    "HNzvvnv": {
+      "base_counts": [
+        8,
+        16,
+        19,
+        23,
+        23,
+        23,
+        25,
+        25,
+        25
+      ],
+      "cone_rank": 7,
+      "budget": 29,
+      "retained_triples": 72,
+      "pairs_covered": 36,
+      "fixed_witnesses": 136,
+      "nonmatching": {
+        "EI??": [
+          0,
+          1
+        ],
+        "EJ??": [
+          0,
+          1
+        ],
+        "ECa?": [
+          0,
+          1
+        ],
+        "E?EG": [
+          0,
+          3
+        ],
+        "E?D_": [
+          0,
+          5
+        ],
+        "ECaG": [
+          0,
+          1
+        ],
+        "E?Bo": [
+          0,
+          1
+        ],
+        "EBc?": [
+          0,
+          1
+        ],
+        "EJA?": [
+          0,
+          1
+        ],
+        "EKa?": [
+          0,
+          1
+        ],
+        "EGEG": [
+          0,
+          1
+        ],
+        "EBCW": [
+          0,
+          3
+        ],
+        "E?Bw": [
+          0,
+          1
+        ],
+        "EhP?": [
+          0,
+          2
+        ],
+        "Ej?G": [
+          0,
+          2
+        ],
+        "E?Fw": [
+          0,
+          1
+        ]
+      },
+      "matching": {
+        "E???": {
+          "edges": 0,
+          "minimum_cost_without_triple_constraints": 42,
+          "joint_prefixes": 0
+        },
+        "E??G": {
+          "edges": 1,
+          "minimum_cost_without_triple_constraints": 39,
+          "joint_prefixes": 0
+        },
+        "EC?G": {
+          "edges": 2,
+          "minimum_cost_without_triple_constraints": 36,
+          "joint_prefixes": 0
+        },
+        "EK?G": {
+          "edges": 3,
+          "minimum_cost_without_triple_constraints": 33,
+          "joint_prefixes": 0
+        }
+      }
+    },
+    "HNzn^z|": {
+      "base_counts": [
+        13,
+        13,
+        16,
+        23,
+        23,
+        24,
+        24,
+        24,
+        24
+      ],
+      "cone_rank": 7,
+      "budget": 32,
+      "retained_triples": 75,
+      "pairs_covered": 36,
+      "fixed_witnesses": 136,
+      "nonmatching": {
+        "EI??": [
+          0,
+          1
+        ],
+        "EJ??": [
+          0,
+          1
+        ],
+        "ECa?": [
+          0,
+          1
+        ],
+        "E?EG": [
+          0,
+          3
+        ],
+        "E?D_": [
+          0,
+          5
+        ],
+        "ECaG": [
+          0,
+          1
+        ],
+        "E?Bo": [
+          0,
+          1
+        ],
+        "EBc?": [
+          0,
+          1
+        ],
+        "EJA?": [
+          0,
+          1
+        ],
+        "EKa?": [
+          0,
+          1
+        ],
+        "EGEG": [
+          0,
+          1
+        ],
+        "EBCW": [
+          0,
+          3
+        ],
+        "E?Bw": [
+          0,
+          1
+        ],
+        "EhP?": [
+          0,
+          2
+        ],
+        "Ej?G": [
+          0,
+          2
+        ],
+        "E?Fw": [
+          0,
+          1
+        ]
+      },
+      "matching": {
+        "E???": {
+          "edges": 0,
+          "minimum_cost_without_triple_constraints": 42,
+          "joint_prefixes": 0
+        },
+        "E??G": {
+          "edges": 1,
+          "minimum_cost_without_triple_constraints": 39,
+          "joint_prefixes": 0
+        },
+        "EC?G": {
+          "edges": 2,
+          "minimum_cost_without_triple_constraints": 36,
+          "joint_prefixes": 0
+        },
+        "EK?G": {
+          "edges": 3,
+          "minimum_cost_without_triple_constraints": 33,
+          "joint_prefixes": 0
+        }
+      }
+    },
+    "HNzvnv|": {
+      "base_counts": [
+        13,
+        16,
+        18,
+        18,
+        23,
+        23,
+        23,
+        23,
+        24
+      ],
+      "cone_rank": 7,
+      "budget": 35,
+      "retained_triples": 81,
+      "pairs_covered": 36,
+      "fixed_witnesses": 136,
+      "nonmatching": {
+        "EI??": [
+          0,
+          1
+        ],
+        "EJ??": [
+          0,
+          1
+        ],
+        "ECa?": [
+          0,
+          1
+        ],
+        "E?EG": [
+          0,
+          3
+        ],
+        "E?D_": [
+          0,
+          5
+        ],
+        "ECaG": [
+          0,
+          1
+        ],
+        "E?Bo": [
+          0,
+          1
+        ],
+        "EBc?": [
+          0,
+          1
+        ],
+        "EJA?": [
+          0,
+          1
+        ],
+        "EKa?": [
+          0,
+          1
+        ],
+        "EGEG": [
+          0,
+          1
+        ],
+        "EBCW": [
+          0,
+          3
+        ],
+        "E?Bw": [
+          0,
+          1
+        ],
+        "EhP?": [
+          0,
+          2
+        ],
+        "Ej?G": [
+          0,
+          2
+        ],
+        "E?Fw": [
+          0,
+          1
+        ]
+      },
+      "matching": {
+        "E???": {
+          "edges": 0,
+          "minimum_cost_without_triple_constraints": 42,
+          "joint_prefixes": 0
+        },
+        "E??G": {
+          "edges": 1,
+          "minimum_cost_without_triple_constraints": 39,
+          "joint_prefixes": 0
+        },
+        "EC?G": {
+          "edges": 2,
+          "minimum_cost_without_triple_constraints": 36,
+          "joint_prefixes": 0
+        },
+        "EK?G": {
+          "edges": 3,
+          "minimum_cost_without_triple_constraints": 33,
+          "joint_prefixes": 482
+        }
+      }
+    },
+    "HN~~fZn": {
+      "base_counts": [
+        12,
+        16,
+        17,
+        19,
+        23,
+        23,
+        23,
+        24,
+        24
+      ],
+      "cone_rank": 7,
+      "budget": 35,
+      "retained_triples": 82,
+      "pairs_covered": 36,
+      "fixed_witnesses": 136,
+      "nonmatching": {
+        "EI??": [
+          0,
+          1
+        ],
+        "EJ??": [
+          0,
+          1
+        ],
+        "ECa?": [
+          0,
+          1
+        ],
+        "E?EG": [
+          0,
+          3
+        ],
+        "E?D_": [
+          0,
+          5
+        ],
+        "ECaG": [
+          0,
+          1
+        ],
+        "E?Bo": [
+          0,
+          1
+        ],
+        "EBc?": [
+          0,
+          1
+        ],
+        "EJA?": [
+          0,
+          1
+        ],
+        "EKa?": [
+          0,
+          1
+        ],
+        "EGEG": [
+          0,
+          1
+        ],
+        "EBCW": [
+          0,
+          3
+        ],
+        "E?Bw": [
+          0,
+          1
+        ],
+        "EhP?": [
+          0,
+          2
+        ],
+        "Ej?G": [
+          0,
+          2
+        ],
+        "E?Fw": [
+          0,
+          1
+        ]
+      },
+      "matching": {
+        "E???": {
+          "edges": 0,
+          "minimum_cost_without_triple_constraints": 42,
+          "joint_prefixes": 0
+        },
+        "E??G": {
+          "edges": 1,
+          "minimum_cost_without_triple_constraints": 39,
+          "joint_prefixes": 0
+        },
+        "EC?G": {
+          "edges": 2,
+          "minimum_cost_without_triple_constraints": 36,
+          "joint_prefixes": 0
+        },
+        "EK?G": {
+          "edges": 3,
+          "minimum_cost_without_triple_constraints": 33,
+          "joint_prefixes": 616
+        }
+      }
+    },
+    "HNz~vzm": {
+      "base_counts": [
+        16,
+        17,
+        17,
+        18,
+        18,
+        23,
+        23,
+        23,
+        23
+      ],
+      "cone_rank": 7,
+      "budget": 38,
+      "retained_triples": 87,
+      "pairs_covered": 36,
+      "fixed_witnesses": 136,
+      "nonmatching": {
+        "EI??": [
+          0,
+          1
+        ],
+        "EJ??": [
+          0,
+          1
+        ],
+        "ECa?": [
+          0,
+          1
+        ],
+        "E?EG": [
+          0,
+          3
+        ],
+        "E?D_": [
+          0,
+          5
+        ],
+        "ECaG": [
+          0,
+          1
+        ],
+        "E?Bo": [
+          0,
+          1
+        ],
+        "EBc?": [
+          0,
+          1
+        ],
+        "EJA?": [
+          0,
+          1
+        ],
+        "EKa?": [
+          0,
+          1
+        ],
+        "EGEG": [
+          0,
+          1
+        ],
+        "EBCW": [
+          0,
+          3
+        ],
+        "E?Bw": [
+          0,
+          1
+        ],
+        "EhP?": [
+          0,
+          2
+        ],
+        "Ej?G": [
+          0,
+          2
+        ],
+        "E?Fw": [
+          0,
+          1
+        ]
+      },
+      "matching": {
+        "E???": {
+          "edges": 0,
+          "minimum_cost_without_triple_constraints": 42,
+          "joint_prefixes": 0
+        },
+        "E??G": {
+          "edges": 1,
+          "minimum_cost_without_triple_constraints": 39,
+          "joint_prefixes": 0
+        },
+        "EC?G": {
+          "edges": 2,
+          "minimum_cost_without_triple_constraints": 36,
+          "joint_prefixes": 573
+        },
+        "EK?G": {
+          "edges": 3,
+          "minimum_cost_without_triple_constraints": null,
+          "joint_prefixes": 0
+        }
+      }
+    },
+    "Hw~~~~o": {
+      "base_counts": [
+        7,
+        11,
+        24,
+        24,
+        24,
+        25,
+        25,
+        25,
+        25
+      ],
+      "cone_rank": 7,
+      "budget": 26,
+      "excluded_initial_labels": true
+    },
+    "Hw~~~ru": {
+      "base_counts": [
+        11,
+        12,
+        18,
+        23,
+        24,
+        24,
+        24,
+        24,
+        24
+      ],
+      "cone_rank": 7,
+      "budget": 32,
+      "retained_triples": 75,
+      "pairs_covered": 36,
+      "fixed_witnesses": 136,
+      "nonmatching": {
+        "EI??": [
+          0,
+          1
+        ],
+        "EJ??": [
+          0,
+          1
+        ],
+        "ECa?": [
+          0,
+          1
+        ],
+        "E?EG": [
+          0,
+          3
+        ],
+        "E?D_": [
+          0,
+          5
+        ],
+        "ECaG": [
+          0,
+          1
+        ],
+        "E?Bo": [
+          0,
+          1
+        ],
+        "EBc?": [
+          0,
+          1
+        ],
+        "EJA?": [
+          0,
+          1
+        ],
+        "EKa?": [
+          0,
+          1
+        ],
+        "EGEG": [
+          0,
+          1
+        ],
+        "EBCW": [
+          0,
+          3
+        ],
+        "E?Bw": [
+          0,
+          1
+        ],
+        "EhP?": [
+          0,
+          2
+        ],
+        "Ej?G": [
+          0,
+          2
+        ],
+        "E?Fw": [
+          0,
+          1
+        ]
+      },
+      "matching": {
+        "E???": {
+          "edges": 0,
+          "minimum_cost_without_triple_constraints": 42,
+          "joint_prefixes": 0
+        },
+        "E??G": {
+          "edges": 1,
+          "minimum_cost_without_triple_constraints": 39,
+          "joint_prefixes": 0
+        },
+        "EC?G": {
+          "edges": 2,
+          "minimum_cost_without_triple_constraints": 36,
+          "joint_prefixes": 0
+        },
+        "EK?G": {
+          "edges": 3,
+          "minimum_cost_without_triple_constraints": 33,
+          "joint_prefixes": 0
+        }
+      }
+    },
+    "Hw~vvzv": {
+      "base_counts": [
+        11,
+        17,
+        17,
+        18,
+        23,
+        23,
+        24,
+        24,
+        24
+      ],
+      "cone_rank": 7,
+      "budget": 35,
+      "retained_triples": 81,
+      "pairs_covered": 36,
+      "fixed_witnesses": 136,
+      "nonmatching": {
+        "EI??": [
+          0,
+          1
+        ],
+        "EJ??": [
+          0,
+          1
+        ],
+        "ECa?": [
+          0,
+          1
+        ],
+        "E?EG": [
+          0,
+          3
+        ],
+        "E?D_": [
+          0,
+          5
+        ],
+        "ECaG": [
+          0,
+          1
+        ],
+        "E?Bo": [
+          0,
+          1
+        ],
+        "EBc?": [
+          0,
+          1
+        ],
+        "EJA?": [
+          0,
+          1
+        ],
+        "EKa?": [
+          0,
+          1
+        ],
+        "EGEG": [
+          0,
+          1
+        ],
+        "EBCW": [
+          0,
+          3
+        ],
+        "E?Bw": [
+          0,
+          1
+        ],
+        "EhP?": [
+          0,
+          2
+        ],
+        "Ej?G": [
+          0,
+          2
+        ],
+        "E?Fw": [
+          0,
+          1
+        ]
+      },
+      "matching": {
+        "E???": {
+          "edges": 0,
+          "minimum_cost_without_triple_constraints": 42,
+          "joint_prefixes": 0
+        },
+        "E??G": {
+          "edges": 1,
+          "minimum_cost_without_triple_constraints": 39,
+          "joint_prefixes": 0
+        },
+        "EC?G": {
+          "edges": 2,
+          "minimum_cost_without_triple_constraints": 36,
+          "joint_prefixes": 0
+        },
+        "EK?G": {
+          "edges": 3,
+          "minimum_cost_without_triple_constraints": 36,
+          "joint_prefixes": 0
+        }
+      }
+    },
+    "HR~~~~o": {
+      "base_counts": [
+        7,
+        17,
+        17,
+        23,
+        23,
+        25,
+        25,
+        25,
+        25
+      ],
+      "cone_rank": 7,
+      "budget": 29,
+      "retained_triples": 72,
+      "pairs_covered": 36,
+      "fixed_witnesses": 136,
+      "nonmatching": {
+        "EI??": [
+          0,
+          1
+        ],
+        "EJ??": [
+          0,
+          1
+        ],
+        "ECa?": [
+          0,
+          1
+        ],
+        "E?EG": [
+          0,
+          3
+        ],
+        "E?D_": [
+          0,
+          5
+        ],
+        "ECaG": [
+          0,
+          1
+        ],
+        "E?Bo": [
+          0,
+          1
+        ],
+        "EBc?": [
+          0,
+          1
+        ],
+        "EJA?": [
+          0,
+          1
+        ],
+        "EKa?": [
+          0,
+          1
+        ],
+        "EGEG": [
+          0,
+          1
+        ],
+        "EBCW": [
+          0,
+          3
+        ],
+        "E?Bw": [
+          0,
+          1
+        ],
+        "EhP?": [
+          0,
+          2
+        ],
+        "Ej?G": [
+          0,
+          2
+        ],
+        "E?Fw": [
+          0,
+          1
+        ]
+      },
+      "matching": {
+        "E???": {
+          "edges": 0,
+          "minimum_cost_without_triple_constraints": 42,
+          "joint_prefixes": 0
+        },
+        "E??G": {
+          "edges": 1,
+          "minimum_cost_without_triple_constraints": 39,
+          "joint_prefixes": 0
+        },
+        "EC?G": {
+          "edges": 2,
+          "minimum_cost_without_triple_constraints": 36,
+          "joint_prefixes": 0
+        },
+        "EK?G": {
+          "edges": 3,
+          "minimum_cost_without_triple_constraints": 33,
+          "joint_prefixes": 0
+        }
+      }
+    },
+    "HR~~~ru": {
+      "base_counts": [
+        12,
+        17,
+        17,
+        18,
+        23,
+        23,
+        23,
+        24,
+        24
+      ],
+      "cone_rank": 7,
+      "budget": 35,
+      "retained_triples": 80,
+      "pairs_covered": 36,
+      "fixed_witnesses": 136,
+      "nonmatching": {
+        "EI??": [
+          0,
+          1
+        ],
+        "EJ??": [
+          0,
+          1
+        ],
+        "ECa?": [
+          0,
+          1
+        ],
+        "E?EG": [
+          0,
+          3
+        ],
+        "E?D_": [
+          0,
+          5
+        ],
+        "ECaG": [
+          0,
+          1
+        ],
+        "E?Bo": [
+          0,
+          1
+        ],
+        "EBc?": [
+          0,
+          1
+        ],
+        "EJA?": [
+          0,
+          1
+        ],
+        "EKa?": [
+          0,
+          1
+        ],
+        "EGEG": [
+          0,
+          1
+        ],
+        "EBCW": [
+          0,
+          3
+        ],
+        "E?Bw": [
+          0,
+          1
+        ],
+        "EhP?": [
+          0,
+          2
+        ],
+        "Ej?G": [
+          0,
+          2
+        ],
+        "E?Fw": [
+          0,
+          1
+        ]
+      },
+      "matching": {
+        "E???": {
+          "edges": 0,
+          "minimum_cost_without_triple_constraints": 42,
+          "joint_prefixes": 0
+        },
+        "E??G": {
+          "edges": 1,
+          "minimum_cost_without_triple_constraints": 39,
+          "joint_prefixes": 0
+        },
+        "EC?G": {
+          "edges": 2,
+          "minimum_cost_without_triple_constraints": 36,
+          "joint_prefixes": 0
+        },
+        "EK?G": {
+          "edges": 3,
+          "minimum_cost_without_triple_constraints": 33,
+          "joint_prefixes": 499
+        }
+      }
+    },
+    "HR~vvzv": {
+      "base_counts": [
+        17,
+        17,
+        17,
+        17,
+        18,
+        23,
+        23,
+        23,
+        23
+      ],
+      "cone_rank": 7,
+      "budget": 38,
+      "retained_triples": 86,
+      "pairs_covered": 36,
+      "fixed_witnesses": 136,
+      "nonmatching": {
+        "EI??": [
+          0,
+          1
+        ],
+        "EJ??": [
+          0,
+          1
+        ],
+        "ECa?": [
+          0,
+          1
+        ],
+        "E?EG": [
+          0,
+          3
+        ],
+        "E?D_": [
+          0,
+          5
+        ],
+        "ECaG": [
+          0,
+          1
+        ],
+        "E?Bo": [
+          0,
+          1
+        ],
+        "EBc?": [
+          0,
+          1
+        ],
+        "EJA?": [
+          0,
+          1
+        ],
+        "EKa?": [
+          0,
+          1
+        ],
+        "EGEG": [
+          0,
+          1
+        ],
+        "EBCW": [
+          0,
+          3
+        ],
+        "E?Bw": [
+          0,
+          1
+        ],
+        "EhP?": [
+          0,
+          2
+        ],
+        "Ej?G": [
+          0,
+          2
+        ],
+        "E?Fw": [
+          0,
+          1
+        ]
+      },
+      "matching": {
+        "E???": {
+          "edges": 0,
+          "minimum_cost_without_triple_constraints": 42,
+          "joint_prefixes": 0
+        },
+        "E??G": {
+          "edges": 1,
+          "minimum_cost_without_triple_constraints": 39,
+          "joint_prefixes": 0
+        },
+        "EC?G": {
+          "edges": 2,
+          "minimum_cost_without_triple_constraints": 36,
+          "joint_prefixes": 412
+        },
+        "EK?G": {
+          "edges": 3,
+          "minimum_cost_without_triple_constraints": 36,
+          "joint_prefixes": 412
+        }
+      }
+    }
+  }
+}
