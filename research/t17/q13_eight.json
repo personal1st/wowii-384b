@@ -1,0 +1,9 @@
+{
+  "parents": 1044,
+  "labelled_parent_mass": 2097152,
+  "extensions": 133632,
+  "two_points_dominate_all_degree_ge_two": 131368,
+  "admissible_nonempty_target_sets_in_remaining": 126637,
+  "undominated": 0,
+  "examples": []
+}

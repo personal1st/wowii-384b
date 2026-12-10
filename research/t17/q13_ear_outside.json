@@ -1,0 +1,106 @@
+{
+  "13": [
+    {
+      "order": 13,
+      "witness_size": 4,
+      "marks": 3,
+      "forest_types": 5607,
+      "labelled_forests": 31813498119,
+      "visited": 46769069,
+      "pruned_with_witness": 44579150,
+      "failures": 0
+    },
+    {
+      "order": 13,
+      "witness_size": 4,
+      "marks": 4,
+      "forest_types": 2282,
+      "labelled_forests": 3262922884,
+      "visited": 4212593,
+      "pruned_with_witness": 3974405,
+      "failures": 0
+    },
+    {
+      "order": 13,
+      "witness_size": 4,
+      "marks": 5,
+      "forest_types": 879,
+      "labelled_forests": 313742585,
+      "visited": 272378,
+      "pruned_with_witness": 254405,
+      "failures": 0
+    },
+    {
+      "order": 13,
+      "witness_size": 4,
+      "marks": 6,
+      "forest_types": 329,
+      "labelled_forests": 28960854,
+      "visited": 19751,
+      "pruned_with_witness": 18089,
+      "failures": 0
+    },
+    {
+      "order": 13,
+      "witness_size": 4,
+      "marks": 7,
+      "forest_types": 127,
+      "labelled_forests": 2599051,
+      "visited": 3878,
+      "pruned_with_witness": 3537,
+      "failures": 0
+    },
+    {
+      "order": 13,
+      "witness_size": 4,
+      "marks": 8,
+      "forest_types": 47,
+      "labelled_forests": 228488,
+      "visited": 223,
+      "pruned_with_witness": 207,
+      "failures": 0
+    }
+  ],
+  "11": [
+    {
+      "order": 11,
+      "witness_size": 3,
+      "marks": 4,
+      "forest_types": 320,
+      "labelled_forests": 7086244,
+      "visited": 3845096,
+      "pruned_with_witness": 3683902,
+      "failures": 0
+    },
+    {
+      "order": 11,
+      "witness_size": 3,
+      "marks": 5,
+      "forest_types": 126,
+      "labelled_forests": 805255,
+      "visited": 94902,
+      "pruned_with_witness": 89903,
+      "failures": 0
+    },
+    {
+      "order": 11,
+      "witness_size": 3,
+      "marks": 6,
+      "forest_types": 47,
+      "labelled_forests": 87846,
+      "visited": 3251,
+      "pruned_with_witness": 2935,
+      "failures": 0
+    },
+    {
+      "order": 11,
+      "witness_size": 3,
+      "marks": 7,
+      "forest_types": 19,
+      "labelled_forests": 9317,
+      "visited": 163,
+      "pruned_with_witness": 147,
+      "failures": 0
+    }
+  ]
+}

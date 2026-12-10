@@ -1,0 +1,52 @@
+[
+  {
+    "n": 12,
+    "dominating_set_size": 4,
+    "tree_classes": 551,
+    "labelled_trees": 61917364224,
+    "visited_by_depth": [
+      551,
+      1470,
+      8900,
+      37800,
+      68490,
+      35460,
+      1850
+    ],
+    "witness_found_by_depth": [
+      404,
+      580,
+      5120,
+      30951,
+      64944,
+      35275,
+      1850
+    ],
+    "minimum_degree_two_failures": 0
+  },
+  {
+    "n": 14,
+    "dominating_set_size": 5,
+    "tree_classes": 3159,
+    "labelled_trees": 56693912375296,
+    "visited_by_depth": [
+      3159,
+      5484,
+      33096,
+      131712,
+      228132,
+      115332,
+      5940
+    ],
+    "witness_found_by_depth": [
+      2702,
+      2726,
+      22120,
+      112701,
+      218521,
+      114837,
+      5940
+    ],
+    "minimum_degree_two_failures": 0
+  }
+]
