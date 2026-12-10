@@ -47,7 +47,7 @@ def orbit(rows):
             least, multiplicity = code, 1
         elif code == least:
             multiplicity += 1
-    return least, factorial(9) // multiplicity
+    return least, factorial(len(rows)) // multiplicity
 
 
 def keeping(cone, size):
