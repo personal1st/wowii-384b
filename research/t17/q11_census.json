@@ -1,0 +1,142 @@
+{
+  "35": {
+    "geng": {
+      "graphs": 302901,
+      "apex_in_triple": 302896,
+      "triple_without_apex": 0,
+      "eight_common": 2,
+      "passed": 3
+    },
+    "exterior": {
+      "unsupported_apex_edge": 3
+    },
+    "five_retained_codes": [],
+    "residual_graph6_sha256": "e3b770526383c38f0bea1b9c09de7462b3dd4e07a0f226443340017823edf41a"
+  },
+  "34": {
+    "geng": {
+      "graphs": 1239790,
+      "apex_in_triple": 1239750,
+      "triple_without_apex": 1,
+      "eight_common": 18,
+      "passed": 21
+    },
+    "exterior": {
+      "unsupported_apex_edge": 21
+    },
+    "five_retained_codes": [],
+    "residual_graph6_sha256": "a310dfebd0b563fb7363a3ee3e05e4feb16811bdea25a82a87b445110e6f5e98"
+  },
+  "33": {
+    "geng": {
+      "graphs": 3795077,
+      "apex_in_triple": 3794679,
+      "triple_without_apex": 14,
+      "eight_common": 182,
+      "passed": 202
+    },
+    "exterior": {
+      "unsupported_apex_edge": 201,
+      "four_labels": 1
+    },
+    "five_retained_codes": [],
+    "residual_graph6_sha256": "6e951568b857c41ded211d926502ffd7d623f49427b638e53e0c696af4bdd70d"
+  },
+  "32": {
+    "geng": {
+      "graphs": 9207796,
+      "apex_in_triple": 9204302,
+      "triple_without_apex": 151,
+      "eight_common": 1552,
+      "passed": 1791
+    },
+    "exterior": {
+      "unsupported_apex_edge": 1390,
+      "four_labels": 401
+    },
+    "five_retained_codes": [],
+    "residual_graph6_sha256": "40601a1d600462290369b1c6e11238fd81b9f70d5a4a1ceefea32388318f1aba"
+  },
+  "31": {
+    "geng": {
+      "graphs": 18429819,
+      "apex_in_triple": 18401237,
+      "triple_without_apex": 1461,
+      "eight_common": 8507,
+      "passed": 18614
+    },
+    "exterior": {
+      "unsupported_apex_edge": 6918,
+      "four_labels": 11631,
+      "five_retained": 65
+    },
+    "five_retained_codes": [
+      "J??ED?[~nz_",
+      "J?AA@rCmz~_",
+      "J?AA@r_N}~_",
+      "J?AA@r_fz~_",
+      "J?AA@rcez~_",
+      "J?AA@rcmy~_",
+      "J?AAD@wN}~_",
+      "J?AAF?{M}~_",
+      "J?ABAaG~nz_",
+      "J?ABAegf^|_",
+      "J?ABAegv\\|_",
+      "J?ABAqqRvz_",
+      "J?ABAqqZuz_",
+      "J?ABCpUivz_",
+      "J?ABCpUytz_",
+      "J?ABCrC]^}_",
+      "J?ABEC[Nnz_",
+      "J?ABEC[^lz_",
+      "J?ABECwNnz_",
+      "J?ABECwV\\~_",
+      "J?ABECwnZ|_",
+      "J?AE@pcf^v_",
+      "J?AEAGw}nz_",
+      "J?AEB?wV|~_",
+      "J?B@dHWM^|_",
+      "J?B@dHgM^|_",
+      "J?BD?pPjv|_",
+      "J?BD?pPzl}_",
+      "J?BD?pSnVv_",
+      "J?BD?ppbv|_",
+      "J?BD?ppfv\\_",
+      "J?BDA_g}vz_",
+      "J?`@C`cu|~_",
+      "J?`@C`oV~^_",
+      "J?`@C`of~^_",
+      "J?`@C`or|~_",
+      "J?`@C`sU~^_",
+      "J?`@C`sq|~_",
+      "J?`@C`sy{~_",
+      "J?`@EQsdj~_",
+      "J?`@EQskj~_",
+      "J?`@E_qN^^_",
+      "J?`@E_wT~^_",
+      "J?`@E_xTv^_",
+      "J?`@Eagtr~_",
+      "J?`@Eagvrn_",
+      "J?`@Eaksr~_",
+      "J?`@Eakurn_",
+      "J?`@dFGdr~_",
+      "J?`@dROdj~_",
+      "J?`@eQohj~_",
+      "J?`D@PO|nz_",
+      "J?`D@bGN^n_",
+      "J?`D@bG\\|}_",
+      "J?`D@bGlr~_",
+      "J?`D@bWhr~_",
+      "J?`D@bWjrn_",
+      "J?`DA_wr^n_",
+      "J?`DECsfJ~_",
+      "J?`DECwfJ~_",
+      "J?`DEOsdj~_",
+      "J?`DEOwNNn_",
+      "J?bB@`SYt~_",
+      "J?bB@aSir~_",
+      "J?bB@aWhr~_"
+    ],
+    "residual_graph6_sha256": "fb11c5e4a20f33967bb121dedfc802f29ea103c4291961b536b9e0451a378f1a"
+  }
+}
