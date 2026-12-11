@@ -1,10 +1,10 @@
 # Graffiti.pc #384b · 顶点三角形计数与二重支配
 
-**43 种计数总能删 22 点。** 团内外分别抽样和两轮删点各给出一份证明。结合已证的各档，原猜想现已覆盖所有 $t\ge42$、$t=40$ 及 $t\le16$。若有反例，可取 $17\le t\le41$ 的奇数档，且有一个这样的反例至多 61 点。[三分支证明](research/graph_bound/t43_struct.md) · [独立的两轮抽样证明](research/graph_bound/t43_sample.md) · [反例阶数的推导](research/graph_bound/round2.md)
+**41 种计数总能同时删 21 点。** 把每条边的共同邻点数计入第二轮抽样，得到严格大于 20 的期望下界。结合此前各档，现已覆盖 $t\ge40$ 和 $t\le16$。若原猜想有反例，可取 $17\le t\le39$ 的奇数档，且有一个这样的反例至多 58 点。[41 档证明](research/graph_bound/t41_sample.md) · [Lean 算术核验](research/graph_bound/T41Sampling.lean) · [43 档的两种证明](research/graph_bound/t43_struct.md) · [反例阶数的推导](research/graph_bound/round2.md)
 
-**八度分支的精确界。** 设一个有限连通简单图的顶点三角形计数恰有 17 种，且有一个度至多为八的顶点取得最高计数。那么一定可以同时删去九个顶点，使每个被删顶点在保留部分仍有至少两个邻点。有一张 17 点、48 边的图恰好只能删九点。一般的 17 种计数情形仍待解决。[完整论证](research/t17/README.md) · [达到上界的图与手证](research/t17/eight_degree_sharp.md)
+**17 种计数时，最高计数至少为 31 就能同时删九点。** 在归约图的十二度分支，31、32 档有 375、7 种邻域需要检查三个外点，33 至 35 档在锥内已经排除。对原图的十二度最大点，31、32、33 各有一张图最多恰能删九点。度至多八的最大点另有独立的九点精确界。一般 $t=17$ 仍待解决。[十二度分支与原图定理](research/t17/q12_exterior.md) · [归约反例的剩余条件](research/t17/README.md) · [八度取等例图](research/t17/eight_degree_sharp.md)
 
-**English abstract.** We prove the inequality at 43 distinct triangle counts by two sampling arguments. Together with the existing results this covers all $t\ge42$. At $t=17$, every vertex in the sixteen-vertex positive component of a reduced counterexample has degree at most twelve. Let a finite connected simple graph have 17 distinct vertex triangle counts. If a vertex of degree at most eight attains the largest count, nine vertices can be deleted simultaneously while each deleted vertex retains at least two neighbours. A 17-vertex example makes this bound sharp. The same nine-deletion conclusion holds for a maximum count of 27–30 attained at a vertex of degree nine, and for a maximum count of 31–35 attained at a vertex of degree ten or eleven. At degree eleven the bound is sharp for each of the maxima 31, 32 and 33. The general case with 17 distinct counts remains open in this work. [Degree-eight proof and computations](research/t17/README.md) · [Degree nine, maximum 27](research/t17/q9_m27.md) · [Degree ten](research/t17/q10_dense.md) · [Degree eleven and sharp examples](research/t17/q11_dense.md) · [Maximum 28](research/t17/q9_m28.md) · [Maximum 29](research/t17/q9_m29.md) · [Maximum 30](research/t17/q9_m30.md)
+**English abstract.** A finite simple graph with forty distinct positive vertex triangle counts admits 21 simultaneous deletions, each deleted vertex retaining two neighbours. This settles $t=41$ and extends the proved range to all $t\ge40$. For connected graphs with $t=17$, nine deletions suffice whenever the maximum count is at least 31. Two independent neighbourhood enumerations and two exterior checks close the degree-twelve case. The bound is sharp at each maximum 31, 32 and 33 attained by a degree-twelve vertex of the original graph. Earlier results cover maxima attained at degree at most eight and maxima 27–30 at degree nine. The general $t=17$ case remains open. [Sampling proof](research/graph_bound/t41_sample.md) · [Twelve-vertex neighbourhoods and examples](research/t17/q12_exterior.md) · [Earlier degree branches](research/t17/README.md)
 
 原猜想属于 *Written on the Wall II*。若 $t$ 是各顶点所经过的三角形数的不同取值数，猜想要求在任意 $n>2$ 的有限连通简单图中至少能同时删去 $\lceil t/2\rceil$ 个顶点。等价地，二重支配数满足 $\gamma_2(G)\le n-\lceil t/2\rceil$。本仓库记录使用 Codex 开展的本地研究，包括推导、源码、输入图谱及逐项计算结果。[原题及公开证明主张的核查](research/graphs/README.md) · [维护者题录](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/)
 
@@ -17,13 +17,15 @@
 5. 原图若有十度点取得最高计数 31 至 35，能同时删九点。31 至 34 档利用十点邻域留下的五个外点须有五种互异正计数；35 档已有单独证明。若仍有十七种计数的反例，归约后取得最大计数的点若为九度，则最高计数至多 26；若为十度，则至多 30。[十度 31–34 档](research/t17/q10_dense.md) · [十度 35 档](research/t17/neighbour_bounds.md)
 6. 若十一度点取得最高计数 31 至 35，五档均能同时删九点。其中 31、32、33 各有一张十七点图最多恰能删九点。35 档在分量归约后有度数和的纸面证明。两套生成器对齐全部 12,098 种须检查四个外点的邻域，最后 65 种均在 31 档。[十一度证明与回执](research/t17/q11_dense.md) · [35 档手证](research/t17/q11_structure.md) · [五张实例](research/t17/q11_examples.json) · [SAT 证书与整数规划复核](research/t17/q11_verification.md)
 
-7. 在 $t=17$ 的十六点正计数归约图中，任一十三度或十四度点都给出九点删法。因此可能反例中每个正计数点的归约度数至多十二。若最高计数至少为 31，取得它的点在该分量中恰为十二度。[十四度纸面证明](research/t17/q14_domination.md) · [十三度完整排除](research/t17/q13_ear_inside.md) · [八点引理与 SAT 复核](research/t17/q13_eight.md)
+7. 在 $t=17$ 的十六点正计数归约图中，任一十三度或十四度点都给出九点删法。因此可能反例中每个正计数点的归约度数至多十二。这把最高计数至少为 31 的情形缩至十二度。[十四度纸面证明](research/t17/q14_domination.md) · [十三度完整排除](research/t17/q13_ear_inside.md) · [八点引理与 SAT 复核](research/t17/q13_eight.md)
+
+8. 排除十二度的最后 382 种邻域后，十七种计数的潜在反例满足 $17\le M\le30$。若取得最大值的点在正计数分量中为九度，则上界仍为 26。[十二度邻域图谱](research/t17/q12_cone.md) · [三个外点与完整论证](research/t17/q12_exterior.md)
 
 早期结果包括小图枚举、计数种数较大时的证明，以及到 $t=16$ 的各档归约。[小图计算](research/graph_small/README.md) · [至少 52 种计数](research/graph_bound/README.md) · [11 档](research/t11/README.md) · [13 档](research/t13/README.md) · [15 与 16 档](research/t15/README.md)
 
 ## 复核
 
-在仓库根目录安装依赖后执行下列检查。前两项核对八度分支的两套已存结果，并从邻接关系重算例图的全部删集。其后可分别复算九度 27 至 30 档和十度 31 至 34 档。九度 27 档的两种匹配检查分别枚举指定内边和实际接触集，非匹配检查另行验证星形外图。十一度检查从已存图谱核验四个外点，再独立核对五张例图。随后的命令复算十四度、十三度分支及两种 43 档抽样界。完整重建十一度邻域的两套命令分别见[有根生成器](research/t17/q11_cover.md)与[nauty 图谱](research/t17/q11_census.md)。
+在仓库根目录安装依赖后执行下列检查。前两项核对八度分支的两套已存结果，并从邻接关系重算例图的全部删集。其后可分别复算九度 27 至 30 档和十度 31 至 34 档。九度 27 档的两种匹配检查分别枚举指定内边和实际接触集，非匹配检查另行验证星形外图。十一度检查从已存图谱核验四个外点，再独立核对五张例图。随后的命令复算十四至十二度分支、十二度例图、43 档和 41 档的抽样界。重建十二度全部邻域的命令见[双路线枚举](research/t17/q12_cone.md#复算)。完整重建十一度邻域的两套命令分别见[有根生成器](research/t17/q11_cover.md)与[nauty 图谱](research/t17/q11_census.md)。
 
 ```sh
 python -m pip install -r requirements.txt
@@ -48,6 +50,10 @@ python -B research/t17/q14_domination.py --check
 python -B research/t17/q13_ear_outside.py --check --audit-witnesses
 python -B research/t17/q13_eight.py --check
 python -B research/t17/q13_eight_audit.py
+python -B research/t17/q12_exterior.py --check
+python -B research/t17/q12_exterior_audit.py
+python -B research/t17/q12_examples.py
+python -B research/graph_bound/t41_sample.py
 python -B research/graph_bound/t43_struct.py
 python -B research/graph_bound/t43_sample.py
 ```
@@ -69,6 +75,7 @@ lake env lean research/t17/Q9M27Matching.lean
 lake env lean research/t17/Q9M27Example.lean
 lake env lean research/t17/Q11Structure.lean
 lake env lean research/t17/Q11Examples.lean
+lake env lean research/graph_bound/T41Sampling.lean
 lake env lean research/graph_bound/T43Sampling.lean
 ```
 
