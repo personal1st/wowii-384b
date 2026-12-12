@@ -1,5 +1,7 @@
 # Graffiti.pc 第 384b 题：二重支配数与三角形计数
 
+**2026 年 12 月 12 日复查。** [UHD 题录数据](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/conjectures.json)仍将 384b 列为开放。[Google DeepMind 已发布的形式化题面](https://google-deepmind.github.io/formal-conjectures/src/FormalConjectures/WrittenOnTheWallII/GraphConjecture384b/)标记为 `@[category research open]`，证明处仍为 `sorry`。本次未查到可复核的公开通解。此前 AI 证明主张的核查和当时的修订记录保留在下文。
+
 截至 2026 年 12 月 8 日，休斯敦大学市中心校区维护的 *Written on the Wall II* 将第 384b 题列为开放。本次独立计算了 **20,175** 张图的二重支配数，发现 **0** 个反例、**277** 个等号例。3 至 8 阶覆盖全部连通简单图的同构类。9 至 14 阶覆盖全部连通阈值图的同构类。阈值图中每阶恰有三张图取等，下文给出这个现象对所有 $n\ge 5$ 成立的初等推导。[作者题录](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/) · [实时题录数据，查找 384b](https://www.uhd.edu/academics/sciences/mathematics-statistics/wowii/files/conjectures.json)
 
 ## 原题与公开状态

@@ -9,9 +9,11 @@ namespace ConjectureLab.Q11Examples
 open Finset T11Ears
 
 public inductive Case where
-  | m31 | m32 | m33 | m34 | m35
+  | m30 | m31 | m32 | m33 | m34 | m35
 
 public def rows : Case → Array Nat
+  | .m30 => #[65536,18432,36992,66816,66336,67088,61440,59396,111640,107568,
+              129832,128130,126276,122816,113858,98244,65337]
   | .m31 => #[65536,18432,36992,66816,66336,67088,61440,59396,111640,123952,
               129832,128130,126276,122816,114370,98244,65337]
   | .m32 => #[65536,18432,36992,66816,66336,67088,61440,59396,130072,111664,
@@ -27,6 +29,7 @@ public abbrev Edge (c : Case) (a b : Fin 17) : Prop :=
   ((rows c)[a.val]!).testBit b.val = true
 
 public def maximumCount : Case → Nat
+  | .m30 => 30
   | .m31 => 31
   | .m32 => 32
   | .m33 => 33
@@ -34,11 +37,11 @@ public def maximumCount : Case → Nat
   | .m35 => 35
 
 public def rank : Case → Nat
-  | .m31 | .m32 | .m33 => 9
+  | .m30 | .m31 | .m32 | .m33 => 9
   | .m34 | .m35 => 10
 
 public def witness : Case → Finset (Fin 17)
-  | .m31 | .m32 | .m33 => {1,2,3,4,5,6,7,8,13}
+  | .m30 | .m31 | .m32 | .m33 => {1,2,3,4,5,6,7,8,13}
   | .m34 => {1,2,3,4,5,6,7,8,12,13}
   | .m35 => {1,3,4,5,6,7,9,12,13,15}
 

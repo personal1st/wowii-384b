@@ -1,4 +1,4 @@
-"""Check surviving graph6 complements against the four exterior vertices."""
+"""Check cone exteriors for bases of order 10 or 11 and read the order-11 geng stream."""
 from argparse import ArgumentParser
 from collections import Counter
 from hashlib import sha256
@@ -33,14 +33,14 @@ def read_complement(code):
 
 
 class Retained:
-    def __init__(self, size):
-        sets = [sum(1 << i for i in k) for k in combinations(range(12), size)]
+    def __init__(self, size, order=11):
+        sets = [sum(1 << i for i in k) for k in combinations(range(order+1), size)]
         self.full = (1 << len(sets))-1
-        self.hit = [sum(1 << i for i, k in enumerate(sets) if k >> v & 1) for v in range(12)]
+        self.hit = [sum(1 << i for i, k in enumerate(sets) if k >> v & 1) for v in range(order+1)]
         self.twice = [sum(1 << i for i, k in enumerate(sets) if (k & a).bit_count() >= 2)
-                      for a in range(2048)]
+                      for a in range(1 << order)]
         self.veto = []
-        for a in range(2048):
+        for a in range(1 << order):
             self.veto.append(sum(1 << i for i,k in enumerate(sets)
                                  if (a & k).bit_count() >= size-1))
 
@@ -64,29 +64,32 @@ def edge_count(j, a):
     return sum((j[v] & a).bit_count() for v in indices(a))//2
 
 
-def screen(rows, four, five):
-    allbase = (1 << 11)-1
+def screen(rows, keep_eight, keep_seven):
+    """Test whether the cone admits eight or seven deletions with exterior help."""
+    order = len(rows)
+    outside = 15 - order
+    allbase = (1 << order)-1
     j = [allbase ^ (1 << i) ^ row for i, row in enumerate(rows)]
     if 0 in j:
         return "unsupported_apex_edge"
     maximum = sum(row.bit_count() for row in j)//2
     base = sorted(row.bit_count() + edge_count(j, row) for row in j)
-    if any(b > maximum-11+i for i, b in enumerate(base)):
+    if any(b > maximum-order+i for i, b in enumerate(base)):
         return "initial_counts"
-    keep = four.supported(rows)
+    keep = keep_eight.supported(rows)
     if not keep:
-        return "no_four"
-    uncovered = sum(1 << i for i in range(11) if not keep & four.hit[i])
+        return "no_four" if order == 11 else "no_three"
+    uncovered = sum(1 << i for i in range(order) if not keep & keep_eight.hit[i])
     # Any pair with seven common neighbours in the cone cannot be touched
     # simultaneously from outside. The centre is among the common neighbours.
-    compat = [0]*11
-    equip = [0]*11
-    for u, v in combinations(range(11), 2):
+    compat = [0]*order
+    equip = [0]*order
+    for u, v in combinations(range(order), 2):
         if (j[u] & j[v]).bit_count() >= 6:
             continue
         equip[u] |= 1 << v
         equip[v] |= 1 << u
-        if not (keep & four.hit[u] & four.hit[v]):
+        if not (keep & keep_eight.hit[u] & keep_eight.hit[v]):
             compat[u] |= 1 << v
             compat[v] |= 1 << u
     singles = [(edge_count(j, a), a) for a in clique_masks(compat, allbase)]
@@ -99,19 +102,19 @@ def screen(rows, four, five):
         if 0 < t < maximum and 0 < s < maximum and t != s:
             paired.append((t, s, a, b))
     possible = {t for t, _ in singles} | {c for t,s,_,_ in paired for c in (t,s)}
-    if len(possible) < 4:
-        return "four_labels"
-    # A five-point retained set supports seven deletions in the cone. No two
+    if len(possible) < outside:
+        return "four_labels" if order == 11 else "five_labels"
+    # After seven deletions in the cone, no two
     # exterior components may both supply a deletion to the same retained set.
-    five_kept = five.supported(rows)
-    groups = [[(1 << t, five_kept & five.twice[a]) for t, a in singles], []]
+    seven_deleted = keep_seven.supported(rows)
+    groups = [[(1 << t, seven_deleted & keep_seven.twice[a]) for t, a in singles], []]
     for t,s,a,b in paired:
-        if five.twice[a] & five.twice[b] & five_kept:
+        if keep_seven.twice[a] & keep_seven.twice[b] & seven_deleted:
             continue
         hit = 0
         for u in indices(a | b):
-            hit |= five.hit[u]
-        groups[1].append(((1 << t) | (1 << s), hit & five_kept))
+            hit |= keep_seven.hit[u]
+        groups[1].append(((1 << t) | (1 << s), hit & seven_deleted))
     groups = [sorted(set(g)) for g in groups]
 
     def choose(k, edges, labels, hits, first):
@@ -126,9 +129,9 @@ def screen(rows, four, five):
                 return True
         return False
 
-    if any(choose(4-r,r,0,0,0) for r in range(3)):
+    if any(choose(outside-r,r,0,0,0) for r in range(outside//2+1)):
         return "residual"
-    return "five_retained"
+    return "five_retained" if order == 11 else "four_retained"
 
 
 def census(geng):

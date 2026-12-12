@@ -31,10 +31,10 @@ def success_count(clique, clique_kept, pool, pool_kept, degree):
     return min(counts)
 
 
-def bound(clique, clique_deleted, sample, anchor, improved):
-    pool = 42 - clique
+def bound(clique, clique_deleted, sample, anchor, improved, *, ranks=42):
+    pool = ranks - clique
     caps = {i: next(d for d in range(2, 11) if comb(d, 2) >= i)
-            for i in range(1, 43)}
+            for i in range(1, ranks + 1)}
     for i in improved:
         caps[i] += 1
     if anchor is not None:

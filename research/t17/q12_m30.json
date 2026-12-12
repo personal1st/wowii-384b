@@ -1,0 +1,26 @@
+{
+  "rooted_complete": 26584134,
+  "after_triples": 229377,
+  "after_fours": 229377,
+  "after_label_bound": 229377,
+  "attachment_first": {
+    "4": {
+      "tested": 156813376,
+      "survivors": 169094
+    },
+    "5": {
+      "tested": 2166999,
+      "survivors": 0
+    }
+  },
+  "base_count": 6137,
+  "base_sha256": "47ce53414baf81059a77cbf765c394e82fd27129fa23e840d242200b0fb49bf9",
+  "exterior": {
+    "edgeless": 5305696,
+    "six_kept": 5319533,
+    "bases_with_extensions": 2049,
+    "bases_needing_counts": 13,
+    "count_check": 1376,
+    "one_edge": 15213
+  }
+}

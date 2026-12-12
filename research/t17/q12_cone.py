@@ -110,18 +110,22 @@ def verify(code, m):
         raise ValueError(("base labels", code))
 
 
-def generate(generator, audit, directory):
+def generate(generator, audit, directory, maximum=None):
     sides = directory / "sides.txt"
     make_sides(sides)
-    result = subprocess.run([audit, directory / "audit"], check=True, capture_output=True, text=True)
+    cases_to_test = range(31, 36) if maximum is None else [maximum]
+    command = [audit, directory / "audit"]
+    if maximum is not None:
+        command.append(str(maximum))
+    result = subprocess.run(command, check=True, capture_output=True, text=True)
     audit_counts = {}
     for line in result.stdout.splitlines():
-        degree, maximum, tested, survivors = map(int, line.split())
-        audit_counts[degree, maximum] = {"tested": tested, "survivors": survivors}
-    if set(audit_counts) != {(d, m) for d in (4, 5) for m in range(31, 36)}:
+        degree, m, tested, survivors = map(int, line.split())
+        audit_counts[degree, m] = {"tested": tested, "survivors": survivors}
+    if set(audit_counts) != {(d, m) for d in (4, 5) for m in cases_to_test}:
         raise ValueError("missing audit branch")
     cases = {}
-    for m in range(31, 36):
+    for m in cases_to_test:
         rows = directory / f"rows-{m}.txt"
         result = subprocess.run([generator, str(m), sides, rows],
                                 check=True, capture_output=True, text=True)

@@ -1,0 +1,91 @@
+{
+  "10": {
+    "inputs": 29143,
+    "sha256": "ad1f010982288cf0217e5ed1ba5829a9d0686734b4bb92ae15b2ee07ae5f7867",
+    "exclusions": {
+      "eight_common": 3803,
+      "five_labels": 17565,
+      "four_retained": 7764,
+      "initial_counts": 10,
+      "unsupported_apex_edge": 1
+    },
+    "labelled": 71667669864
+  },
+  "11": {
+    "rooted_complete": 13669326,
+    "after_pair_tests": 1341805,
+    "after_triple_test": 1185776,
+    "after_label_test": 1185757,
+    "inputs": 124591,
+    "sha256": "842ae51eaaa2fcc995bd829aee71865d8acc8b0cf91b6b87f4fd2782395bf2a4",
+    "exclusions": {
+      "five_retained": 5276,
+      "four_labels": 119315
+    }
+  },
+  "sharp_example": {
+    "triangles": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      13,
+      10,
+      26,
+      19,
+      23,
+      28,
+      22,
+      30,
+      29
+    ],
+    "checked_subsets": 131072,
+    "removable_by_size": [
+      1,
+      16,
+      118,
+      527,
+      1566,
+      3196,
+      4453,
+      4044,
+      2137,
+      491,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "maximum": 9,
+    "nine_witness": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      13
+    ],
+    "maximum_witness": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      13
+    ]
+  }
+}

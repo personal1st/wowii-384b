@@ -21,25 +21,30 @@ def least_degree(rank):
     return next(d for d in range(2, 11) if choose(d, 2) >= rank)
 
 
-def fixed_vertex(n):
-    pool, drawn = n - 1, n - 14
-    degrees = [least_degree(rank) for rank in ranks(n)]
+def anchor_bound(pool, drawn, neighbours, rank_list):
+    degrees = [least_degree(rank) for rank in rank_list]
     baseline = [first(pool, drawn, d) for d in degrees]
     gains = [one_fixed(pool, drawn, d) - b for d, b in zip(degrees, baseline)]
     if min(gains) < 0:
         raise ArithmeticError("fixing a neighbour decreased the lower bound")
-    # The anchor may be any of the n vertices. Use the 20 smallest remaining
-    # gains to account for 20 of its neighbours in every possible case.
-    return min(sum(baseline) - b + sum(sorted(gains[:i] + gains[i+1:])[:20])
+    # The anchor may be any vertex. Use the smallest remaining gains for
+    # the specified number of its neighbours in every possible case.
+    return min(sum(baseline) - b + sum(sorted(gains[:i] + gains[i+1:])[:neighbours])
                for i, b in enumerate(baseline))
 
 
+def fixed_vertex(n):
+    return anchor_bound(n-1, n-14, 20, ranks(n))
+
+
 def small_degrees(n):
-    drawn = n - 14
-    scale = Fraction(n - 34, 600000)
-    degrees = range(2, 20)
-    a = dict(zip(degrees, (scale * w for w in DEGREE_WEIGHT), strict=True))
-    b = dict(zip(degrees, (scale * w for w in TRIANGLE_WEIGHT), strict=True))
+    return two_rounds(n, n-14, ranks(n), Fraction(n-34, 600000), DEGREE_WEIGHT, TRIANGLE_WEIGHT)
+
+
+def two_rounds(n, drawn, rank_list, scale, degree_weights, triangle_weights):
+    degrees = range(2, 2 + len(degree_weights))
+    a = dict(zip(degrees, (scale * w for w in degree_weights), strict=True))
+    b = dict(zip(degrees, (scale * w for w in triangle_weights), strict=True))
     if min(b.values()) < 0:
         raise ArithmeticError("a negative triangle weight invalidates the rank bound")
     denominator = choose(n, drawn)
@@ -57,7 +62,7 @@ def small_degrees(n):
             checked += 1
     result = sum(min(first(n, drawn, d) + d * a[d] + 2 * rank * b[d]
                      for d in degrees if choose(d, 2) >= rank)
-                 for rank in ranks(n))
+                 for rank in rank_list)
     return result, checked
 
 

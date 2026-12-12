@@ -173,7 +173,7 @@ int main(int argc, char** argv) {
     if (argc < 4 || argc > 5) throw std::runtime_error("expected M, atlas file, output file, optional --all-twins");
     Search search;
     search.maximum = std::stoi(argv[1]);
-    if (search.maximum < 31 || search.maximum > 35) throw std::runtime_error("expected 31 <= M <= 35");
+    if (search.maximum < 30 || search.maximum > 35) throw std::runtime_error("expected 30 <= M <= 35");
     if (argc == 5) {
         if (std::string(argv[4]) != "--all-twins") throw std::runtime_error("unknown option");
         search.order_twins = false;

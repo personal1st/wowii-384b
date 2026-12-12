@@ -35,6 +35,7 @@ struct Side {
 
 struct Census {
     int d, n;  // A has d vertices, B has n, plus the root
+    int low, high;
     std::array<std::vector<Side>, 22> sides;
     std::array<std::ofstream, 36> output;
     Counts tested{}, survivors{};
@@ -43,8 +44,9 @@ struct Census {
     int a_edges = 0;
     Rows a{}, contacts{};
 
-    Census(int degree, const std::string& prefix) : d(degree), n(11 - degree) {
-        for (int m = 31; m <= 35; ++m) {
+    Census(int degree, const std::string& prefix, int first, int last)
+        : d(degree), n(11 - degree), low(first), high(last) {
+        for (int m = low; m <= high; ++m) {
             output[m].open(prefix + "-" + std::to_string(d) + "-" + std::to_string(m) + ".txt");
             if (!output[m]) throw std::runtime_error("cannot create output");
         }
@@ -133,7 +135,7 @@ struct Census {
             high_bits |= 8u << (4*v);
             total_demand += need;
         }
-        for (int m = 31; m <= 35; ++m) {
+        for (int m = low; m <= high; ++m) {
             int edges = 66 - m - d - a_edges - cost;
             if (2*edges < total_demand || edges > n*(n-1)/2) continue;
             for (const auto& side : sides[edges]) {
@@ -173,12 +175,15 @@ struct Census {
             }
             select_contacts(0, 0, 0);
         }
-        for (int m = 31; m <= 35; ++m)
+        for (int m = low; m <= high; ++m)
             std::cout << d << ' ' << m << ' ' << tested[m] << ' ' << survivors[m] << '\n';
     }
 };
 
 int main(int argc, char** argv) {
-    if (argc != 2) throw std::runtime_error("expected an output file prefix");
-    for (int d : {4, 5}) Census(d, argv[1]).run();
+    if (argc != 2 && argc != 3) throw std::runtime_error("expected output prefix and optional M");
+    int first = argc == 3 ? std::stoi(argv[2]) : 31;
+    int last = argc == 3 ? first : 35;
+    if (first < 30 || first > 35) throw std::runtime_error("M outside 30..35");
+    for (int d : {4, 5}) Census(d, argv[1], first, last).run();
 }
