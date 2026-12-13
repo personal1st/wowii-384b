@@ -1,6 +1,6 @@
 # WOWII 384b 的抽样证明与反例阶数
 
-**2026 年 12 月 13 日。** 已证 $t\ge31$ 时至少能同时删除 $\lceil t/2\rceil$ 点。结合 $t\le16$ 的结果、[奇数归约](../graph_core/README.md)和[支撑边染色](ear_order.md)，若有反例，可取 $17\le t\le29$ 的奇数档且 $n\le t+1\le30$。再由[两条不交支撑边的染色](disjoint_ears.md)和[锁定邻点的证明](locked_ears.md)，$t=27,29$ 时可取 $n=t$，故反例搜索的阶数上限为 **29**。旧报告中的阶数上界对应各自当时的进度。
+**2026 年 12 月 13 日。** [统一证明](t21.md)把高端推进到 $t\ge21$。若存在反例，可取 $t=n=17$ 或 $19$ 的一张。关键步骤为[偶数个自由点](even_free.md)、[无公共高邻点](unified_one_disjoint.md)、[公共邻点计数界](unified_sample.md)、[三度端点](unified_sample_leaf.md)、[联合预染](anchor.md)及[二十一档等号](anchor21.md)。[十九档的一个子情形](unified_g9.md)也已排除。下表和后续旧报告保留原有抽样论证。
 
 | 计数种数 | 可同时删去的点数下界 | 方法 | Lean 算术核验 |
 |---:|---:|---|---|
