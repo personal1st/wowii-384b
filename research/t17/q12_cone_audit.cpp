@@ -184,6 +184,6 @@ int main(int argc, char** argv) {
     if (argc != 2 && argc != 3) throw std::runtime_error("expected output prefix and optional M");
     int first = argc == 3 ? std::stoi(argv[2]) : 31;
     int last = argc == 3 ? first : 35;
-    if (first < 30 || first > 35) throw std::runtime_error("M outside 30..35");
+    if (first < 29 || first > 35) throw std::runtime_error("M outside 29..35");
     for (int d : {4, 5}) Census(d, argv[1], first, last).run();
 }

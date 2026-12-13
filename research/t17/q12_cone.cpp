@@ -137,7 +137,7 @@ int main(int argc, char** argv) {
     std::ofstream output(argv[3]);
     if (!input || !output) throw std::runtime_error("cannot open file");
     Search search(std::stoi(argv[1]), output);
-    if (search.maximum < 30 || search.maximum > 35) throw std::runtime_error("M outside 30..35");
+    if (search.maximum < 29 || search.maximum > 35) throw std::runtime_error("M outside 29..35");
     while (input >> search.minimum) {
         if (search.minimum != 4 && search.minimum != 5) throw std::runtime_error("invalid degree");
         for (int i = 0; i < search.minimum; ++i) input >> search.a[i];

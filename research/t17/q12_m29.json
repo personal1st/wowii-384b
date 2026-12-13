@@ -1,0 +1,35 @@
+{
+  "rooted_complete": 87386778,
+  "after_triples": 1520080,
+  "after_fours": 1520054,
+  "after_label_bound": 1520037,
+  "attachment_first": {
+    "4": {
+      "tested": 238876608,
+      "survivors": 1018400
+    },
+    "5": {
+      "tested": 14056436,
+      "survivors": 149
+    }
+  },
+  "audit_classes_before_rank": 45876,
+  "base_count": 45872,
+  "base_sha256": "78b7f5149bfdc6693e88a7dcbf9f2ab9f4b265d78a7644fc8ba9f12dfce44368",
+  "exterior": {
+    "bases_with_contacts": 21776,
+    "no_edges": 60946154,
+    "six": 61083549,
+    "bases_needing_counts": 985,
+    "repeated": 28423,
+    "single_edge": 165818
+  },
+  "direct": {
+    "distinct_by_maximum": {
+      "29": 12,
+      "30": 62,
+      "31": 24
+    },
+    "maximum_29_nine_deleted": 12
+  }
+}
